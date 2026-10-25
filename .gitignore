@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# Dados brutos dos projetos (podem ser pessoais ou grandes). A base de exemplo das aulas é versionada de propósito.
+projeto_integrador/data/raw/*
+!projeto_integrador/data/raw/.gitkeep
+# Segredos e arquivos do sistema
+.env
+*.key
+.DS_Store
+Thumbs.db
