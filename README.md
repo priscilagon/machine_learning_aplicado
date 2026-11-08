@@ -22,7 +22,10 @@ ml-aplicado-cetam/
 │   ├── cronograma.md              ← 20 aulas: tema, fase, avaliação, código e entrega
 │   └── fluxo-git.md               ← como a equipe usa Git/GitHub (branches, commits, PR)
 ├── avaliacoes/                    ← AVALIAÇÕES: caderno do estudante (.docx)
-├── avaliacao_pratica/             ← AVALIAÇÃO PRÁTICA (Aula 10): enunciado, notebook inicial e rubrica
+├── atividades_avaliativas/        ← ATIVIDADES AVALIATIVAS: enunciado e rubrica de cada aula (1 a 12)
+├── avaliacao_pratica/             ← AVALIAÇÃO PRÁTICA (Aula 10): enunciado, base de dados, notebook e rubrica
+│   ├── dados/                     ← academia_cancelamento.csv (base fictícia da prova)
+│   └── segunda_chamada/           ← versão alternativa (base Wine)
 ├── projeto_integrador/            ← PROJETO INTEGRADOR: modelo completo para cada equipe
 │   ├── README.md, EQUIPE.md, rubrica_projeto_final.md
 │   ├── docs/                      ← canvas, dicionário, diário, experimentos, LGPD, checklists
@@ -38,7 +41,8 @@ ml-aplicado-cetam/
 |---|---|
 | `src/aulas/` | Código de apoio de cada aula, pronto para executar |
 | `avaliacoes/` | Caderno do estudante (30 objetivas, 30 discursivas, 30 pesquisas, 10 do projeto) |
-| `avaliacao_pratica/` | Prova prática individual da Aula 10 |
+| `atividades_avaliativas/` | O que será pedido em cada aula e como será avaliado |
+| `avaliacao_pratica/` | Prova prática individual da Aula 10 (cancelamentos numa academia fictícia) |
 | `projeto_integrador/` | Modelo do projeto em equipe (Aulas 2 a 20) |
 | `docs/` | Cronograma e fluxo de trabalho com Git |
 
@@ -84,7 +88,7 @@ Cada equipe cria **o seu próprio repositório** a partir do modelo (*Use this t
 pytest -q
 ```
 
-Executa todos os arquivos de `src/aulas/`, confere links, notebooks e a base de exemplo. O mesmo teste roda automaticamente no GitHub a cada *push* (`.github/workflows/ci.yml`).
+Executa todos os arquivos de `src/aulas/`, confere links, notebooks e as bases de dados; no repositório completo, também executa as soluções das avaliações práticas e o exemplo resolvido do projeto integrador, conferindo os valores de referência. O mesmo teste roda automaticamente no GitHub a cada *push* (`.github/workflows/ci.yml`).
 
 <!-- PROFESSOR:INICIO -->
 ## Para o professor
@@ -96,13 +100,17 @@ Além do que é mostrado acima, este repositório completo tem:
 │   ├── material/                  ← apostila com gabarito e caderno do professor (.docx)
 │   ├── objetivas_gabarito.csv, rubrica_projeto_final.csv
 │   ├── codigo/                    ← respostas em código das atividades
-│   └── avaliacao_pratica/         ← solução e valores de referência
+│   ├── atividades_avaliativas/    ← gabarito de cada atividade (Aulas 1 a 12)
+│   ├── avaliacao_pratica/         ← solução executável, valores de referência, rubrica com níveis
+│   │   └── segunda_chamada/       ← gabarito da versão alternativa (Wine)
+│   └── projeto_integrador/        ← guia de correção, EXEMPLO RESOLVIDO executável e ficha de notas
+├── slides/                        ← decks das Aulas 1 a 12 (40 slides, com gabarito)
 ├── docs/professor/                ← plano de ensino e guia de publicação
 └── scripts/exportar.py            ← gera a versão do estudante e o modelo de equipe
 ```
 
 1. **Publicar** (repositório privado completo, versão do estudante e modelo do projeto): [`docs/professor/publicar-no-github.md`](docs/professor/publicar-no-github.md).
-2. **Gabarito e critérios:** [`gabarito/README.md`](gabarito/README.md).
+2. **Gabarito e critérios:** [`gabarito/README.md`](gabarito/README.md) (atividades, avaliação prática e projeto integrador com exemplo resolvido). **Slides:** [`slides/README.md`](slides/README.md).
 3. **Plano de ensino (procedimentos didáticos por aula):** [`docs/professor/plano-de-ensino/`](docs/professor/plano-de-ensino/Procedimentos_Didaticos_Machine_Learning_Aplicado.docx).
 4. Depois de editar qualquer coisa, gere de novo as cópias derivadas com `python scripts/exportar.py aluno` e `python scripts/exportar.py template-projeto`.
 

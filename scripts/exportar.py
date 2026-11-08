@@ -14,8 +14,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from verificar_links import links_quebrados  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[1]
-# Caminhos que NÃO vão para a versão do estudante (ajuste aqui se precisar)
-EXCLUIR_ALUNO = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", ".ipynb_checkpoints", "gabarito", "professor"}
+# Caminhos que NÃO vão para a versão do estudante (ajuste aqui se precisar).
+# "slides": os decks trazem o gabarito e as notas do professor em todos os slides.
+EXCLUIR_ALUNO = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", ".ipynb_checkpoints", "gabarito", "professor", "slides"}
 EXCLUIR_BASE = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", ".ipynb_checkpoints"}
 BLOCO_PROF = re.compile(r"[ \t]*<!-- PROFESSOR:INICIO -->.*?<!-- PROFESSOR:FIM -->[ \t]*\n?", re.S)
 

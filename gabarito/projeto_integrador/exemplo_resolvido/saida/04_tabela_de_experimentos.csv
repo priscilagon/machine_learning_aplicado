@@ -1,0 +1,7 @@
+id,data,modelo,hiperparametros,validacao,metrica_principal,media_cv,desvio_cv,teste,observacoes,responsavel
+1,2026-11-06,Baseline (classe majoritária),strategy=most_frequent,5-fold estratificada,F1 (classe maligno),0.0,0.0,,"comparação inicial, mesma divisão e métrica",equipe
+2,2026-11-06,Regressão Logística,max_iter=1000,5-fold estratificada,F1 (classe maligno),0.964,0.0207,,"comparação inicial, mesma divisão e métrica",equipe
+3,2026-11-06,Random Forest,n_estimators=200,5-fold estratificada,F1 (classe maligno),0.9489,0.021,,"comparação inicial, mesma divisão e métrica",equipe
+4,2026-11-06,SVC RBF,C=1,5-fold estratificada,F1 (classe maligno),0.961,0.0082,,"comparação inicial, mesma divisão e métrica",equipe
+5,2026-11-06,Random Forest ajustada,"{""max_depth"": 5, ""min_samples_leaf"": 1, ""n_estimators"": 100}",5-fold estratificada,F1 (classe maligno),0.9553,0.0284,,"GridSearchCV 12 combinações, 5-fold, só no treino",equipe
+6,2026-11-06,Regressão Logística (final),max_iter=1000; limiar=0.5,5-fold estratificada,recall (classe maligno),0.953,0.0,0.929,limiar escolhido por validação cruzada; teste usado uma vez,equipe

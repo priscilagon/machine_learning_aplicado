@@ -9,11 +9,14 @@
 | Respostas das objetivas (planilha) | [`objetivas_gabarito.csv`](objetivas_gabarito.csv) | questão, letra correta e área (confere com o caderno do professor) |
 | Critérios do projeto final (planilha) | [`rubrica_projeto_final.csv`](rubrica_projeto_final.csv) | critérios e pontos das 10 entregas |
 | Código de referência das atividades | [`codigo/`](codigo/) | trechos de resposta das atividades de código; rode **depois** do arquivo da aula correspondente em `src/aulas/` |
-| Avaliação prática (Aula 10) | [`avaliacao_pratica/`](avaliacao_pratica/) | solução executável e valores de referência |
+| Gabarito das atividades avaliativas (Aulas 1 a 12) | [`atividades_avaliativas/`](atividades_avaliativas/) | um arquivo por aula, de mesmo nome do enunciado em [`../atividades_avaliativas/`](../atividades_avaliativas/README.md): respostas, justificativas, exemplos preenchidos e rubrica |
+| Avaliação prática (Aula 10, base “academia”) | [`avaliacao_pratica/`](avaliacao_pratica/README.md) | solução executável, valores de referência (slide 37), rubrica com níveis e erros comuns; segunda chamada com a base Wine em [`segunda_chamada/`](avaliacao_pratica/segunda_chamada/README.md) |
+| Projeto integrador | [`projeto_integrador/`](projeto_integrador/README.md) | guia de correção das 10 entregas, **exemplo resolvido executável** (código, documentos, figuras, relatório) e ficha de notas |
+| Slides com gabarito | [`../slides/`](../slides/README.md) | decks das Aulas 1 a 12 (40 slides cada), com gabarito nos últimos slides |
 
 ## Conferência rápida
 
-`pytest` (na raiz) verifica que `objetivas_gabarito.csv` tem 30 respostas distribuídas 6 por letra, que cada questão do projeto soma 10 pontos e que a solução da avaliação prática executa.
+`pytest` (na raiz) verifica: `objetivas_gabarito.csv` com 30 respostas (6 por letra); cada questão do projeto somando 10 pontos; cada atividade avaliativa com o seu gabarito; as soluções das avaliações práticas executando e reproduzindo os valores de referência; o exemplo resolvido do projeto integrador executando de ponta a ponta; e o guia de correção cobrindo as 10 entregas.
 
 ## Atenção
 

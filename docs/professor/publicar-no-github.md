@@ -2,12 +2,12 @@
 
 ## Decisão importante: o que fica visível aos estudantes
 
-Esta pasta contém o **gabarito oficial** (`gabarito/`) e o material do professor (`docs/professor/`). Se o repositório for público ou compartilhado com a turma, os estudantes verão as respostas. Por isso, use **dois repositórios**:
+Esta pasta contém o **gabarito oficial** (`gabarito/`), os **slides com gabarito** (`slides/`) e o material do professor (`docs/professor/`). Se o repositório for público ou compartilhado com a turma, os estudantes verão as respostas. Por isso, use **dois repositórios**:
 
 | Repositório | Visibilidade | Conteúdo | Como é criado |
 |---|---|---|---|
 | `ml-aplicado-cetam` (completo) | **Privado**, só professores | tudo | este repositório |
-| `ml-aplicado-cetam-aluno` | Turma (público ou privado da organização) | tudo **menos** `gabarito/` e `docs/professor/` | `python scripts/exportar.py aluno` |
+| `ml-aplicado-cetam-aluno` | Turma (público ou privado da organização) | tudo **menos** `gabarito/`, `slides/` e `docs/professor/` | `python scripts/exportar.py aluno` |
 | `ml-projeto-integrador-modelo` | Marcado como **template** | apenas `projeto_integrador/` | `python scripts/exportar.py template-projeto` |
 
 Cada equipe cria o próprio repositório com **Use this template** a partir do modelo.
@@ -45,7 +45,7 @@ git init -b main && git add . && git commit -m "Material do estudante"
 gh repo create SEU-USUARIO-OU-ORG/ml-aplicado-cetam-aluno --public --source=. --remote=origin --push
 ```
 
-O script remove `gabarito/`, `docs/professor/` e os trechos marcados com `PROFESSOR:INICIO/FIM` dos arquivos `.md`, e avisa se algum link ficou quebrado. **Abra a cópia e confira antes de publicar.**
+O script remove `gabarito/`, `slides/`, `docs/professor/` e os trechos marcados com `PROFESSOR:INICIO/FIM` dos arquivos `.md`, e avisa se algum link ficou quebrado. **Abra a cópia e confira antes de publicar.**
 
 ## 3. Criar o modelo do projeto integrador
 

@@ -1,18 +1,14 @@
 # Rubrica — Avaliação prática (10 pontos)
 
-Aplique o percentual do nível a cada critério (ex.: critério de 2,0 pontos em nível *Bom* = 1,5).
+Aplique o percentual do nível a cada critério (100%, 75%, 50%, 25% ou 0). Valorize o **procedimento correto**, não apenas o número final.
 
-| Critério | Pontos | Excelente (100%) | Parcial (50%) | Insuficiente (25% ou 0) |
-|---|:--:|---|---|---|
-| **1. Exploração** | 1,0 | Dimensões, tipos, ausentes e classes verificados; duas observações úteis para a modelagem (ex.: escalas diferentes, classes razoavelmente equilibradas). | Verificações incompletas ou observações genéricas. | Sem exploração ou sem interpretação. |
-| **2. Divisão e pré-processamento sem vazamento** | 2,0 | Divisão estratificada com `random_state`; escala dentro de `Pipeline`, ajustada só no treino. | Divisão correta, mas escala feita fora do `Pipeline` sem vazamento evidente, ou sem estratificar. | Escalonador ajustado antes de dividir (vazamento) ou ausência de divisão. |
-| **3. Baseline e dois modelos** | 2,0 | Baseline e dois modelos adequados ao problema, com hiperparâmetros registrados. | Apenas um modelo além do baseline, ou sem baseline. | Modelos inadequados ou sem execução. |
-| **4. Avaliação** | 2,5 | Validação cruzada (média e desvio) só no treino; teste usado uma vez, com matriz de confusão e relatório de classificação. | Validação cruzada ou teste, mas não ambos; ou métricas sem leitura. | Avaliação apenas no treino, ou teste usado para escolher o modelo. |
-| **5. Justificativa** | 1,5 | Escolha do modelo e da métrica fundamentada em números e no custo do erro. | Justificativa correta, mas sem números. | Sem justificativa ou incoerente com os resultados. |
-| **6. Interpretação e limitação** | 1,0 | Variáveis importantes identificadas e limitação concreta (ex.: base pequena, uma única divisão, dados de uma região). | Apenas uma das duas partes. | Ausente. |
+| Critério | Pontos | O que se espera |
+|---|:--:|---|
+| **1. Preparação dos dados** | 2 | Duplicatas, grafias, ausentes e valor absurdo tratados, com decisão justificada |
+| **2. Divisão e escala corretas** | 2 | Dividir antes; ajustes só no treino; semente fixa |
+| **3. Dois modelos e baseline** | 2 | Dois modelos supervisionados e comparação com o `DummyClassifier` |
+| **4. Métricas adequadas** | 2 | Precisão, recall e F1 (e matriz de confusão), não só acurácia |
+| **5. Interpretação** | 2 | Texto curto, com números, comparação entre modelos e um limite |
+| **Total** | **10** | |
 
-## Pontos de atenção
-
-- **Vazamento de dados** (`fit_transform` na base inteira) reduz os critérios 2 e 4 e deve ser comentado com o estudante.
-- **Uso do teste para decidir** o modelo invalida o critério 4.
-- Aceite qualquer combinação de modelos coerente.
+Os níveis detalhados, os erros mais comuns e a solução de referência ficam na versão do professor.

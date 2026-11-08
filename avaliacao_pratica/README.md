@@ -1,44 +1,60 @@
-# Avaliação prática individual — Modelos supervisionados (Aula 10)
+# Avaliação prática individual — Cancelamento de matrículas numa academia (Aula 10)
 
-**Componente:** Machine Learning Aplicado · **Turma:** Técnico em IA · **Tipo:** somativa (P1), **individual** · **Duração sugerida:** 3 horas · **Valor:** 10 pontos
+**Componente:** Machine Learning Aplicado · **Turma:** Técnico em IA · **Tipo:** somativa (P1), **individual** · **Tempo sugerido:** 50 minutos (a combinar com a turma) · **Valor:** 10 pontos
 
-## O que você vai fazer
+## Situação
 
-Você vai resolver, do início ao fim, um problema de **classificação** com uma base que **não foi usada nas aulas**: a base *Wine* do scikit-learn (178 vinhos, 13 medidas químicas, 3 classes de cultivo). O objetivo é prever o cultivo (`target`) a partir das medidas.
+Uma academia fictícia quer identificar alunos com risco de **cancelar a matrícula**, para que a recepção faça contato antes. Você recebeu um registro histórico e deve construir, do início ao fim, um modelo de **classificação**: prever `cancelou` (1 = cancelou a matrícula, 0 = permaneceu).
 
-Abra o notebook [`avaliacao_pratica.ipynb`](avaliacao_pratica.ipynb) e complete as células marcadas com `TODO`. A base é carregada para você com:
+> Os dados são **fictícios**, criados para esta prova. Não representam nenhuma academia real.
 
-```python
-from sklearn.datasets import load_wine
-X, y = load_wine(return_X_y=True, as_frame=True)
-```
+## Dados
 
-## Tarefas e pontuação
+Arquivo: [`dados/academia_cancelamento.csv`](dados/academia_cancelamento.csv) — 602 linhas e 8 colunas.
 
-| Nº | Tarefa | Pontos |
-|----|--------|:------:|
-| 1 | **Explorar os dados:** tamanho, tipos, ausentes, distribuição das classes e duas observações relevantes para a modelagem. | 1,0 |
-| 2 | **Dividir e preparar:** separar treino (80%) e teste (20%) de forma estratificada e reprodutível, e organizar o pré-processamento em `Pipeline`, **sem vazamento de dados**. | 2,0 |
-| 3 | **Modelar:** treinar um *baseline* (`DummyClassifier`) e **dois modelos** estudados no curso (por exemplo k-NN, árvore, Random Forest, SVM ou regressão logística). | 2,0 |
-| 4 | **Avaliar:** validação cruzada (5 folds) **apenas no treino**, com média e desvio; depois, no teste, o modelo escolhido com matriz de confusão e `classification_report`. | 2,5 |
-| 5 | **Justificar:** em 5 a 8 linhas, explicar por que escolheu esse modelo e essa métrica, citando números. | 1,5 |
-| 6 | **Interpretar:** mostrar as variáveis mais importantes (importância por permutação ou `feature_importances_`) e citar **uma limitação** do seu resultado. | 1,0 |
-| | **Total** | **10,0** |
+| Coluna | Tipo | Descrição |
+|---|---|---|
+| `idade` | número | Idade do aluno, em anos |
+| `meses_matricula` | número | Tempo de matrícula, em meses |
+| `visitas_mes` | número | Visitas à academia por mês |
+| `distancia_km` | número | Distância entre a casa do aluno e a academia, em km |
+| `plano` | categoria | `Basico`, `Premium` ou `Familia` |
+| `horario` | categoria | Horário habitual: `Manha`, `Tarde` ou `Noite` |
+| `mensalidade` | número | Valor da mensalidade, em reais |
+| `cancelou` | **alvo** | 1 = cancelou a matrícula; 0 = permaneceu |
 
-A rubrica detalhada está em [`rubrica.md`](rubrica.md). Leia antes de começar.
+**Atenção:** a base tem problemas de qualidade. Descobri-los e tratá-los faz parte da prova.
+
+## O que fazer
+
+Abra o notebook [`avaliacao_pratica.ipynb`](avaliacao_pratica.ipynb), complete as células `TODO` e **escreva uma justificativa curta** para cada decisão.
+
+1. **Preparar os dados** — diagnosticar e tratar o que estiver errado (duplicatas, grafias, ausentes, valores impossíveis), registrando cada decisão.
+2. **Dividir e preparar sem vazamento** — separar treino e teste **antes** de qualquer ajuste aprendido (média, escala); organizar imputação, escala e codificação em `Pipeline`.
+3. **Treinar** — um *baseline* (`DummyClassifier`) e **dois modelos** estudados no curso (por exemplo regressão logística, Random Forest, SVC ou k-NN).
+4. **Medir** — precisão, recall e F1 da classe `cancelou` no teste, com matriz de confusão. Não use só a acurácia.
+5. **Interpretar** — texto curto (5 a 8 linhas) com números: qual modelo escolheria, por quê, e **uma limitação** do resultado.
+
+## Pontuação
+
+A distribuição por critério está em [`rubrica.md`](rubrica.md): cinco critérios de 2 pontos.
 
 ## Regras
 
-- Trabalho **individual**. Consulta à apostila e à documentação do scikit-learn é permitida; copiar o código de colegas, não.
-- Fixe a semente (`random_state=42`) em todo lugar que sorteia.
-- O conjunto de **teste só pode ser usado uma vez**, no final da tarefa 4, para o modelo que você escolheu.
-- O notebook deve **executar do início ao fim** (*Kernel → Restart & Run All*) sem erros antes da entrega.
-- Entrega: faça *commit* do notebook já executado no seu repositório pessoal e envie o link (ou o arquivo `.ipynb`) conforme a orientação do professor.
+- Trabalho **individual**, sem comunicação com colegas.
+- Consulta permitida: documentação do pandas e do scikit-learn, apostila, anotações e códigos das aulas anteriores.
+- `random_state = 42` na divisão e em todos os modelos.
+- Entregue o notebook **executado do início ao fim** (*Kernel → Restart & Run All*) com o texto de interpretação.
 
 ## Checklist antes de entregar
 
 - [ ] Executei o notebook inteiro, do zero, sem erros.
-- [ ] O escalonador (e qualquer transformação) é ajustado **só no treino**.
-- [ ] Usei o teste uma única vez.
-- [ ] Comparei os modelos com a mesma validação cruzada e com o baseline.
-- [ ] Escrevi a justificativa citando números.
+- [ ] Tratei os problemas da base e escrevi o porquê de cada decisão.
+- [ ] Dividi **antes** de escalar; o ajuste de média e escala usa só o treino (`Pipeline`).
+- [ ] Comparei os dois modelos com o baseline, na mesma divisão.
+- [ ] Informei precisão, recall e F1, não só a acurácia.
+- [ ] Meu texto cita números e uma limitação.
+
+## Segunda chamada
+
+Quem faltar usa a versão alternativa, com a base Wine: [`segunda_chamada/`](segunda_chamada/README.md).
