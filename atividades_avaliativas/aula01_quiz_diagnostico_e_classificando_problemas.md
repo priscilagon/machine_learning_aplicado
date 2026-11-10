@@ -1,8 +1,10 @@
 # Aula 1 — Quiz diagnóstico e atividade “Classificando problemas”
 
-**Tipo:** diagnóstica e formativa · 
-**Formato:** individual (quiz) e em equipes de 4 (cartões) · 
-**Peso:** quiz não vale nota; cartões valem 10 pontos formativos
+**Tipo:** diagnóstica e formativa.
+
+**Formato:** individual (quiz) e em equipes de 4 (cartões).
+
+**Peso:** quiz não vale nota; cartões valem 10 pontos formativos.
 
 ## Parte A — Quiz diagnóstico (6 questões, ~15 min, sem consulta)
 
