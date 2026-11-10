@@ -1,6 +1,8 @@
 # Aula 1 — Quiz diagnóstico e atividade “Classificando problemas”
 
-**Tipo:** diagnóstica e formativa · **Formato:** individual (quiz) e em equipes de 4 (cartões) · **Peso:** quiz não vale nota; cartões valem 10 pontos formativos
+**Tipo:** diagnóstica e formativa · 
+**Formato:** individual (quiz) e em equipes de 4 (cartões) · 
+**Peso:** quiz não vale nota; cartões valem 10 pontos formativos
 
 ## Parte A — Quiz diagnóstico (6 questões, ~15 min, sem consulta)
 
@@ -9,27 +11,49 @@
 for i in range(3):
     print(i)
 ```
-A) 1 2 3  B) 0 1 2 3  C) 0 1 2  D) 0 1
+A) 1 2 3  
+B) 0 1 2 3  
+C) 0 1 2  
+D) 0 1
 
 **2 · pandas.** Um DataFrame tem 150 linhas e 5 colunas. O que `df.shape` retorna?
-A) (5, 150)  B) (150, 5)  C) 150  D) [150, 5]
+A) (5, 150)  
+B) (150, 5)  
+C) 150  
+D) [150, 5]
 
 **3 · Mediana.** Qual é a mediana dos valores 2, 4, 4 e 10?
-A) 4  B) 5  C) 6  D) 10
+A) 4  
+B) 5  
+C) 6  
+D) 10
 
 **4 · Outliers.** Qual medida é mais afetada por um valor extremo?
-A) Mediana  B) Moda  C) Média  D) Quartis
+A) Mediana  
+B) Moda  
+C) Média  
+D) Quartis
 
 **5 · Exemplos.** Qual destes sistemas aprende com exemplos?
-A) Calculadora que soma dois números  B) Filtro de spam treinado com e-mails já marcados  C) Planilha com fórmula fixa  D) Relógio digital
+A) Calculadora que soma dois números  
+B) Filtro de spam treinado com e-mails já marcados  
+C) Planilha com fórmula fixa  
+D) Relógio digital
 
 **6 · Modelo.** Em Machine Learning, o que é um modelo?
-A) Um banco de dados  B) Uma regra escrita à mão  C) Um gráfico de resultados  D) Uma função aprendida dos dados que faz previsões
+A) Um banco de dados  
+B) Uma regra escrita à mão  
+C) Um gráfico de resultados  
+D) Uma função aprendida dos dados que faz previsões
 
 ## Parte B — Classificando problemas (12 cartões)
 
-Para **cada cartão**: (1) o problema é supervisionado ou não supervisionado? (2) É classificação, regressão ou agrupamento? (3) Qual é a variável-alvo?
-Depois, a equipe escolhe **2 cartões** e os defende em 1 minuto cada, usando a pergunta-chave “o que quero prever?”.
+Para **cada cartão**: 
+(1) o problema é supervisionado ou não supervisionado? 
+(2) É classificação, regressão ou agrupamento? 
+(3) Qual é a variável-alvo?
+Depois, a equipe escolhe 
+**2 cartões** e os defende em 1 minuto cada, usando a pergunta-chave “o que quero prever?”.
 
 | Nº | Cartão | Descrição |
 |:-:|---|---|
