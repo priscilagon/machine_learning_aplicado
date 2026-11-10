@@ -56,9 +56,13 @@ D) Uma função aprendida dos dados que faz previsões
 ## Parte B — Classificando problemas (12 cartões)
 
 Para **cada cartão**: 
+
 (1) o problema é supervisionado ou não supervisionado? 
+
 (2) É classificação, regressão ou agrupamento? 
+
 (3) Qual é a variável-alvo?
+
 Depois, a equipe escolhe 
 **2 cartões** e os defende em 1 minuto cada, usando a pergunta-chave “o que quero prever?”.
 
