@@ -19,30 +19,35 @@ C) 0 1 2
 D) 0 1
 
 **2 · pandas.** Um DataFrame tem 150 linhas e 5 colunas. O que `df.shape` retorna?
+
 A) (5, 150)  
 B) (150, 5)  
 C) 150  
 D) [150, 5]
 
 **3 · Mediana.** Qual é a mediana dos valores 2, 4, 4 e 10?
+
 A) 4  
 B) 5  
 C) 6  
 D) 10
 
 **4 · Outliers.** Qual medida é mais afetada por um valor extremo?
+
 A) Mediana  
 B) Moda  
 C) Média  
 D) Quartis
 
 **5 · Exemplos.** Qual destes sistemas aprende com exemplos?
+
 A) Calculadora que soma dois números  
 B) Filtro de spam treinado com e-mails já marcados  
 C) Planilha com fórmula fixa  
 D) Relógio digital
 
 **6 · Modelo.** Em Machine Learning, o que é um modelo?
+
 A) Um banco de dados  
 B) Uma regra escrita à mão  
 C) Um gráfico de resultados  
