@@ -1,0 +1,14 @@
+coluna,tipo,significado
+id_cliente,texto,Código fictício do cliente (identificador; NÃO entra no modelo)
+idade,inteiro (anos),Idade do titular; esperado entre 18 e 100
+zona,categoria,"Zona da cidade: Centro-Sul, Norte, Leste, Oeste, Sul"
+plano,categoria,"Básico, Intermediário ou Premium"
+contrato,categoria,Mensal (sem fidelidade) ou Anual (com fidelidade)
+forma_pagamento,categoria,"Boleto, Cartão, Pix ou Débito automático"
+tempo_cliente_meses,inteiro (meses),Há quanto tempo é cliente
+mensalidade_reais,decimal (R$),Valor mensal do plano
+consumo_gb,decimal (GB),Consumo mensal médio de dados
+chamados_suporte_6m,inteiro,Chamados abertos no suporte nos últimos 6 meses
+atrasos_pagamento_12m,inteiro,Faturas pagas com atraso nos últimos 12 meses
+nota_satisfacao,decimal (1 a 10),Nota da última pesquisa de satisfação (pode faltar)
+cancelou,0 ou 1,ALVO: 1 = cancelou o serviço; 0 = continua cliente
