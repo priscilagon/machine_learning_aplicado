@@ -1,0 +1,42 @@
+questao,entrega,criterio,pontos
+1,Proposta de valor e plano do projeto,"Problema, usuários e decisão apoiada bem definidos",2
+1,Proposta de valor e plano do projeto,Critério de sucesso mensurável e baseline,3
+1,Proposta de valor e plano do projeto,Custos e benefícios dos erros explicitados e rotulados,2
+1,Proposta de valor e plano do projeto,Cronograma realista com responsáveis,2
+1,Proposta de valor e plano do projeto,Clareza,1
+2,"Datasheet, dicionário e avaliação de impacto à LGPD","Datasheet completo (origem, licença, composição, limites)",3
+2,"Datasheet, dicionário e avaliação de impacto à LGPD",Dicionário de dados correto,2
+2,"Datasheet, dicionário e avaliação de impacto à LGPD",Análise de dados pessoais e finalidade,3
+2,"Datasheet, dicionário e avaliação de impacto à LGPD","Medidas de minimização, segurança e retenção",2
+3,Análise exploratória orientada por hipóteses,Hipóteses claras e testáveis,2
+3,Análise exploratória orientada por hipóteses,Gráficos ou testes adequados e corretos,3
+3,Análise exploratória orientada por hipóteses,Interpretação com números e ressalva de causalidade,3
+3,Análise exploratória orientada por hipóteses,Organização e legibilidade,2
+4,Engenharia e seleção de atributos,Atributos novos pertinentes e bem justificados,3
+4,Engenharia e seleção de atributos,Comparação correta por validação cruzada,3
+4,Engenharia e seleção de atributos,Seleção de variáveis dentro do pipeline,2
+4,Engenharia e seleção de atributos,Verificação explícita de vazamento,2
+5,Pipeline reprodutível e teste de vazamento,Pipeline correto e completo,3
+5,Pipeline reprodutível e teste de vazamento,Divisão estratificada e semente fixa,2
+5,Pipeline reprodutível e teste de vazamento,Demonstração e comparação do vazamento,3
+5,Pipeline reprodutível e teste de vazamento,Discussão clara dos resultados,2
+6,Comparação de modelos com incerteza,Modelos e baseline adequados e treinados corretamente,3
+6,Comparação de modelos com incerteza,Validação cruzada com média e desvio,3
+6,Comparação de modelos com incerteza,Critério explícito de escolha do modelo,2
+6,Comparação de modelos com incerteza,Intervalo de confiança por bootstrap,2
+7,"Ajuste, curvas de aprendizado e limiar por custo",Busca de hiperparâmetros correta e sem uso do teste,3
+7,"Ajuste, curvas de aprendizado e limiar por custo",Curvas de aprendizado e diagnóstico,3
+7,"Ajuste, curvas de aprendizado e limiar por custo","Limiar escolhido por custo, na validação",3
+7,"Ajuste, curvas de aprendizado e limiar por custo",Clareza,1
+8,"Avaliação final, calibração, equidade e análise de erros",Teste aberto uma única vez e métricas corretas,3
+8,"Avaliação final, calibração, equidade e análise de erros",Calibração analisada,2
+8,"Avaliação final, calibração, equidade e análise de erros",Análise por subgrupos (equidade),3
+8,"Avaliação final, calibração, equidade e análise de erros",Análise de erros e limitações,2
+9,Aprendizado não supervisionado aplicado ao problema,Pré-processamento e PCA corretos,2
+9,Aprendizado não supervisionado aplicado ao problema,Duas técnicas aplicadas com critérios numéricos,3
+9,Aprendizado não supervisionado aplicado ao problema,Descrição e interpretação dos perfis ou anomalias,3
+9,Aprendizado não supervisionado aplicado ao problema,Ações de negócio coerentes,2
+10,"Entrega final: repositório, model card, relatório e plano de monitoramento",Repositório organizado e reprodutível,3
+10,"Entrega final: repositório, model card, relatório e plano de monitoramento",Model card completo,2
+10,"Entrega final: repositório, model card, relatório e plano de monitoramento",Plano de monitoramento coerente,2
+10,"Entrega final: repositório, model card, relatório e plano de monitoramento","Relatório e apresentação claros, com autoria",3
