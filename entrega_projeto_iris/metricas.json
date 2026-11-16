@@ -1,0 +1,15 @@
+{
+  "modelo_classificacao": "Regressão logística",
+  "acuracia_teste": 0.9333,
+  "menor_recall_por_especie": 0.9,
+  "ic95_acuracia_bootstrap": [
+    0.833,
+    1.0
+  ],
+  "modelo_regressao": "Regressão linear",
+  "r2_teste": 0.9699,
+  "mae_teste_cm": 0.2309,
+  "semente": 42,
+  "flores_treino_validacao": 120,
+  "flores_teste": 30
+}
