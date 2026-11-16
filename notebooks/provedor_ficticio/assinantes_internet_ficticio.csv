@@ -1,0 +1,1213 @@
+id_cliente,idade,zona,plano,contrato,forma_pagamento,tempo_cliente_meses,mensalidade_reais,horas_online_dia,dispositivos_conectados,chamados_suporte_6m,atrasos_pagamento_12m,nota_satisfacao,consumo_gb,cancelou
+CLI0001,28,Norte,Premium,Mensal,Boleto,16,209.9,6.4,4,0,1,7.0,153.4,0
+CLI0002,51,Oeste,Intermediário,Mensal,Cartão,14,119.9,4.6,7,2,0,7.0,242.3,0
+CLI0003,31,Centro-Sul,Premium,Mensal,Débito automático,8,199.9,7.8,5,0,0,7.0,199.0,1
+CLI0004,20,Centro-Sul,Intermediário,Anual,Cartão,4,119.9,5.8,2,0,1,7.0,228.3,0
+CLI0005,49,Norte,Básico,Anual,Cartão,13,79.9,1.9,4,3,0,5.0,40.8,0
+CLI0006,44,Centro-Sul,Intermediário,Anual,Cartão,8,129.9,9.3,2,3,0,7.0,135.2,0
+CLI0007,26,Sul,Intermediário,Mensal,Boleto,27,129.9,6.6,2,0,0,9.0,159.7,0
+CLI0008,26,Norte,Básico,Mensal,Cartão,44,79.9,5.8,3,2,1,6.0,78.2,0
+CLI0009,51,Sul,Intermediário,Anual,Cartão,27,119.9,1.7,2,1,0,9.0,59.8,0
+CLI0010,52,Norte,Básico,Mensal,Pix,14,79.9,3.6,10,1,1,5.0,224.2,0
+CLI0011,40,Oeste,Intermediário,Mensal,Boleto,13,109.9,5.2,7,2,1,6.0,258.4,0
+CLI0012,40,Norte,Premium,Anual,Boleto,7,209.9,10.0,1,2,1,5.0,230.2,1
+CLI0013,25,Sul,Premium,Mensal,Pix,28,199.9,4.8,2,0,0,6.0,107.1,0
+CLI0014,25,Centro-Sul,Básico,Anual,Pix,38,79.9,5.8,2,1,3,4.0,125.0,0
+CLI0015,42,Oeste,Intermediário,Anual,Cartão,3,109.9,4.5,11,0,0,7.0,512.4,0
+CLI0016,55,Sul,Básico,Anual,Pix,16,79.9,0.8,1,2,0,8.0,50.5,0
+CLI0017,40,Oeste,Intermediário,Anual,Pix,72,119.9,3.8,5,3,0,6.0,101.7,0
+CLI0018,59,Oeste,Básico,Mensal,Débito automático,12,69.9,2.8,1,0,0,7.0,28.7,0
+CLI0019,24,Norte,Básico,Anual,Cartão,17,79.9,7.4,5,3,1,6.0,164.4,0
+CLI0020,24,Norte,Premium,Anual,Débito automático,32,189.9,5.6,6,1,0,5.0,209.1,0
+CLI0021,25,Centro-Sul,Intermediário,Anual,Pix,48,119.9,6.0,3,1,0,8.0,169.2,0
+CLI0022,38,Norte,Premium,Anual,Pix,3,199.9,4.5,10,1,0,,513.4,1
+CLI0023,29,Centro-Sul,Premium,Anual,Pix,9,189.9,10.4,3,1,1,6.0,199.7,0
+CLI0024,36,Oeste,Premium,Anual,Boleto,49,199.9,9.5,4,0,1,8.0,228.0,0
+CLI0025,22,Sul,Básico,Anual,Pix,11,79.9,6.6,2,3,0,7.0,68.7,0
+CLI0026,51,Oeste,Básico,Mensal,Pix,14,79.9,1.5,2,2,0,7.0,50.6,0
+CLI0027,30,Oeste,Intermediário,Anual,Débito automático,27,129.9,3.6,6,1,0,7.0,191.8,0
+CLI0028,60,Leste,Básico,Anual,,57,79.9,2.4,2,2,2,8.0,38.6,0
+CLI0029,50,Centro-Sul,Básico,Mensal,Débito automático,28,69.9,2.0,1,1,1,10.0,30.2,0
+CLI0030,25,Oeste,Intermediário,Mensal,Boleto,19,129.9,5.3,3,3,1,6.0,109.0,0
+CLI0031,23,Norte,Premium,Mensal,Débito automático,29,189.9,6.6,2,4,1,5.0,262.6,1
+CLI0032,32,Norte,Premium,Anual,Pix,18,189.9,9.4,2,2,0,7.0,187.9,0
+CLI0033,42,Sul,Básico,Mensal,Pix,11,89.9,2.0,3,0,0,7.0,69.1,0
+CLI0034,41,Norte,Premium,Mensal,Pix,38,199.9,3.8,11,1,1,8.0,525.9,0
+CLI0035,38,Norte,Intermediário,Mensal,Débito automático,6,129.9,3.2,5,3,1,8.0,203.1,0
+CLI0036,44,Centro-Sul,Intermediário,Mensal,Boleto,51,119.9,0.8,1,0,1,4.0,27.4,0
+CLI0037,41,Oeste,Básico,Anual,Cartão,39,79.9,2.0,2,1,0,7.0,56.2,0
+CLI0038,48,Centro-Sul,Intermediário,Mensal,Débito automático,8,119.9,4.6,8,1,0,10.0,194.2,0
+CLI0039,55,Leste,Básico,Mensal,Boleto,1,69.9,2.4,4,0,0,9.0,120.6,0
+CLI0040,28,Norte,Premium,Anual,Pix,10,209.9,6.7,4,3,0,7.0,275.9,1
+CLI0041,37,Oeste,Premium,Mensal,Cartão,24,199.9,3.6,13,0,0,6.0,519.3,0
+CLI0042,26,Sul,Premium,Mensal,Pix,21,199.9,6.8,1,0,0,9.0,95.4,0
+CLI0043,19,Norte,Premium,Mensal,Débito automático,3,199.9,6.3,3,2,0,8.0,230.0,0
+CLI0044,45,Oeste,Básico,Anual,Boleto,10,89.9,0.8,1,1,0,8.0,37.1,0
+CLI0045,26,Centro-Sul,Intermediário,Anual,Pix,46,119.9,7.0,2,0,0,7.0,139.5,0
+CLI0046,24,Centro-Sul,Intermediário,Mensal,Cartão,12,129.9,,3,0,0,9.0,137.1,0
+CLI0047,37,Norte,Intermediário,Mensal,Pix,3,119.9,3.8,10,0,0,7.0,326.9,1
+CLI0048,48,Norte,Básico,Mensal,Boleto,34,79.9,2.3,2,2,1,5.0,60.2,0
+CLI0049,22,Sul,Básico,Mensal,Boleto,26,79.9,5.6,1,1,1,8.0,50.1,0
+CLI0050,46,Oeste,Básico,Mensal,Cartão,11,69.9,1.8,2,0,0,10.0,42.4,1
+CLI0051,31,Sul,Intermediário,Mensal,Boleto,3,129.9,1.2,1,0,2,6.0,38.1,1
+CLI0052,41,Centro-Sul,Básico,Mensal,Pix,23,69.9,1.1,3,0,0,6.0,39.5,0
+CLI0053,28,Oeste,Premium,Anual,Boleto,20,199.9,6.9,2,0,2,6.0,134.6,0
+CLI0054,22,Leste,Intermediário,Anual,Débito automático,30,119.9,6.1,8,1,0,,287.2,0
+CLI0055,25,Centro-Sul,Intermediário,Mensal,Débito automático,18,119.9,7.0,1,0,1,6.0,114.1,1
+CLI0056,23,Oeste,Premium,Anual,Pix,15,199.9,6.5,3,1,0,9.0,120.0,0
+CLI0057,31,Oeste,Intermediário,Mensal,Débito automático,24,129.9,4.5,8,0,1,7.0,315.4,0
+CLI0058,40,Sul,Premium,Anual,Débito automático,4,199.9,3.9,10,0,2,8.0,400.8,0
+CLI0059,55,Sul,Básico,Mensal,Pix,12,69.9,1.7,3,0,0,7.0,47.1,1
+CLI0060,58,Centro-Sul,Básico,Anual,Pix,30,79.9,2.2,1,1,0,8.0,31.0,0
+CLI0061,24,Sul,Premium,Mensal,Cartão,45,189.9,6.2,3,0,0,9.0,152.5,0
+CLI0062,49,Sul,Premium,Anual,Pix,7,199.9,4.1,8,1,0,,442.7,0
+CLI0063,55,Oeste,Intermediário,Anual,Pix,6,119.9,3.0,4,1,0,,76.5,0
+CLI0064,21,Centro-Sul,Básico,Mensal,Cartão,15,79.9,6.3,2,0,0,8.0,107.7,0
+CLI0065,28,Norte,Intermediário,Mensal,Cartão,29,129.9,7.6,1,1,0,7.0,125.3,0
+CLI0066,53,Centro-Sul,Intermediário,Anual,Boleto,60,109.9,4.7,10,0,2,9.0,327.8,0
+CLI0067,33,Centro-Sul,Intermediário,Mensal,Pix,1,119.9,3.7,4,2,0,6.0,76.4,1
+CLI0068,43,Sul,Básico,Mensal,Débito automático,72,79.9,2.9,1,0,0,9.0,30.7,0
+CLI0069,43,Sul,Intermediário,Anual,Boleto,24,109.9,2.8,1,1,1,8.0,74.2,0
+CLI0070,43,Sul,Básico,Mensal,Boleto,51,79.9,3.5,8,3,0,6.0,200.1,0
+CLI0071,55,Norte,Básico,Mensal,Débito automático,48,79.9,1.6,2,3,0,,39.3,0
+CLI0072,36,Leste,Intermediário,Mensal,Boleto,20,109.9,4.9,5,0,0,6.0,129.6,0
+CLI0073,26,Norte,Premium,Mensal,Pix,15,189.9,8.9,4,1,2,7.0,495.9,1
+CLI0074,57,Norte,Intermediário,Mensal,Cartão,30,119.9,2.2,1,0,0,7.0,32.3,0
+CLI0075,57,Norte,Básico,Mensal,Cartão,24,79.9,1.2,3,2,0,7.0,45.3,0
+CLI0076,64,Sul,Básico,Anual,Boleto,12,79.9,2.3,2,0,1,7.0,44.6,0
+CLI0077,62,Oeste,Básico,Mensal,Boleto,20,69.9,,1,2,0,7.0,24.2,0
+CLI0078,29,Oeste,Intermediário,Anual,Pix,16,109.9,7.3,4,1,0,7.0,140.2,0
+CLI0079,36,Centro-Sul,Intermediário,Anual,Cartão,22,129.9,4.3,7,0,2,7.0,185.9,0
+CLI0080,22,Norte,Básico,Anual,Pix,45,79.9,6.4,3,0,1,8.0,138.6,0
+CLI0081,23,Leste,Intermediário,Mensal,Débito automático,16,109.9,,1,0,0,9.0,83.7,0
+CLI0082,58,Leste,Intermediário,Mensal,Pix,26,119.9,4.4,8,1,1,5.0,142.6,1
+CLI0083,28,Sul,Intermediário,Mensal,Cartão,20,119.9,7.3,2,0,0,9.0,75.5,0
+CLI0084,38,Centro-Sul,Básico,Anual,Cartão,20,79.9,1.4,3,2,0,5.0,41.1,0
+CLI0085,51,Centro-Sul,Básico,Anual,Boleto,17,79.9,2.4,1,1,0,4.0,22.4,0
+CLI0086,40,Sul,Básico,Mensal,Pix,31,89.9,1.7,1,1,0,10.0,44.4,0
+CLI0087,28,Leste,Premium,Anual,Cartão,1,199.9,7.1,3,3,1,5.0,243.4,1
+CLI0088,40,Leste,Intermediário,Mensal,Débito automático,31,129.9,3.6,7,1,0,7.0,189.9,0
+CLI0089,46,Sul,Intermediário,Mensal,Pix,25,119.9,1.0,1,2,0,4.0,36.5,1
+CLI0090,37,Oeste,Premium,Mensal,Boleto,24,209.9,3.9,10,0,2,7.0,618.2,0
+CLI0091,46,Oeste,Intermediário,Mensal,Cartão,35,119.9,1.7,1,1,2,7.0,53.5,0
+CLI0092,25,Centro-Sul,Premium,Anual,Pix,4,199.9,6.5,1,3,0,7.0,90.9,1
+CLI0093,48,Leste,Intermediário,Anual,Débito automático,44,129.9,5.3,7,2,1,5.0,169.4,1
+CLI0094,38,Norte,Intermediário,Mensal,Cartão,17,109.9,3.4,5,0,0,7.0,155.9,0
+CLI0095,66,Leste,Intermediário,Mensal,Pix,16,129.9,1.6,2,1,2,7.0,48.4,1
+CLI0096,24,Leste,Premium,Anual,,10,199.9,6.5,2,0,2,8.0,181.5,0
+CLI0097,34,Centro-Sul,Intermediário,Anual,Débito automático,11,109.9,4.1,6,0,0,8.0,131.2,0
+CLI0098,53,Norte,Básico,Mensal,Pix,4,69.9,1.2,1,2,1,8.0,23.9,1
+CLI0099,58,Norte,Básico,Mensal,Pix,22,69.9,1.9,1,4,0,6.0,36.0,1
+CLI0100,39,Leste,Intermediário,Anual,Cartão,13,119.9,9.1,8,0,0,10.0,366.2,0
+CLI0101,32,Centro-Sul,Premium,Mensal,Débito automático,39,189.9,9.1,2,3,1,6.0,122.2,1
+CLI0102,19,Sul,Intermediário,Mensal,Pix,27,119.9,6.7,4,0,0,9.0,145.5,0
+CLI0103,45,Norte,Básico,Mensal,Boleto,24,89.9,2.3,2,5,2,6.0,41.6,1
+CLI0104,34,Norte,Premium,Mensal,Pix,15,189.9,10.3,3,0,0,6.0,445.8,0
+CLI0105,19,Leste,Premium,Mensal,Boleto,18,199.9,6.2,1,0,1,,96.7,0
+CLI0106,24,Oeste,Premium,Mensal,Pix,59,209.9,6.6,2,1,1,6.0,151.0,0
+CLI0107,39,Norte,Intermediário,Mensal,Pix,15,109.9,4.5,4,1,0,6.0,213.8,0
+CLI0108,64,Centro-Sul,Básico,Mensal,Cartão,1,79.9,0.9,6,0,0,7.0,51.6,1
+CLI0109,49,Centro-Sul,Básico,Anual,Cartão,17,89.9,2.4,1,0,0,8.0,43.3,0
+CLI0110,30,Centro-Sul,Premium,Mensal,Débito automático,9,209.9,,1,1,0,5.0,180.4,1
+CLI0111,37,Norte,Premium,Mensal,Débito automático,16,199.9,3.2,12,2,0,7.0,762.7,0
+CLI0112,52,Leste,Básico,Anual,Cartão,21,79.9,0.3,2,1,0,7.0,66.7,0
+CLI0113,47,Leste,Básico,Anual,Pix,9,89.9,3.2,1,4,1,7.0,50.9,0
+CLI0114,43,Centro-Sul,Intermediário,Anual,Boleto,3,119.9,3.8,8,0,0,7.0,241.6,0
+CLI0115,55,Oeste,Básico,Mensal,Cartão,18,79.9,3.2,1,1,0,9.0,28.3,0
+CLI0116,31,Centro-Sul,Premium,Anual,Débito automático,54,199.9,10.6,2,1,0,8.0,221.6,0
+CLI0117,22,Sul,Intermediário,Anual,Pix,21,119.9,6.0,2,2,0,7.0,90.6,0
+CLI0118,26,Leste,Intermediário,Anual,Boleto,26,119.9,6.3,2,0,2,9.0,69.4,0
+CLI0119,0,Leste,Intermediário,Mensal,Cartão,16,119.9,5.0,10,2,1,9.0,210.0,0
+CLI0120,23,Norte,Premium,Mensal,Cartão,29,199.9,7.1,1,2,0,7.0,104.6,0
+CLI0121,41,Leste,Básico,Mensal,Boleto,35,79.9,2.8,12,0,0,7.0,355.2,0
+CLI0122,25,Norte,Premium,Anual,Débito automático,47,209.9,7.2,3,1,0,8.0,279.3,0
+CLI0123,41,Sul,Básico,Mensal,Boleto,57,79.9,2.3,1,1,1,5.0,30.3,0
+CLI0124,47,Centro-Sul,Básico,Mensal,Cartão,27,89.9,5.2,7,1,0,6.0,179.3,0
+CLI0125,68,Norte,Básico,Anual,Pix,48,79.9,3.1,1,1,0,9.0,20.0,0
+CLI0126,42,Oeste,Básico,Anual,Boleto,39,79.9,4.8,9,1,1,8.0,197.3,0
+CLI0127,53,Leste,Básico,Anual,Cartão,30,69.9,2.0,3,2,0,6.0,23.5,0
+CLI0128,48,Leste,Básico,Anual,Pix,20,79.9,0.9,2,0,0,10.0,71.8,0
+CLI0129,49,Sul,Intermediário,Mensal,Cartão,2,129.9,1.6,1,0,0,6.0,44.0,1
+CLI0130,37,Norte,Básico,Anual,Cartão,72,79.9,4.3,11,0,0,9.0,384.2,0
+CLI0131,54,Centro-Sul,Básico,Mensal,Pix,23,79.9,2.1,1,0,1,7.0,39.0,1
+CLI0132,36,Sul,Premium,Mensal,Débito automático,14,189.9,9.8,3,0,1,10.0,533.8,0
+CLI0133,41,Centro-Sul,Intermediário,Mensal,Débito automático,14,119.9,3.8,4,1,1,6.0,92.7,0
+CLI0134,47,Oeste,Básico,Anual,Boleto,35,69.9,1.2,3,1,1,7.0,35.0,0
+CLI0135,39,Centro-Sul,Intermediário,Mensal,Pix,7,119.9,4.0,5,1,1,5.0,245.4,1
+CLI0136,44,Centro-Sul,Básico,Mensal,Pix,53,69.9,1.8,3,0,1,10.0,35.6,0
+CLI0137,26,Norte,Intermediário,Mensal,Cartão,27,129.9,9.1,3,1,0,7.0,270.6,0
+CLI0138,43,Oeste,Premium,Mensal,Boleto,12,189.9,3.5,7,2,0,8.0,241.4,1
+CLI0139,22,Centro-Sul,Premium,Anual,Pix,31,199.9,5.6,4,1,0,7.0,234.1,0
+CLI0140,58,Norte,Básico,Mensal,Cartão,37,89.9,3.0,2,1,0,7.0,28.4,0
+CLI0141,49,Norte,Premium,Mensal,Débito automático,11,209.9,4.0,7,0,0,5.0,540.1,1
+CLI0142,48,Centro-Sul,Intermediário,Anual,Boleto,31,119.9,3.6,10,0,1,7.0,289.8,0
+CLI0143,40,Centro-Sul,Intermediário,Mensal,Boleto,16,129.9,9.8,4,1,0,7.0,176.6,0
+CLI0144,44,Sul,Premium,Mensal,Débito automático,16,189.9,2.5,8,4,0,6.0,313.7,1
+CLI0145,47,Oeste,Intermediário,Mensal,Débito automático,17,109.9,3.4,7,2,1,10.0,144.1,0
+CLI0146,49,Norte,Básico,Anual,Cartão,1,89.9,1.3,2,3,1,7.0,43.4,0
+CLI0147,43,Norte,Básico,Anual,Pix,44,69.9,1.6,4,0,0,9.0,42.6,0
+CLI0148,52,Centro-Sul,Intermediário,Mensal,Pix,16,119.9,5.3,4,0,1,7.0,120.8,0
+CLI0149,43,Norte,Premium,Anual,Boleto,16,209.9,4.0,6,1,1,5.0,178.9,1
+CLI0150,55,Norte,Básico,Mensal,Pix,49,79.9,1.3,2,4,0,5.0,28.8,1
+CLI0151,22,Sul,Premium,Anual,Pix,28,189.9,6.9,3,0,0,7.0,149.1,0
+CLI0152,37,Norte,Premium,Mensal,,10,199.9,10.2,1,2,2,6.0,226.0,1
+CLI0153,50,Norte,Básico,Mensal,Débito automático,26,69.9,0.9,1,4,0,5.0,26.6,0
+CLI0154,51,Oeste,Premium,Mensal,Débito automático,29,199.9,3.9,5,4,0,3.0,153.0,1
+CLI0155,40,Norte,Intermediário,Mensal,Cartão,18,119.9,1.5,3,1,1,9.0,74.7,0
+CLI0156,25,Oeste,Premium,Mensal,Boleto,66,189.9,6.5,4,2,2,6.0,315.7,1
+CLI0157,46,Oeste,Básico,Anual,Débito automático,18,69.9,3.2,1,2,0,6.0,30.5,0
+CLI0158,26,Centro-Sul,Intermediário,Anual,Cartão,21,119.9,5.5,3,2,0,5.0,127.0,0
+CLI0159,27,Oeste,Intermediário,Mensal,Boleto,21,119.9,6.2,2,0,1,7.0,80.2,0
+CLI0160,27,Norte,Intermediário,Anual,Pix,35,119.9,5.8,5,1,0,6.0,173.0,0
+CLI0161,54,Centro-Sul,Intermediário,Anual,Pix,9,129.9,1.6,1,2,0,5.0,55.1,0
+CLI0162,42,Oeste,Premium,Anual,Boleto,39,199.9,8.1,4,2,0,7.0,116.9,0
+CLI0163,54,Oeste,Básico,Mensal,Boleto,72,79.9,2.3,2,1,1,6.0,31.6,0
+CLI0164,39,Centro-Sul,Básico,Mensal,Débito automático,5,79.9,2.1,1,1,1,8.0,35.0,0
+CLI0165,48,Norte,Premium,Anual,Débito automático,10,189.9,3.2,8,1,2,6.0,311.3,1
+CLI0166,39,Sul,Intermediário,Mensal,Cartão,5,129.9,4.9,6,0,1,8.0,263.5,0
+CLI0167,22,Leste,Básico,Mensal,Boleto,2,89.9,6.7,3,2,1,7.0,66.7,1
+CLI0168,26,Leste,Básico,Mensal,Cartão,10,79.9,6.8,4,2,1,7.0,202.5,1
+CLI0169,59,Leste,Básico,Mensal,Cartão,10,79.9,2.4,1,0,0,7.0,38.7,0
+CLI0170,39,Leste,Premium,Mensal,Cartão,37,199.9,9.5,1,0,2,9.0,146.9,0
+CLI0171,55,Leste,Básico,Mensal,Pix,48,89.9,2.3,1,1,0,6.0,21.7,0
+CLI0172,48,Centro-Sul,Intermediário,Mensal,Boleto,25,109.9,5.1,10,1,2,7.0,324.6,1
+CLI0173,56,Norte,Básico,Mensal,Pix,44,79.9,1.1,2,1,0,6.0,47.8,0
+CLI0174,28,Leste,Premium,Mensal,Pix,35,199.9,9.1,4,1,0,7.0,300.8,0
+CLI0175,74,Oeste,Intermediário,Mensal,Pix,12,119.9,1.7,3,1,0,9.0,48.8,0
+CLI0176,50,Oeste,Intermediário,Mensal,Cartão,28,119.9,2.8,1,0,1,8.0,35.7,0
+CLI0177,45,Leste,Intermediário,Mensal,Pix,9,119.9,3.0,6,0,0,9.0,172.8,0
+CLI0178,33,Leste,Premium,Mensal,Cartão,21,199.9,10.4,7,3,0,6.0,583.6,1
+CLI0179,35,Norte,Premium,Anual,Cartão,24,199.9,8.5,3,1,1,8.0,201.1,0
+CLI0180,26,Oeste,Premium,Mensal,Pix,32,199.9,7.0,1,0,0,7.0,125.0,0
+CLI0181,35,Sul,Básico,Mensal,Pix,61,89.9,8.0,3,1,1,6.0,96.1,0
+CLI0182,45,Oeste,Premium,Mensal,,6,199.9,10.2,3,0,0,8.0,190.9,0
+CLI0183,40,Oeste,Básico,Anual,Boleto,20,79.9,5.0,8,0,1,9.0,135.3,0
+CLI0184,46,Sul,Intermediário,Mensal,Pix,54,129.9,1.3,1,1,0,7.0,34.3,0
+CLI0185,22,Centro-Sul,Básico,Anual,Boleto,12,79.9,6.3,2,0,1,9.0,50.3,0
+CLI0186,28,Leste,Intermediário,Mensal,Pix,9,119.9,7.7,2,0,0,8.0,144.1,1
+CLI0187,32,Leste,Premium,Mensal,Cartão,34,199.9,5.1,9,0,1,8.0,397.5,0
+CLI0188,56,Norte,Básico,Mensal,Pix,31,69.9,1.2,1,0,1,6.0,26.1,1
+CLI0189,23,Oeste,Premium,Mensal,Débito automático,5,189.9,,7,2,0,6.0,383.6,1
+CLI0190,55,Norte,Básico,Anual,Boleto,13,79.9,1.7,2,3,1,6.0,29.9,0
+CLI0191,42,Centro-Sul,Intermediário,Anual,Débito automático,8,129.9,8.5,2,1,1,8.0,86.8,0
+CLI0192,56,Norte,Básico,Mensal,Pix,8,79.9,3.3,1,1,0,6.0,40.1,1
+CLI0193,49,Centro-Sul,Básico,Mensal,Pix,29,79.9,0.6,2,2,0,5.0,62.3,0
+CLI0194,20,Norte,Premium,Anual,Cartão,29,209.9,6.9,5,0,0,5.0,393.4,0
+CLI0195,49,Centro-Sul,Básico,Mensal,,20,69.9,1.1,1,2,1,,44.7,1
+CLI0196,50,Centro-Sul,Básico,Mensal,Boleto,6,89.9,2.5,2,2,0,8.0,29.7,0
+CLI0197,44,Norte,Intermediário,Mensal,Boleto,8,109.9,3.5,4,0,0,5.0,94.3,1
+CLI0198,39,Leste,Premium,Mensal,Pix,27,189.9,,1,0,0,8.0,110.2,0
+CLI0199,38,Leste,Básico,Anual,Boleto,5,79.9,1.9,2,4,0,5.0,68.5,0
+CLI0200,59,Centro-Sul,Básico,Mensal,Cartão,3,79.9,1.5,4,0,0,10.0,70.7,0
+CLI0201,24,Sul,Intermediário,Anual,Débito automático,14,119.9,5.2,2,0,1,7.0,91.5,0
+CLI0202,37,Centro-Sul,Premium,Anual,Pix,20,199.9,8.5,1,1,0,8.0,71.6,0
+CLI0203,43,Leste,Intermediário,Mensal,Boleto,4,119.9,3.6,7,1,0,7.0,131.1,0
+CLI0204,63,Sul,Básico,Mensal,Pix,28,69.9,0.3,1,2,0,6.0,30.0,0
+CLI0205,62,Sul,Básico,Mensal,Boleto,19,79.9,1.8,3,2,0,8.0,40.4,0
+CLI0206,60,Leste,Básico,Mensal,Pix,7,79.9,3.3,2,1,1,9.0,42.9,0
+CLI0207,40,Norte,Básico,Mensal,Boleto,22,79.9,2.7,2,3,1,4.0,58.6,1
+CLI0208,20,Oeste,Intermediário,Mensal,Boleto,2,129.9,6.6,3,2,1,8.0,199.8,1
+CLI0209,55,Leste,Intermediário,Anual,Débito automático,15,119.9,1.6,2,1,0,6.0,38.3,0
+CLI0210,43,Oeste,Intermediário,Mensal,,16,119.9,3.3,7,1,1,4.0,212.6,1
+CLI0211,27,Norte,Premium,Mensal,Boleto,21,199.9,4.7,1,0,2,7.0,158.0,1
+CLI0212,44,Sul,Intermediário,Mensal,Boleto,23,119.9,3.4,7,0,0,9.0,275.0,0
+CLI0213,56,Sul,Básico,Anual,Cartão,36,79.9,1.3,2,1,1,5.0,30.7,0
+CLI0214,25,Oeste,Premium,Mensal,Pix,20,189.9,6.2,4,0,1,5.0,236.4,1
+CLI0215,24,Sul,Intermediário,Anual,Boleto,5,119.9,7.5,1,2,2,6.0,129.6,1
+CLI0216,18,Norte,Intermediário,Anual,Boleto,9,109.9,7.5,2,0,4,6.0,133.8,1
+CLI0217,62,Centro-Sul,Básico,Anual,,72,69.9,1.8,3,1,0,9.0,41.6,0
+CLI0218,29,Leste,Básico,Anual,Boleto,4,69.9,2.4,1,0,0,8.0,24.9,0
+CLI0219,27,Leste,Premium,Anual,Boleto,72,199.9,9.7,4,2,1,8.0,249.8,0
+CLI0220,44,Norte,Intermediário,Mensal,Boleto,66,109.9,3.7,8,2,0,7.0,182.7,0
+CLI0221,38,Norte,Básico,Anual,Débito automático,5,79.9,2.5,1,2,0,9.0,27.1,0
+CLI0222,48,Leste,Intermediário,Mensal,Cartão,40,119.9,3.9,3,0,0,7.0,85.1,0
+CLI0223,23,Centro-Sul,Intermediário,Mensal,Pix,28,109.9,6.7,1,0,0,8.0,122.4,0
+CLI0224,37,Oeste,Premium,Anual,Pix,45,199.9,9.7,4,3,0,4.0,261.7,1
+CLI0225,55,Sul,Básico,Mensal,Cartão,9,79.9,3.0,1,2,0,,18.9,0
+CLI0226,40,Centro-Sul,Intermediário,Mensal,Pix,28,119.9,10.0,1,1,0,9.0,117.9,0
+CLI0227,47,Oeste,Básico,Mensal,Débito automático,11,79.9,1.7,2,2,0,,44.2,0
+CLI0228,55,Centro-Sul,Intermediário,Mensal,Pix,7,129.9,3.9,6,1,0,7.0,151.6,0
+CLI0229,23,Leste,Premium,Anual,Pix,22,189.9,6.3,1,1,0,,97.6,0
+CLI0230,56,Sul,Básico,Anual,Boleto,35,89.9,1.6,1,2,1,6.0,21.5,0
+CLI0231,37,Centro-Sul,Básico,Mensal,Cartão,32,79.9,1.5,1,1,0,7.0,46.0,0
+CLI0232,37,Centro-Sul,Básico,Mensal,Pix,42,89.9,4.0,6,1,1,8.0,144.2,0
+CLI0233,34,Sul,Intermediário,Mensal,Boleto,10,129.9,10.0,3,1,1,7.0,155.9,0
+CLI0234,44,Centro-Sul,Intermediário,Anual,Boleto,66,119.9,4.7,14,0,0,7.0,541.7,0
+CLI0235,36,Norte,Intermediário,Mensal,Boleto,21,119.9,10.0,5,2,2,9.0,300.3,0
+CLI0236,24,Norte,Básico,Anual,Boleto,7,79.9,6.0,3,1,2,8.0,76.4,0
+CLI0237,39,Centro-Sul,Básico,Mensal,Pix,40,89.9,4.1,5,1,0,9.0,119.2,0
+CLI0238,22,Centro-Sul,Premium,Mensal,Boleto,19,189.9,6.9,1,1,0,7.0,137.6,1
+CLI0239,50,Oeste,Básico,Mensal,Pix,13,79.9,1.9,1,1,0,6.0,62.3,0
+CLI0240,48,Leste,Básico,Mensal,Boleto,19,69.9,1.7,1,2,1,,32.2,1
+CLI0241,27,Norte,Intermediário,Anual,Pix,3,119.9,7.1,1,1,0,10.0,175.9,0
+CLI0242,18,Oeste,Intermediário,Mensal,Boleto,57,119.9,30.0,3,0,1,6.0,127.6,0
+CLI0243,54,Norte,Premium,Anual,Boleto,30,199.9,2.8,2,1,1,6.0,62.3,0
+CLI0244,41,Norte,Básico,Mensal,Cartão,21,79.9,3.5,10,3,0,5.0,192.4,1
+CLI0245,24,Sul,Intermediário,Anual,Boleto,16,129.9,5.9,4,0,0,9.0,119.8,0
+CLI0246,38,Oeste,Premium,Mensal,Cartão,44,189.9,8.2,3,2,1,8.0,229.7,0
+CLI0247,25,Leste,Básico,Mensal,Pix,59,79.9,8.0,2,1,0,7.0,107.0,0
+CLI0248,47,Leste,Intermediário,Mensal,Débito automático,6,129.9,3.3,9,0,0,7.0,147.7,0
+CLI0249,38,Oeste,Intermediário,Mensal,Pix,21,109.9,3.6,7,1,0,5.0,261.6,0
+CLI0250,40,Leste,Intermediário,Mensal,,27,129.9,4.7,9,2,0,6.0,503.6,0
+CLI0251,27,Norte,Intermediário,Mensal,Pix,44,119.9,6.3,4,3,1,8.0,91.2,0
+CLI0252,34,Norte,Premium,Mensal,Cartão,34,189.9,9.9,4,1,0,8.0,421.5,1
+CLI0253,42,Centro-Sul,Intermediário,Anual,Pix,28,119.9,3.8,9,4,0,7.0,472.0,0
+CLI0254,60,Sul,Intermediário,Anual,Pix,20,129.9,1.3,1,1,0,7.0,21.6,0
+CLI0255,60,Leste,Básico,Anual,Cartão,5,89.9,2.4,3,0,1,7.0,42.6,0
+CLI0256,23,Norte,Intermediário,Anual,Pix,22,129.9,6.2,4,2,0,7.0,126.1,0
+CLI0257,27,Norte,Intermediário,Anual,Cartão,16,119.9,7.0,1,1,0,8.0,127.7,0
+CLI0258,50,Sul,Básico,Mensal,Boleto,6,89.9,1.6,1,0,1,10.0,28.4,0
+CLI0259,55,Norte,Básico,Anual,Pix,59,79.9,1.8,1,1,0,7.0,27.7,0
+CLI0260,43,Oeste,Premium,Mensal,Pix,21,199.9,4.2,9,3,1,6.0,451.1,1
+CLI0261,53,Oeste,Intermediário,Mensal,Pix,33,119.9,1.8,5,1,0,6.0,147.2,0
+CLI0262,23,Sul,Intermediário,Mensal,Boleto,17,119.9,6.8,1,0,1,5.0,94.2,1
+CLI0263,59,Norte,Intermediário,Mensal,Pix,8,129.9,1.8,1,1,0,9.0,34.1,0
+CLI0264,59,Oeste,Básico,Mensal,Débito automático,35,79.9,2.4,2,1,0,10.0,37.1,0
+CLI0265,40,Norte,Básico,Mensal,Boleto,62,79.9,8.4,1,2,1,8.0,95.7,0
+CLI0266,58,Sul,Intermediário,Anual,Cartão,43,129.9,1.7,1,0,1,8.0,26.4,0
+CLI0267,50,Centro-Sul,Básico,Anual,Cartão,29,69.9,1.8,3,1,0,10.0,49.0,0
+CLI0268,45,Leste,Básico,Mensal,Pix,17,79.9,2.4,3,0,0,9.0,41.6,0
+CLI0269,45,Leste,Intermediário,Mensal,Cartão,25,119.9,1.7,2,1,0,9.0,37.2,0
+CLI0270,39,Oeste,Básico,Mensal,Pix,34,69.9,3.1,1,0,0,8.0,23.4,0
+CLI0271,54,Centro-Sul,Básico,Mensal,Boleto,15,79.9,1.7,1,1,1,8.0,27.0,0
+CLI0272,51,Centro-Sul,Intermediário,Mensal,Boleto,34,119.9,1.6,3,0,0,8.0,84.9,0
+CLI0273,48,Oeste,Intermediário,Mensal,Boleto,18,129.9,1.7,3,1,1,8.0,34.9,0
+CLI0274,41,Norte,Intermediário,Anual,Boleto,2,129.9,,12,0,0,6.0,636.2,0
+CLI0275,23,Norte,Intermediário,Mensal,Pix,9,119.9,6.4,3,3,0,,112.1,1
+CLI0276,38,Centro-Sul,Premium,Mensal,Boleto,18,199.9,4.9,9,0,2,6.0,330.2,0
+CLI0277,47,Sul,Básico,Mensal,Boleto,22,79.9,2.6,1,3,1,7.0,41.2,1
+CLI0278,41,Leste,Premium,Mensal,Débito automático,40,199.9,3.7,10,1,1,,688.5,0
+CLI0279,38,Oeste,Premium,Mensal,Cartão,26,209.9,8.1,2,1,0,8.0,257.3,0
+CLI0280,27,Sul,Intermediário,Mensal,Pix,4,119.9,9.9,1,0,1,9.0,147.1,0
+CLI0281,51,Oeste,Básico,Anual,Boleto,34,79.9,2.9,2,0,2,9.0,44.6,0
+CLI0282,54,Norte,Básico,Mensal,,16,89.9,2.7,1,1,0,4.0,39.9,1
+CLI0283,71,Centro-Sul,Básico,Mensal,Cartão,5,79.9,1.2,1,0,1,7.0,54.6,0
+CLI0284,64,Leste,Básico,Mensal,Boleto,34,79.9,1.5,1,0,0,9.0,25.9,0
+CLI0285,44,Leste,Premium,Anual,Pix,38,199.9,4.9,9,1,0,5.0,606.3,0
+CLI0286,56,Centro-Sul,Básico,Mensal,Cartão,23,79.9,4.0,10,0,0,8.0,207.5,0
+CLI0287,49,Sul,Básico,Anual,Cartão,27,79.9,1.6,2,1,1,7.0,30.9,0
+CLI0288,31,Norte,Intermediário,Anual,Cartão,23,109.9,3.1,4,4,0,4.0,178.8,1
+CLI0289,50,Norte,Intermediário,Anual,Cartão,33,119.9,4.6,11,0,1,6.0,438.8,0
+CLI0290,49,Leste,Básico,Anual,Pix,18,89.9,1.4,1,1,0,9.0,33.9,0
+CLI0291,24,Sul,Premium,Mensal,Boleto,2,199.9,5.2,5,2,0,2.0,279.0,1
+CLI0292,51,Centro-Sul,Básico,Mensal,Pix,9,89.9,2.4,3,2,1,7.0,40.4,1
+CLI0293,35,Norte,Premium,Anual,Boleto,10,199.9,8.2,8,3,2,7.0,492.6,1
+CLI0294,53,Leste,Básico,Anual,Pix,16,89.9,1.8,2,0,0,8.0,32.5,0
+CLI0295,23,Sul,Intermediário,Anual,Boleto,17,119.9,6.7,3,1,0,9.0,156.1,0
+CLI0296,36,Norte,Intermediário,Anual,Cartão,55,129.9,,1,0,2,7.0,136.0,0
+CLI0297,31,Norte,Premium,Mensal,Pix,21,199.9,9.6,3,3,0,5.0,212.0,0
+CLI0298,26,Sul,Intermediário,Anual,Pix,27,119.9,6.4,7,0,0,8.0,545.9,0
+CLI0299,20,Leste,Premium,Mensal,Pix,19,199.9,6.4,3,0,1,7.0,185.6,1
+CLI0300,29,Centro-Sul,Intermediário,Mensal,Cartão,23,119.9,6.7,1,0,1,7.0,92.8,0
+CLI0301,19,Centro-Sul,Premium,Mensal,Débito automático,27,209.9,6.7,5,0,1,7.0,438.4,0
+CLI0302,52,Leste,Básico,Anual,Débito automático,43,79.9,1.0,4,0,0,7.0,41.3,0
+CLI0303,40,Norte,Premium,Anual,Débito automático,43,209.9,3.7,2,1,0,6.0,81.1,0
+CLI0304,40,Centro-Sul,Premium,Anual,Cartão,5,199.9,4.7,9,0,1,6.0,471.7,0
+CLI0305,33,Norte,Premium,Mensal,Boleto,11,199.9,9.8,3,3,2,6.0,164.5,1
+CLI0306,38,Sul,Básico,Anual,Pix,16,79.9,,10,0,1,6.0,287.3,0
+CLI0307,46,Oeste,Intermediário,Mensal,Boleto,40,119.9,4.2,10,2,0,5.0,649.3,0
+CLI0308,21,Leste,Intermediário,Mensal,Pix,25,109.9,6.3,4,1,0,6.0,287.9,0
+CLI0309,52,Centro-Sul,Básico,Anual,Boleto,17,89.9,2.2,1,2,2,6.0,44.4,0
+CLI0310,34,Norte,Básico,Anual,Pix,7,89.9,4.0,1,2,2,7.0,69.4,0
+CLI0311,41,Sul,Intermediário,Mensal,Boleto,35,109.9,5.0,8,0,1,9.0,313.4,0
+CLI0312,44,Leste,Premium,Anual,Débito automático,45,199.9,4.5,6,1,0,8.0,198.3,0
+CLI0313,69,Norte,Básico,Mensal,Pix,9,79.9,2.3,4,3,0,7.0,90.0,1
+CLI0314,45,Oeste,Intermediário,Anual,Boleto,4,109.9,4.1,7,1,0,7.0,145.9,0
+CLI0315,31,Centro-Sul,Intermediário,Mensal,Cartão,19,129.9,2.1,3,2,0,8.0,102.0,0
+CLI0316,66,Norte,Básico,Mensal,,20,79.9,0.3,1,3,0,7.0,20.8,1
+CLI0317,49,Norte,Intermediário,Anual,Débito automático,53,119.9,4.8,9,0,0,7.0,263.9,0
+CLI0318,28,Sul,Premium,Mensal,Cartão,12,199.9,6.8,4,1,1,6.0,264.6,1
+CLI0319,53,Oeste,Intermediário,Anual,Pix,11,119.9,2.2,1,1,0,9.0,80.2,0
+CLI0320,35,Norte,Premium,Mensal,Cartão,10,199.9,9.3,2,0,0,8.0,298.1,0
+CLI0321,40,Norte,Intermediário,Mensal,Pix,7,119.9,9.9,4,0,0,9.0,244.0,0
+CLI0322,43,Oeste,Intermediário,Mensal,Boleto,18,109.9,4.3,4,1,0,6.0,111.9,1
+CLI0323,59,Centro-Sul,Básico,Mensal,Débito automático,37,79.9,2.7,1,2,0,6.0,43.0,0
+CLI0324,41,Centro-Sul,Premium,Mensal,Pix,38,209.9,4.8,10,1,0,6.0,799.5,0
+CLI0325,23,Oeste,Premium,Anual,Pix,8,199.9,5.9,2,1,0,8.0,83.6,0
+CLI0326,22,Oeste,Premium,Mensal,Pix,41,199.9,6.7,4,1,1,6.0,225.1,0
+CLI0327,20,Norte,Básico,Mensal,Boleto,21,79.9,5.4,1,2,0,6.0,47.3,0
+CLI0328,36,Centro-Sul,Premium,Anual,Boleto,3,209.9,,11,1,1,10.0,565.0,0
+CLI0329,18,Oeste,Premium,Anual,Boleto,34,199.9,6.1,3,0,2,,126.1,0
+CLI0330,43,Centro-Sul,Básico,Anual,Boleto,43,89.9,1.4,1,2,0,8.0,19.4,0
+CLI0331,26,Leste,Intermediário,Mensal,Boleto,13,119.9,6.8,2,1,0,6.0,77.3,0
+CLI0332,43,Oeste,Básico,Anual,Pix,21,79.9,0.5,2,2,2,4.0,30.8,0
+CLI0333,20,Leste,Intermediário,Mensal,Cartão,17,129.9,7.1,4,1,0,9.0,221.8,0
+CLI0334,48,Norte,Básico,Mensal,Pix,22,89.9,9.5,1,1,0,4.0,65.9,1
+CLI0335,58,Oeste,Básico,Mensal,Cartão,17,89.9,2.5,2,1,1,6.0,31.6,1
+CLI0336,25,Sul,Intermediário,Anual,Boleto,24,119.9,5.1,2,1,2,6.0,105.8,1
+CLI0337,47,Oeste,Intermediário,Mensal,Cartão,2,119.9,2.9,2,0,0,7.0,65.9,0
+CLI0338,26,Norte,Premium,Anual,Boleto,13,199.9,5.2,4,0,0,7.0,317.4,1
+CLI0339,63,Sul,Intermediário,Mensal,Débito automático,18,119.9,,4,0,0,7.0,90.2,0
+CLI0340,35,Norte,Premium,Mensal,Pix,31,199.9,9.8,2,0,0,6.0,150.9,1
+CLI0341,50,Centro-Sul,Básico,Mensal,Boleto,2,79.9,2.5,2,0,1,8.0,35.8,0
+CLI0342,32,Centro-Sul,Intermediário,Anual,Pix,43,119.9,8.3,4,0,0,9.0,244.4,0
+CLI0343,19,Norte,Intermediário,Mensal,Cartão,21,119.9,6.0,9,1,0,,342.2,0
+CLI0344,25,Centro-Sul,Premium,Anual,Boleto,41,189.9,3.4,8,0,0,8.0,309.8,0
+CLI0345,21,Oeste,Premium,Mensal,Boleto,26,199.9,5.8,3,1,2,8.0,104.3,1
+CLI0346,20,Centro-Sul,Premium,Mensal,Boleto,51,199.9,5.8,2,0,1,8.0,96.6,0
+CLI0347,35,Norte,Intermediário,Anual,Pix,28,109.9,9.2,6,3,1,6.0,459.7,0
+CLI0348,56,Oeste,Básico,Anual,Pix,4,79.9,2.7,2,1,0,,44.7,0
+CLI0349,42,Centro-Sul,Intermediário,Mensal,Pix,32,129.9,4.2,4,1,0,9.0,91.3,0
+CLI0350,36,Leste,Básico,Mensal,Boleto,22,79.9,2.2,4,1,1,8.0,60.8,0
+CLI0351,18,Sul,Intermediário,Anual,Cartão,12,119.9,5.6,2,2,0,4.0,176.5,1
+CLI0352,54,Centro-Sul,Intermediário,Anual,Cartão,23,129.9,3.2,1,0,0,8.0,39.7,0
+CLI0353,43,Norte,Básico,Anual,Boleto,28,79.9,4.6,5,2,1,7.0,125.7,0
+CLI0354,43,Centro-Sul,Intermediário,Mensal,Pix,24,119.9,3.9,5,0,0,,165.8,0
+CLI0355,48,Oeste,Intermediário,Anual,Boleto,5,119.9,4.3,8,1,1,7.0,365.5,0
+CLI0356,35,Norte,Básico,Anual,Boleto,54,69.9,2.8,4,0,0,9.0,59.2,0
+CLI0357,25,Sul,Intermediário,Mensal,Pix,35,119.9,5.0,1,0,0,7.0,49.9,0
+CLI0358,23,Oeste,Intermediário,Anual,Boleto,20,119.9,8.0,2,2,2,7.0,97.4,0
+CLI0359,32,Leste,Intermediário,Mensal,Pix,16,129.9,4.3,13,2,1,5.0,911.1,1
+CLI0360,43,Sul,Intermediário,Mensal,Pix,52,119.9,4.4,9,0,0,6.0,549.6,1
+CLI0361,33,Centro-Sul,Premium,Anual,Pix,24,199.9,10.2,3,0,1,9.0,336.8,0
+CLI0362,61,Oeste,Intermediário,Mensal,Débito automático,6,119.9,3.6,1,2,1,8.0,39.5,1
+CLI0363,62,Oeste,Básico,Mensal,Pix,52,79.9,1.7,1,1,0,6.0,42.4,0
+CLI0364,51,Leste,Básico,Anual,Pix,14,69.9,1.5,2,1,2,8.0,33.5,0
+CLI0365,20,Leste,Premium,Anual,Pix,6,189.9,6.5,3,2,1,7.0,147.7,1
+CLI0366,34,Centro-Sul,Intermediário,Mensal,Pix,24,119.9,5.4,5,1,0,4.0,148.9,1
+CLI0367,21,Oeste,Intermediário,Mensal,Cartão,11,119.9,6.7,3,1,0,5.0,121.0,0
+CLI0368,26,Leste,Premium,Mensal,Cartão,18,199.9,6.2,4,3,0,7.0,173.0,1
+CLI0369,60,Oeste,Básico,Mensal,Cartão,27,79.9,1.6,1,2,0,5.0,43.0,0
+CLI0370,29,Oeste,Premium,Anual,Pix,1,199.9,9.9,1,0,0,7.0,152.6,0
+CLI0371,25,Leste,Intermediário,Mensal,Cartão,22,129.9,6.0,2,3,1,6.0,65.0,0
+CLI0372,44,Sul,Intermediário,Anual,Débito automático,44,119.9,0.5,2,0,0,9.0,55.5,0
+CLI0373,36,Centro-Sul,Intermediário,Mensal,Pix,6,109.9,6.5,8,0,0,8.0,253.4,1
+CLI0374,39,Centro-Sul,Básico,Anual,Cartão,1,79.9,0.8,1,1,1,9.0,24.4,0
+CLI0375,45,Norte,Básico,Mensal,Cartão,36,89.9,2.7,3,2,0,6.0,70.2,0
+CLI0376,64,Centro-Sul,Básico,Anual,Pix,21,79.9,1.8,1,3,0,6.0,23.8,1
+CLI0377,35,Leste,Premium,Anual,Pix,30,199.9,10.0,2,0,0,9.0,182.9,0
+CLI0378,46,Norte,Premium,Anual,Pix,14,209.9,3.7,6,3,2,7.0,203.7,0
+CLI0379,37,Oeste,Premium,Mensal,Boleto,24,189.9,3.7,7,2,0,8.0,242.1,0
+CLI0380,26,Sul,Intermediário,Anual,Débito automático,52,109.9,5.2,5,0,0,7.0,150.2,0
+CLI0381,48,Oeste,Intermediário,Mensal,Débito automático,30,119.9,2.9,4,2,0,8.0,44.2,0
+CLI0382,37,Norte,Premium,Anual,Débito automático,7,199.9,9.4,1,0,0,7.0,150.3,0
+CLI0383,28,Sul,Intermediário,Mensal,Pix,42,119.9,7.3,5,0,1,8.0,354.0,0
+CLI0384,39,Oeste,Intermediário,Mensal,Boleto,19,119.9,3.8,9,0,1,8.0,352.6,0
+CLI0385,41,Oeste,Intermediário,Mensal,Débito automático,2,119.9,4.6,7,0,1,9.0,189.1,0
+CLI0386,29,Centro-Sul,Intermediário,Mensal,Boleto,10,119.9,9.1,1,4,2,6.0,139.2,1
+CLI0387,22,Oeste,Intermediário,Anual,Boleto,8,119.9,4.7,2,1,0,8.0,111.2,0
+CLI0388,36,Centro-Sul,Premium,Mensal,Pix,18,189.9,10.3,3,2,1,6.0,206.3,1
+CLI0389,47,Norte,Básico,Mensal,Cartão,43,79.9,3.2,3,3,0,7.0,87.4,0
+CLI0390,43,Centro-Sul,Básico,Anual,Pix,35,79.9,10.3,5,2,0,,226.6,0
+CLI0391,24,Oeste,Intermediário,Anual,Pix,12,129.9,6.9,2,1,1,8.0,106.8,0
+CLI0392,47,Centro-Sul,Básico,Mensal,Boleto,28,79.9,1.7,1,0,1,8.0,53.6,1
+CLI0393,46,Norte,Intermediário,Mensal,Pix,13,119.9,3.8,5,1,1,5.0,66.7,0
+CLI0394,27,Leste,Intermediário,Mensal,Débito automático,16,129.9,7.2,5,0,1,6.0,151.7,1
+CLI0395,58,Norte,Premium,Anual,Débito automático,25,189.9,2.6,4,2,0,6.0,130.4,0
+CLI0396,47,Norte,Premium,Mensal,Boleto,6,199.9,4.3,8,2,2,7.0,393.0,1
+CLI0397,28,Oeste,Premium,Mensal,Cartão,17,189.9,7.3,4,1,0,6.0,395.5,0
+CLI0398,53,Sul,Básico,Anual,Boleto,17,79.9,3.1,1,1,1,8.0,19.1,0
+CLI0399,39,Oeste,Intermediário,Mensal,Pix,11,129.9,3.4,12,0,0,8.0,650.7,0
+CLI0400,47,Oeste,Intermediário,Anual,Pix,28,109.9,3.7,6,0,0,8.0,102.1,0
+CLI0401,44,Norte,Básico,Anual,Cartão,28,89.9,1.4,2,1,0,7.0,45.9,0
+CLI0402,33,Centro-Sul,Premium,Anual,Boleto,8,199.9,9.3,4,2,1,,288.1,0
+CLI0403,21,Norte,Premium,Mensal,Pix,6,199.9,6.5,2,1,0,6.0,200.9,1
+CLI0404,53,Sul,Básico,Mensal,Pix,19,79.9,1.1,2,0,0,9.0,33.7,0
+CLI0405,41,Norte,Premium,Mensal,Cartão,9,199.9,9.2,3,1,1,7.0,302.7,1
+CLI0406,47,Centro-Sul,Premium,Mensal,Boleto,14,209.9,10.3,3,1,3,,189.6,1
+CLI0407,52,Oeste,Básico,Mensal,Cartão,1,69.9,2.2,2,1,0,8.0,40.8,1
+CLI0408,25,Leste,Premium,Mensal,Débito automático,17,199.9,7.0,5,0,0,10.0,306.1,0
+CLI0409,55,Norte,Intermediário,Mensal,Pix,15,119.9,1.5,1,0,0,8.0,64.8,0
+CLI0410,31,Oeste,Premium,Mensal,Pix,6,199.9,7.8,4,2,0,9.0,319.4,0
+CLI0411,22,Leste,Premium,Mensal,Boleto,34,189.9,4.9,2,2,1,,134.0,1
+CLI0412,25,Sul,Intermediário,Mensal,Cartão,15,129.9,4.8,4,1,0,7.0,164.1,0
+CLI0413,52,Norte,Básico,Anual,Boleto,21,89.9,0.6,4,4,1,7.0,70.6,1
+CLI0414,43,Norte,Premium,Mensal,Cartão,32,209.9,9.0,5,0,0,8.0,355.6,1
+CLI0415,34,Centro-Sul,Básico,Anual,Boleto,29,69.9,2.0,2,2,1,6.0,34.6,0
+CLI0416,55,Norte,Básico,Anual,Cartão,5,69.9,1.8,3,1,0,7.0,56.8,0
+CLI0417,62,Centro-Sul,Básico,Anual,Cartão,22,69.9,1.5,4,0,0,9.0,52.4,0
+CLI0418,23,Centro-Sul,Intermediário,Anual,Pix,10,119.9,6.6,3,0,0,10.0,124.7,0
+CLI0419,56,Norte,Básico,Anual,Cartão,40,79.9,2.3,1,2,0,8.0,26.4,0
+CLI0420,51,Norte,Premium,Mensal,Boleto,60,199.9,,5,0,1,7.0,378.4,0
+CLI0421,22,Norte,Premium,Mensal,Boleto,44,199.9,5.9,5,2,1,6.0,305.1,0
+CLI0422,39,Centro-Sul,Básico,Anual,Boleto,33,69.9,3.3,4,0,0,8.0,58.6,0
+CLI0423,33,Norte,Básico,Anual,Pix,18,79.9,2.8,2,1,1,6.0,37.5,0
+CLI0424,60,Centro-Sul,Básico,Mensal,Pix,35,89.9,0.7,1,2,0,7.0,47.3,0
+CLI0425,28,Centro-Sul,Premium,Anual,Pix,3,199.9,5.1,3,1,0,7.0,195.8,0
+CLI0426,21,Sul,Intermediário,Anual,Débito automático,11,119.9,5.9,4,0,0,6.0,163.8,0
+CLI0427,41,Norte,Básico,Anual,Boleto,28,79.9,1.8,1,2,2,7.0,42.3,0
+CLI0428,21,Oeste,Premium,Mensal,Cartão,17,209.9,7.4,4,0,0,9.0,224.0,0
+CLI0429,51,Centro-Sul,Básico,Mensal,Boleto,7,89.9,2.1,3,0,0,7.0,47.9,0
+CLI0430,22,Norte,Premium,Mensal,Boleto,27,199.9,6.5,2,1,3,7.0,154.2,1
+CLI0431,43,Centro-Sul,Premium,Mensal,Cartão,50,199.9,9.0,1,1,0,6.0,191.5,0
+CLI0432,22,Norte,Premium,Mensal,Pix,47,189.9,7.3,8,2,0,6.0,367.4,0
+CLI0433,27,Oeste,Premium,Mensal,Pix,12,189.9,7.2,6,1,0,8.0,262.0,0
+CLI0434,23,Sul,Premium,Anual,Cartão,56,209.9,7.1,3,3,1,7.0,138.9,0
+CLI0435,65,Leste,Básico,Mensal,Cartão,13,69.9,1.1,1,2,1,6.0,34.7,0
+CLI0436,43,Norte,Básico,Mensal,Débito automático,22,69.9,2.3,1,2,0,7.0,36.0,1
+CLI0437,52,Oeste,Básico,Mensal,Pix,39,89.9,2.6,1,0,0,8.0,27.0,0
+CLI0438,48,Leste,Básico,Anual,Pix,2,79.9,2.8,6,1,0,6.0,96.3,0
+CLI0439,25,Norte,Premium,Anual,Cartão,21,209.9,6.0,3,4,0,,143.5,0
+CLI0440,31,Norte,Intermediário,Anual,Cartão,9,109.9,5.9,1,2,0,8.0,52.6,0
+CLI0441,28,Norte,Premium,Mensal,Pix,15,189.9,10.2,3,2,0,7.0,404.9,0
+CLI0442,63,Norte,Intermediário,Mensal,Boleto,39,119.9,2.4,5,1,0,5.0,87.1,0
+CLI0443,23,Leste,Intermediário,Mensal,Cartão,13,119.9,5.6,4,1,2,7.0,222.1,0
+CLI0444,54,Centro-Sul,Básico,Anual,Boleto,18,79.9,1.6,1,1,0,7.0,20.3,0
+CLI0445,50,Leste,Básico,Anual,Pix,19,79.9,1.0,1,0,0,5.0,34.9,0
+CLI0446,27,Norte,Básico,Mensal,Pix,32,79.9,6.6,6,1,0,6.0,124.2,1
+CLI0447,38,Norte,Premium,Mensal,Boleto,37,199.9,10.2,6,1,0,8.0,975.3,0
+CLI0448,25,Norte,Básico,Mensal,Cartão,24,69.9,7.7,1,2,0,9.0,48.7,0
+CLI0449,52,Leste,Básico,Mensal,Boleto,14,79.9,1.1,1,1,0,,51.1,0
+CLI0450,29,Norte,Premium,Anual,Pix,23,209.9,6.6,4,1,0,9.0,218.6,0
+CLI0451,47,Centro-Sul,Básico,Mensal,Débito automático,14,79.9,0.7,3,0,0,5.0,41.7,0
+CLI0452,32,Norte,Intermediário,Anual,Cartão,59,119.9,8.9,3,2,0,9.0,205.0,0
+CLI0453,29,Centro-Sul,Premium,Mensal,Boleto,18,189.9,,2,1,1,7.0,104.8,1
+CLI0454,38,Norte,Básico,Mensal,Débito automático,43,79.9,1.7,3,1,0,6.0,67.7,0
+CLI0455,55,Leste,Básico,Mensal,Pix,44,79.9,3.1,3,0,0,8.0,71.7,0
+CLI0456,46,Norte,Básico,Anual,Pix,24,79.9,1.7,4,1,0,6.0,61.8,0
+CLI0457,41,Norte,Intermediário,Anual,Cartão,27,119.9,9.3,1,3,0,7.0,120.7,0
+CLI0458,44,Norte,Intermediário,Anual,Boleto,27,119.9,3.8,3,2,1,6.0,150.1,0
+CLI0459,20,Norte,Intermediário,Mensal,Débito automático,31,129.9,6.0,5,2,0,2.0,240.5,1
+CLI0460,19,Centro-Sul,Intermediário,Mensal,Cartão,7,119.9,6.1,3,1,0,,107.5,1
+CLI0461,42,Sul,Básico,Anual,Cartão,72,79.9,3.3,8,2,0,7.0,214.7,0
+CLI0462,61,Leste,Intermediário,Anual,Pix,23,129.9,2.8,2,0,0,9.0,45.7,0
+CLI0463,36,Leste,Premium,Mensal,Pix,50,189.9,,3,2,0,7.0,187.6,0
+CLI0464,65,Centro-Sul,Básico,Mensal,Boleto,23,79.9,1.0,2,1,1,9.0,37.9,0
+CLI0465,32,Sul,Intermediário,Mensal,Débito automático,24,119.9,3.8,7,0,0,7.0,153.4,0
+CLI0466,25,Leste,Básico,Anual,Pix,12,79.9,6.7,7,1,0,8.0,245.6,0
+CLI0467,20,Norte,Premium,Mensal,Boleto,14,199.9,4.9,3,5,2,6.0,191.6,1
+CLI0468,28,Oeste,Intermediário,Mensal,Boleto,3,119.9,10.0,4,1,1,5.0,435.5,1
+CLI0469,53,Norte,Intermediário,Mensal,Pix,68,129.9,1.7,1,1,2,8.0,49.2,0
+CLI0470,36,Sul,Intermediário,Anual,Pix,44,119.9,3.6,10,2,0,7.0,229.2,0
+CLI0471,45,Centro-Sul,Intermediário,Mensal,Boleto,12,119.9,4.8,11,0,1,7.0,313.6,0
+CLI0472,41,Oeste,Premium,Mensal,Cartão,21,199.9,4.0,9,0,0,8.0,662.3,0
+CLI0473,38,Sul,Básico,Mensal,Cartão,31,89.9,2.4,3,1,1,,48.3,0
+CLI0474,60,Norte,Intermediário,Mensal,Cartão,8,109.9,2.6,1,0,0,9.0,27.2,0
+CLI0475,52,Oeste,Básico,Mensal,Débito automático,11,69.9,2.3,4,0,0,8.0,46.7,0
+CLI0476,50,Centro-Sul,Básico,Mensal,Boleto,19,79.9,2.8,1,0,2,8.0,47.2,0
+CLI0477,41,Leste,Intermediário,Mensal,Débito automático,52,129.9,3.7,7,2,0,7.0,196.7,0
+CLI0478,24,Norte,Básico,Mensal,Cartão,12,79.9,5.4,3,5,0,6.0,112.9,1
+CLI0479,24,Norte,Intermediário,Mensal,Boleto,32,109.9,5.7,4,2,1,6.0,150.9,0
+CLI0480,46,Norte,Intermediário,Mensal,Boleto,66,119.9,3.3,9,1,0,9.0,187.2,0
+CLI0481,38,Leste,Intermediário,Anual,Débito automático,45,109.9,4.4,5,0,0,9.0,82.6,0
+CLI0482,52,Leste,Intermediário,Anual,Boleto,7,119.9,3.0,4,1,0,8.0,68.3,0
+CLI0483,39,Norte,Premium,Mensal,Boleto,14,199.9,2.2,13,1,1,7.0,752.3,0
+CLI0484,61,Norte,Básico,Anual,Cartão,19,69.9,1.8,3,4,1,3.0,31.6,1
+CLI0485,51,Norte,Básico,Mensal,Pix,10,79.9,1.5,3,2,0,4.0,63.1,1
+CLI0486,150,Leste,Intermediário,Anual,Cartão,40,129.9,2.5,9,0,1,7.0,171.6,0
+CLI0487,41,Centro-Sul,Básico,Mensal,Boleto,6,79.9,1.6,10,0,2,9.0,127.5,1
+CLI0488,62,Norte,Básico,Mensal,Cartão,12,89.9,2.0,1,3,1,,30.8,1
+CLI0489,50,Sul,Premium,Mensal,Débito automático,26,189.9,4.0,4,4,1,5.0,170.1,1
+CLI0490,43,Sul,Básico,Mensal,Débito automático,20,79.9,3.9,10,0,0,7.0,427.3,1
+CLI0491,26,Leste,Intermediário,Mensal,Débito automático,10,109.9,7.7,4,0,2,5.0,117.7,1
+CLI0492,25,Norte,Intermediário,Mensal,Cartão,56,119.9,5.1,2,1,0,6.0,143.3,0
+CLI0493,27,Leste,Básico,Anual,Boleto,8,79.9,5.3,2,2,0,7.0,77.7,0
+CLI0494,38,Norte,Intermediário,Mensal,Boleto,36,119.9,2.0,3,1,1,6.0,59.0,1
+CLI0495,26,Centro-Sul,Premium,Mensal,Débito automático,30,199.9,5.9,1,1,1,6.0,138.2,1
+CLI0496,37,Sul,Intermediário,Anual,Pix,31,129.9,4.2,10,2,0,6.0,568.4,1
+CLI0497,33,Norte,Intermediário,Mensal,Pix,4,109.9,3.4,13,3,0,7.0,390.1,1
+CLI0498,27,Norte,Premium,Mensal,Cartão,19,199.9,6.6,6,1,0,8.0,290.9,0
+CLI0499,37,Leste,Intermediário,Mensal,Cartão,25,129.9,3.5,2,0,0,5.0,59.8,0
+CLI0500,60,Sul,Intermediário,Mensal,Cartão,27,109.9,3.3,5,1,0,6.0,125.8,0
+CLI0501,25,Oeste,Intermediário,Anual,Cartão,18,119.9,7.8,4,0,0,8.0,301.4,0
+CLI0502,35,Centro-Sul,Premium,Mensal,Cartão,32,189.9,10.1,4,0,0,9.0,323.2,0
+CLI0503,28,Oeste,Intermediário,Mensal,Boleto,18,119.9,8.9,4,0,0,8.0,197.5,0
+CLI0504,51,Oeste,Intermediário,Anual,Boleto,10,129.9,3.4,5,1,0,9.0,130.2,0
+CLI0505,42,Oeste,Intermediário,Anual,Boleto,10,119.9,4.7,6,0,0,6.0,162.8,0
+CLI0506,18,Centro-Sul,Intermediário,Anual,Débito automático,28,119.9,5.8,6,1,0,8.0,125.2,0
+CLI0507,51,Leste,Básico,Mensal,Débito automático,11,89.9,2.3,1,0,1,10.0,40.6,0
+CLI0508,24,Oeste,Premium,Mensal,Pix,33,209.9,7.4,4,1,0,8.0,336.3,0
+CLI0509,36,Centro-Sul,Premium,Anual,Pix,11,199.9,4.8,13,1,0,8.0,1399.1,0
+CLI0510,56,Leste,Básico,Mensal,Boleto,7,79.9,1.1,2,0,0,9.0,25.0,0
+CLI0511,50,Leste,Básico,Anual,Boleto,69,79.9,0.6,2,0,0,,41.8,0
+CLI0512,22,Leste,Premium,Anual,Boleto,49,189.9,5.4,3,1,0,6.0,259.5,0
+CLI0513,60,Centro-Sul,Intermediário,Anual,Boleto,22,119.9,,2,0,0,8.0,101.6,0
+CLI0514,55,Norte,Básico,Mensal,Pix,14,79.9,0.3,1,1,1,5.0,30.7,1
+CLI0515,46,Leste,Intermediário,Anual,Boleto,34,119.9,1.4,1,3,2,6.0,56.1,0
+CLI0516,50,Centro-Sul,Intermediário,Anual,Débito automático,72,129.9,1.6,1,1,0,8.0,30.8,0
+CLI0517,40,Norte,Básico,Anual,Pix,15,79.9,1.6,4,0,1,5.0,45.6,0
+CLI0518,27,Norte,Intermediário,Anual,Boleto,67,119.9,6.1,4,0,0,8.0,210.0,0
+CLI0519,48,Centro-Sul,Básico,Anual,Pix,14,79.9,1.6,6,0,1,7.0,48.1,0
+CLI0520,23,Leste,Intermediário,Mensal,Pix,5,129.9,7.5,3,1,0,10.0,162.0,0
+CLI0521,37,Sul,Premium,Anual,Pix,21,199.9,9.0,1,0,0,,232.5,0
+CLI0522,44,Norte,Básico,Anual,Boleto,4,79.9,2.8,5,3,0,8.0,107.3,0
+CLI0523,48,Norte,Básico,Anual,,33,89.9,,1,1,2,8.0,41.2,0
+CLI0524,19,Norte,Intermediário,Mensal,Cartão,7,119.9,5.8,4,3,0,6.0,156.7,1
+CLI0525,51,Leste,Básico,Mensal,Pix,29,89.9,1.3,4,1,1,,49.4,0
+CLI0526,40,Norte,Intermediário,Anual,Boleto,38,119.9,3.4,6,1,2,6.0,287.4,1
+CLI0527,38,Oeste,Premium,Mensal,Débito automático,62,199.9,8.5,2,1,0,6.0,248.0,0
+CLI0528,32,Leste,Premium,Anual,Boleto,5,199.9,9.4,3,1,1,7.0,315.8,0
+CLI0529,22,Norte,Intermediário,Mensal,,12,129.9,5.2,2,4,0,6.0,98.3,0
+CLI0530,48,Norte,Básico,Anual,Boleto,16,79.9,1.8,1,2,0,7.0,28.0,0
+CLI0531,26,Leste,Intermediário,Mensal,Pix,31,119.9,6.7,4,0,0,8.0,231.8,0
+CLI0532,19,Norte,Básico,Mensal,Boleto,18,69.9,7.2,1,3,1,6.0,73.8,1
+CLI0533,48,Norte,Premium,Mensal,Pix,8,209.9,3.5,4,1,1,8.0,133.1,0
+CLI0534,26,Norte,Intermediário,Anual,Débito automático,13,119.9,,5,2,0,6.0,263.9,0
+CLI0535,38,Leste,Básico,Anual,Cartão,24,69.9,2.1,2,2,0,5.0,49.0,0
+CLI0536,54,Leste,Básico,Anual,Boleto,15,89.9,3.4,2,1,0,8.0,74.9,0
+CLI0537,39,Oeste,Intermediário,Mensal,Débito automático,57,109.9,3.6,5,0,1,9.0,85.9,0
+CLI0538,48,Norte,Básico,Mensal,Débito automático,27,79.9,2.8,3,1,1,8.0,57.6,0
+CLI0539,53,Sul,Básico,Anual,Pix,8,69.9,3.8,1,0,1,,77.4,0
+CLI0540,30,Leste,Intermediário,Anual,Cartão,20,129.9,6.7,1,1,0,7.0,116.4,0
+CLI0541,44,Oeste,Premium,Anual,Boleto,32,189.9,9.7,3,1,1,7.0,218.6,0
+CLI0542,42,Leste,Básico,Mensal,Cartão,26,69.9,3.7,11,3,0,5.0,413.3,1
+CLI0543,18,Oeste,Intermediário,Mensal,Pix,14,109.9,7.0,2,2,0,6.0,122.9,1
+CLI0544,34,Leste,Intermediário,Anual,Boleto,18,119.9,8.4,3,0,0,8.0,246.7,0
+CLI0545,60,Centro-Sul,Básico,Mensal,Boleto,19,69.9,1.3,2,1,0,9.0,45.1,0
+CLI0546,45,Norte,Intermediário,Mensal,Débito automático,41,109.9,3.3,6,0,0,,110.3,0
+CLI0547,39,Sul,Básico,Anual,Pix,33,69.9,3.5,1,0,0,7.0,47.7,0
+CLI0548,34,Norte,Básico,Anual,Pix,5,89.9,1.3,4,2,0,7.0,73.1,0
+CLI0549,22,Oeste,Premium,Mensal,Débito automático,55,189.9,5.2,4,1,0,7.0,224.9,0
+CLI0550,29,Oeste,Intermediário,Mensal,Cartão,66,119.9,3.4,9,0,0,7.0,332.4,0
+CLI0551,44,Norte,Intermediário,Anual,Cartão,15,119.9,,8,0,0,9.0,259.3,0
+CLI0552,53,Oeste,Básico,Anual,Débito automático,29,79.9,0.8,1,2,0,4.0,32.3,0
+CLI0553,47,Norte,Básico,Mensal,Débito automático,72,79.9,1.0,4,5,0,7.0,45.0,0
+CLI0554,43,Centro-Sul,Premium,Mensal,Boleto,21,189.9,9.1,2,2,0,10.0,154.8,0
+CLI0555,57,Oeste,Básico,Mensal,Cartão,24,79.9,2.1,3,1,0,8.0,44.6,1
+CLI0556,41,Oeste,Básico,Mensal,Cartão,34,69.9,2.0,1,1,0,6.0,37.2,0
+CLI0557,60,Norte,Básico,Mensal,Boleto,50,89.9,2.5,1,3,1,8.0,30.9,0
+CLI0558,43,Centro-Sul,Intermediário,Anual,Boleto,4,119.9,4.1,7,2,0,7.0,274.0,0
+CLI0559,34,Leste,Premium,Mensal,Boleto,20,199.9,4.4,8,1,1,6.0,271.2,1
+CLI0560,38,Oeste,Básico,Mensal,Pix,50,79.9,2.3,5,0,0,7.0,51.3,0
+CLI0561,61,Leste,Básico,Mensal,Boleto,35,89.9,1.9,1,0,1,7.0,55.5,0
+CLI0562,53,Norte,Básico,Mensal,Débito automático,27,79.9,2.6,1,2,1,7.0,27.6,0
+CLI0563,27,Norte,Premium,Mensal,Pix,24,199.9,6.2,1,0,1,,162.1,0
+CLI0564,23,Leste,Premium,Mensal,Cartão,48,199.9,5.8,5,0,1,8.0,306.8,0
+CLI0565,23,Centro-Sul,Intermediário,Mensal,Pix,32,119.9,6.0,5,1,0,8.0,152.5,0
+CLI0566,21,Oeste,Intermediário,Mensal,Pix,63,119.9,,4,1,0,,148.4,0
+CLI0567,27,Centro-Sul,Intermediário,Mensal,Pix,18,109.9,6.9,2,2,0,8.0,105.5,1
+CLI0568,52,Norte,Básico,Mensal,Débito automático,2,69.9,1.6,1,0,0,8.0,35.2,0
+CLI0569,49,Oeste,Intermediário,Anual,Pix,44,119.9,3.2,12,0,0,10.0,363.7,0
+CLI0570,48,Leste,Intermediário,Anual,Pix,17,109.9,3.2,8,1,0,7.0,196.4,0
+CLI0571,48,Oeste,Básico,Mensal,Pix,22,79.9,0.8,1,1,0,8.0,29.3,0
+CLI0572,22,Norte,Premium,Mensal,Cartão,25,199.9,7.0,4,1,0,10.0,340.3,0
+CLI0573,31,Norte,Premium,Anual,Pix,14,199.9,4.9,13,1,0,9.0,936.5,0
+CLI0574,25,Oeste,Premium,Mensal,Pix,6,199.9,7.3,1,1,0,8.0,100.6,1
+CLI0575,38,Sul,Intermediário,Anual,Débito automático,42,129.9,9.6,4,1,0,8.0,183.8,0
+CLI0576,37,Leste,Básico,Mensal,Cartão,1,79.9,4.4,10,1,0,8.0,339.7,0
+CLI0577,37,Norte,Premium,Mensal,Boleto,72,189.9,10.3,1,2,0,7.0,102.8,0
+CLI0578,50,Centro-Sul,Intermediário,Mensal,Cartão,22,109.9,4.5,4,0,1,7.0,152.0,0
+CLI0579,37,Oeste,Premium,Anual,Cartão,2,189.9,9.7,2,1,0,5.0,200.1,1
+CLI0580,42,Leste,Básico,Mensal,Cartão,47,89.9,2.5,1,1,0,8.0,43.8,0
+CLI0581,41,Centro-Sul,Intermediário,Anual,Pix,3,119.9,2.0,1,1,0,5.0,49.9,0
+CLI0582,43,Norte,Intermediário,Anual,Débito automático,13,109.9,3.8,10,1,0,8.0,282.6,0
+CLI0583,47,Centro-Sul,Básico,Mensal,Boleto,68,79.9,1.8,3,0,1,7.0,36.3,0
+CLI0584,45,Centro-Sul,Intermediário,Mensal,Débito automático,30,129.9,4.5,11,1,0,6.0,364.9,0
+CLI0585,39,Sul,Intermediário,Mensal,Pix,27,119.9,9.6,3,0,0,10.0,112.6,1
+CLI0586,19,Leste,Intermediário,Mensal,Boleto,30,119.9,7.1,4,2,1,5.0,207.9,1
+CLI0587,46,Norte,Básico,Mensal,Boleto,10,69.9,1.8,1,2,0,6.0,32.4,0
+CLI0588,47,Sul,Básico,Mensal,Débito automático,31,79.9,1.0,3,2,0,6.0,29.0,0
+CLI0589,47,Sul,Intermediário,Anual,Pix,28,109.9,1.6,1,0,0,8.0,35.3,0
+CLI0590,47,Sul,Intermediário,Anual,Boleto,19,109.9,1.7,1,1,2,6.0,52.2,0
+CLI0591,36,Oeste,Intermediário,Mensal,Pix,55,119.9,9.7,3,1,2,9.0,267.9,0
+CLI0592,36,Sul,Premium,Anual,Boleto,38,209.9,,7,0,1,6.0,183.0,0
+CLI0593,66,Centro-Sul,Básico,Anual,Pix,8,79.9,2.2,6,1,1,10.0,159.0,0
+CLI0594,43,Oeste,Premium,Anual,Boleto,16,209.9,4.2,8,1,1,6.0,244.6,0
+CLI0595,44,Norte,Básico,Mensal,Cartão,13,79.9,,2,2,0,10.0,24.4,0
+CLI0596,53,Centro-Sul,Básico,Mensal,Cartão,10,89.9,1.7,3,2,0,8.0,80.3,0
+CLI0597,20,Centro-Sul,Intermediário,Mensal,Cartão,51,129.9,6.0,7,1,0,7.0,217.4,0
+CLI0598,20,Centro-Sul,Premium,Mensal,Boleto,16,199.9,6.5,3,1,2,7.0,300.7,1
+CLI0599,46,Oeste,Premium,Mensal,Pix,39,189.9,9.5,1,2,0,6.0,121.2,0
+CLI0600,20,Sul,Intermediário,Mensal,Pix,32,119.9,5.0,4,0,0,8.0,131.2,0
+CLI0601,230,Centro-Sul,Intermediário,Anual,Pix,7,119.9,5.1,9,1,0,6.0,225.5,0
+CLI0602,25,Oeste,Intermediário,Anual,Débito automático,51,109.9,7.0,3,0,0,9.0,211.4,0
+CLI0603,33,Oeste,Premium,Mensal,Pix,21,199.9,9.1,5,1,1,7.0,494.1,0
+CLI0604,21,Centro-Sul,Intermediário,Mensal,Boleto,16,119.9,6.0,5,2,1,5.0,160.7,1
+CLI0605,36,Oeste,Intermediário,Mensal,Boleto,6,129.9,9.5,3,0,1,8.0,174.7,1
+CLI0606,26,Centro-Sul,Intermediário,Anual,Pix,11,119.9,5.3,3,1,0,8.0,142.1,0
+CLI0607,40,Norte,Premium,Mensal,Pix,9,199.9,9.4,1,1,0,6.0,134.6,1
+CLI0608,53,Leste,Básico,Anual,Débito automático,4,89.9,2.7,1,0,0,7.0,53.9,0
+CLI0609,24,Sul,Premium,Anual,Boleto,30,189.9,6.1,4,1,0,8.0,209.2,0
+CLI0610,38,Centro-Sul,Premium,Mensal,Boleto,9,199.9,4.8,11,0,1,,573.5,0
+CLI0611,43,Norte,Intermediário,Anual,Pix,23,109.9,3.9,7,1,1,7.0,119.4,0
+CLI0612,22,Leste,Premium,Mensal,Débito automático,47,209.9,7.5,4,0,0,9.0,175.5,0
+CLI0613,36,Oeste,Premium,Mensal,Cartão,35,199.9,9.3,2,0,0,10.0,230.2,0
+CLI0614,34,Sul,Premium,Anual,Cartão,26,199.9,9.1,4,0,0,10.0,306.0,0
+CLI0615,43,Norte,Básico,Mensal,Débito automático,2,69.9,0.7,1,1,1,8.0,38.9,1
+CLI0616,22,Oeste,Intermediário,Mensal,Cartão,4,129.9,5.7,7,1,0,,237.9,1
+CLI0617,28,Leste,Premium,Anual,Pix,13,199.9,6.6,5,0,0,9.0,164.3,0
+CLI0618,53,Centro-Sul,Básico,Anual,Débito automático,28,69.9,1.5,1,2,0,,26.7,0
+CLI0619,33,Leste,Básico,Anual,Boleto,9,89.9,1.9,2,4,1,6.0,86.2,1
+CLI0620,44,Norte,Básico,Mensal,Boleto,9,79.9,2.1,2,3,0,5.0,32.8,1
+CLI0621,24,Oeste,Intermediário,Anual,Débito automático,46,129.9,6.5,5,2,1,6.0,201.6,0
+CLI0622,39,Norte,Intermediário,Mensal,Cartão,17,109.9,5.7,8,2,0,6.0,145.5,1
+CLI0623,30,Norte,Premium,Mensal,Boleto,4,209.9,10.2,2,2,1,5.0,192.3,1
+CLI0624,52,Sul,Premium,Mensal,Cartão,28,209.9,4.5,5,1,0,7.0,152.5,0
+CLI0625,31,Sul,Premium,Mensal,Pix,6,209.9,9.4,7,0,0,7.0,610.3,0
+CLI0626,50,Norte,Intermediário,Anual,Boleto,28,109.9,3.7,9,1,0,8.0,240.0,0
+CLI0627,27,Oeste,Intermediário,Mensal,Pix,15,119.9,6.8,3,1,1,6.0,87.6,0
+CLI0628,52,Sul,Básico,Mensal,Boleto,22,69.9,3.0,2,1,0,7.0,37.5,0
+CLI0629,42,Centro-Sul,Básico,Anual,Boleto,8,69.9,3.9,9,0,0,8.0,210.1,0
+CLI0630,21,Leste,Intermediário,Mensal,Boleto,14,119.9,7.3,3,0,1,10.0,114.9,0
+CLI0631,37,Norte,Premium,Mensal,Cartão,13,209.9,8.9,5,3,1,5.0,256.0,1
+CLI0632,21,Oeste,Intermediário,Mensal,Débito automático,9,119.9,6.9,6,2,0,5.0,362.7,0
+CLI0633,49,Centro-Sul,Intermediário,Mensal,Cartão,15,119.9,1.6,3,2,1,5.0,51.8,1
+CLI0634,56,Oeste,Premium,Mensal,Pix,2,199.9,3.3,5,1,0,6.0,165.3,1
+CLI0635,47,Centro-Sul,Básico,Anual,Boleto,34,79.9,1.1,2,2,0,6.0,36.0,0
+CLI0636,48,Norte,Básico,Mensal,Cartão,33,89.9,2.7,3,0,0,10.0,38.4,0
+CLI0637,22,Oeste,Básico,Anual,Cartão,16,79.9,6.3,1,0,0,9.0,63.9,0
+CLI0638,18,Centro-Sul,Básico,Anual,Pix,16,79.9,5.3,3,1,0,7.0,105.6,0
+CLI0639,26,Sul,Intermediário,Mensal,Pix,14,119.9,6.3,2,1,0,,180.7,0
+CLI0640,36,Centro-Sul,Intermediário,Anual,Pix,34,119.9,7.6,3,1,1,6.0,112.0,0
+CLI0641,28,Leste,Premium,Anual,Cartão,12,199.9,7.1,5,0,1,7.0,281.0,0
+CLI0642,23,Oeste,Premium,Anual,Débito automático,40,189.9,8.4,6,0,2,7.0,558.1,0
+CLI0643,56,Centro-Sul,Básico,Anual,Pix,6,89.9,1.7,3,0,2,9.0,67.6,0
+CLI0644,52,Leste,Básico,Mensal,Débito automático,40,69.9,1.8,1,0,0,8.0,26.6,0
+CLI0645,27,Leste,Premium,Anual,Boleto,2,199.9,4.2,2,0,3,9.0,106.5,1
+CLI0646,39,Leste,Premium,Anual,Boleto,14,209.9,9.4,2,1,0,8.0,264.0,0
+CLI0647,36,Leste,Intermediário,Anual,Pix,34,119.9,0.3,1,0,0,9.0,46.1,0
+CLI0648,40,Norte,Intermediário,Mensal,Cartão,38,119.9,3.3,8,4,0,3.0,302.0,1
+CLI0649,26,Norte,Intermediário,Anual,Pix,6,109.9,5.9,3,1,0,5.0,178.0,0
+CLI0650,52,Centro-Sul,Básico,Mensal,Boleto,29,69.9,1.8,1,1,1,5.0,38.5,0
+CLI0651,48,Sul,Intermediário,Anual,Pix,26,129.9,3.5,6,3,0,6.0,149.7,0
+CLI0652,28,Norte,Intermediário,Mensal,Boleto,30,109.9,9.1,1,2,0,5.0,99.3,1
+CLI0653,28,Norte,Premium,Mensal,Cartão,72,199.9,5.9,5,0,1,9.0,230.0,0
+CLI0654,59,Centro-Sul,Intermediário,Mensal,Boleto,72,119.9,1.8,3,1,0,7.0,55.6,0
+CLI0655,35,Oeste,Premium,Anual,Débito automático,47,189.9,9.9,1,0,0,9.0,243.2,0
+CLI0656,50,Leste,Básico,Anual,Boleto,9,79.9,1.4,2,2,0,6.0,40.4,0
+CLI0657,41,Centro-Sul,Intermediário,Mensal,Pix,13,119.9,11.1,3,3,0,8.0,218.6,0
+CLI0658,58,Sul,Básico,Anual,Boleto,22,69.9,1.0,1,2,1,4.0,21.0,0
+CLI0659,44,Sul,Premium,Mensal,Boleto,14,189.9,4.1,9,0,2,7.0,563.5,1
+CLI0660,37,Sul,Intermediário,Mensal,Cartão,9,119.9,5.3,8,0,0,9.0,229.6,0
+CLI0661,45,Leste,Básico,Mensal,Boleto,39,69.9,1.3,1,0,0,9.0,29.7,0
+CLI0662,33,Norte,Premium,Mensal,Cartão,6,209.9,9.8,1,0,0,8.0,254.8,0
+CLI0663,59,Centro-Sul,Básico,Mensal,Boleto,2,79.9,2.2,5,1,0,5.0,93.0,0
+CLI0664,64,Norte,Básico,Mensal,Pix,33,79.9,1.6,1,0,1,9.0,22.4,0
+CLI0665,45,Leste,Básico,Mensal,Débito automático,32,79.9,1.4,1,1,1,7.0,23.7,0
+CLI0666,27,Norte,Intermediário,Mensal,Pix,4,119.9,6.8,4,3,0,6.0,158.1,1
+CLI0667,27,Norte,Intermediário,Mensal,Boleto,4,119.9,6.2,4,1,3,10.0,132.9,1
+CLI0668,38,Leste,Premium,Mensal,Cartão,19,199.9,9.6,3,2,0,7.0,153.5,0
+CLI0669,43,Oeste,Básico,Mensal,Boleto,24,89.9,1.5,4,0,0,7.0,48.8,0
+CLI0670,44,Centro-Sul,Premium,Mensal,,14,209.9,4.4,7,0,0,7.0,119.9,0
+CLI0671,57,Oeste,Básico,Mensal,Pix,12,79.9,,2,1,0,8.0,50.3,0
+CLI0672,45,Norte,Intermediário,Anual,Boleto,18,129.9,3.1,6,1,1,6.0,179.2,0
+CLI0673,33,Leste,Premium,Anual,Boleto,31,199.9,9.7,1,0,2,8.0,256.6,0
+CLI0674,25,Sul,Intermediário,Mensal,Pix,5,109.9,7.3,1,0,0,10.0,111.2,0
+CLI0675,37,Centro-Sul,Premium,Mensal,Cartão,21,199.9,4.2,6,0,0,8.0,201.5,0
+CLI0676,42,Sul,Premium,Anual,Boleto,9,199.9,3.8,4,2,0,8.0,192.3,0
+CLI0677,36,Oeste,Intermediário,Anual,Débito automático,72,119.9,9.1,2,2,0,7.0,113.0,0
+CLI0678,41,Sul,Básico,Mensal,Boleto,22,69.9,2.1,7,0,0,7.0,81.9,1
+CLI0679,59,Norte,Básico,Anual,Pix,53,89.9,1.4,2,5,0,3.0,34.2,0
+CLI0680,39,Centro-Sul,Básico,Mensal,Boleto,30,79.9,3.4,7,0,1,8.0,163.9,0
+CLI0681,42,Centro-Sul,Básico,Mensal,Débito automático,67,79.9,1.4,1,2,0,7.0,26.2,0
+CLI0682,36,Oeste,Básico,Anual,Pix,18,79.9,1.8,4,0,1,,49.2,0
+CLI0683,52,Centro-Sul,Básico,Mensal,Boleto,20,79.9,1.2,1,1,0,9.0,26.8,0
+CLI0684,45,Norte,Premium,Anual,Débito automático,16,189.9,4.3,6,0,0,10.0,247.5,0
+CLI0685,22,Sul,Intermediário,Mensal,Boleto,10,129.9,6.5,4,0,0,7.0,163.1,1
+CLI0686,57,Norte,Básico,Mensal,Débito automático,5,79.9,0.6,1,3,0,7.0,59.8,0
+CLI0687,48,Norte,Básico,Mensal,Pix,24,79.9,4.5,9,2,0,6.0,220.4,0
+CLI0688,32,Oeste,Premium,Anual,Boleto,38,199.9,9.2,7,1,1,,668.4,0
+CLI0689,25,Norte,Intermediário,Mensal,Cartão,17,119.9,5.4,2,1,1,6.0,63.4,0
+CLI0690,42,Leste,Básico,Mensal,Boleto,13,79.9,2.6,10,3,0,8.0,280.8,0
+CLI0691,56,Centro-Sul,Intermediário,Anual,Pix,52,119.9,2.1,2,0,2,6.0,44.5,0
+CLI0692,39,Norte,Premium,Mensal,Pix,7,209.9,9.8,1,1,0,9.0,162.7,0
+CLI0693,51,Centro-Sul,Básico,Mensal,Cartão,19,89.9,1.5,1,2,0,9.0,52.5,0
+CLI0694,60,Oeste,Básico,Mensal,Pix,33,89.9,1.6,4,1,1,5.0,48.7,1
+CLI0695,39,Norte,Premium,Mensal,Débito automático,9,199.9,10.1,1,0,0,6.0,114.7,0
+CLI0696,40,Norte,Intermediário,Mensal,Cartão,19,109.9,4.8,5,2,0,7.0,103.9,1
+CLI0697,25,Sul,Intermediário,Mensal,Pix,39,119.9,6.9,1,0,1,8.0,100.6,0
+CLI0698,43,Oeste,Premium,Mensal,Boleto,9,199.9,3.2,8,0,0,8.0,299.4,0
+CLI0699,23,Leste,Premium,Mensal,Débito automático,30,199.9,6.5,5,1,2,6.0,285.5,1
+CLI0700,60,Sul,Básico,Anual,Débito automático,3,79.9,1.7,3,3,0,5.0,30.6,1
+CLI0701,54,Centro-Sul,Básico,Mensal,Débito automático,17,79.9,1.3,1,0,0,8.0,55.2,0
+CLI0702,53,Leste,Básico,Mensal,Pix,43,79.9,48.0,1,0,0,7.0,48.9,0
+CLI0703,50,Sul,Básico,Mensal,Cartão,31,89.9,1.5,2,2,1,7.0,40.4,0
+CLI0704,43,Leste,Intermediário,Anual,Boleto,45,109.9,9.9,3,0,0,7.0,111.3,0
+CLI0705,49,Norte,Básico,Anual,Cartão,1,79.9,1.7,3,0,1,7.0,79.0,0
+CLI0706,37,Oeste,Básico,Mensal,Boleto,17,79.9,4.0,5,1,2,8.0,148.3,0
+CLI0707,20,Centro-Sul,Intermediário,Anual,Pix,9,119.9,6.9,3,1,0,9.0,152.0,0
+CLI0708,21,Centro-Sul,Premium,Mensal,Cartão,18,199.9,4.1,1,0,0,7.0,135.8,0
+CLI0709,33,Oeste,Intermediário,Mensal,Pix,40,129.9,4.0,9,2,1,5.0,269.2,0
+CLI0710,47,Centro-Sul,Intermediário,Mensal,Pix,57,119.9,3.5,8,1,0,9.0,162.7,0
+CLI0711,37,Centro-Sul,Premium,Mensal,Boleto,72,199.9,9.3,3,1,1,,243.3,0
+CLI0712,23,Norte,Intermediário,Mensal,Pix,13,119.9,5.9,5,2,1,9.0,119.4,0
+CLI0713,26,Norte,Premium,Mensal,Cartão,3,199.9,5.3,3,1,0,8.0,113.3,1
+CLI0714,39,Norte,Premium,Anual,Boleto,2,209.9,8.9,1,1,0,7.0,172.5,0
+CLI0715,23,Oeste,Premium,Anual,Cartão,6,199.9,5.8,5,2,0,7.0,274.4,1
+CLI0716,39,Leste,Básico,Anual,Boleto,37,79.9,3.0,1,1,0,9.0,27.6,0
+CLI0717,39,Oeste,Premium,Mensal,Cartão,27,209.9,3.5,6,1,3,3.0,184.9,1
+CLI0718,63,Centro-Sul,Básico,Anual,Boleto,28,89.9,0.7,3,0,0,9.0,26.1,0
+CLI0719,26,Norte,Premium,Mensal,,18,209.9,6.0,5,3,1,8.0,219.7,1
+CLI0720,43,Sul,Premium,Mensal,Cartão,13,199.9,9.2,5,1,1,7.0,272.3,1
+CLI0721,39,Norte,Premium,Anual,Cartão,51,199.9,3.1,9,2,1,6.0,485.4,1
+CLI0722,46,Norte,Intermediário,Mensal,Pix,1,119.9,2.8,7,0,0,8.0,156.5,1
+CLI0723,43,Sul,Básico,Anual,Boleto,6,89.9,2.4,3,0,1,9.0,51.8,1
+CLI0724,32,Norte,Premium,Mensal,Cartão,32,209.9,9.9,1,0,0,7.0,155.0,0
+CLI0725,40,Norte,Básico,Mensal,Boleto,14,79.9,2.8,2,3,0,6.0,29.5,0
+CLI0726,56,Norte,Básico,Mensal,Boleto,36,89.9,,2,1,2,7.0,43.4,0
+CLI0727,60,Leste,Básico,Anual,Cartão,34,89.9,1.6,3,1,0,8.0,51.4,0
+CLI0728,46,Centro-Sul,Intermediário,Mensal,Cartão,31,119.9,2.1,1,0,2,10.0,48.6,0
+CLI0729,48,Leste,Básico,Mensal,Pix,30,79.9,3.7,7,1,0,6.0,171.9,0
+CLI0730,37,Oeste,Intermediário,Mensal,Pix,39,129.9,3.5,11,2,0,7.0,533.3,0
+CLI0731,50,Leste,Intermediário,Anual,Débito automático,39,119.9,1.5,1,0,0,7.0,78.5,0
+CLI0732,47,Centro-Sul,Básico,Mensal,Débito automático,20,69.9,1.0,2,0,1,7.0,26.8,0
+CLI0733,40,Centro-Sul,Básico,Anual,Boleto,16,79.9,1.6,3,5,0,,55.8,1
+CLI0734,38,Oeste,Intermediário,Mensal,Boleto,26,129.9,4.6,8,1,1,5.0,294.8,1
+CLI0735,48,Sul,Básico,Mensal,Cartão,47,79.9,1.6,2,5,0,7.0,36.2,0
+CLI0736,23,Centro-Sul,Premium,Mensal,Pix,10,209.9,6.2,5,1,0,8.0,220.5,0
+CLI0737,48,Norte,Básico,Mensal,Pix,17,79.9,1.3,2,2,0,,44.5,1
+CLI0738,61,Leste,Básico,Anual,Cartão,12,89.9,3.0,1,0,0,7.0,39.4,0
+CLI0739,47,Oeste,Intermediário,Mensal,Débito automático,8,119.9,4.9,7,2,0,,151.7,1
+CLI0740,48,Sul,Básico,Anual,Cartão,13,79.9,3.6,10,0,0,6.0,146.4,0
+CLI0741,57,Oeste,Básico,Mensal,Débito automático,5,79.9,1.1,1,0,0,8.0,24.7,0
+CLI0742,43,Centro-Sul,Básico,Anual,Débito automático,5,79.9,1.8,1,1,1,8.0,28.5,0
+CLI0743,33,Oeste,Premium,Anual,Cartão,61,199.9,9.1,2,0,0,7.0,229.5,0
+CLI0744,53,Oeste,Básico,Anual,Boleto,7,79.9,1.6,2,0,2,6.0,29.0,0
+CLI0745,34,Norte,Básico,Mensal,Cartão,31,79.9,3.1,10,1,2,,251.2,0
+CLI0746,37,Norte,Premium,Anual,Cartão,72,199.9,2.0,14,4,0,7.0,522.4,0
+CLI0747,46,Centro-Sul,Básico,Mensal,Débito automático,44,79.9,2.6,1,1,0,8.0,23.6,0
+CLI0748,49,Norte,Intermediário,Mensal,Débito automático,30,129.9,3.8,4,1,0,5.0,78.4,0
+CLI0749,24,Oeste,Premium,Anual,Boleto,34,199.9,6.6,6,2,1,,315.0,1
+CLI0750,25,Centro-Sul,Premium,Mensal,Boleto,13,209.9,6.0,5,1,1,8.0,200.1,1
+CLI0751,62,Oeste,Básico,Anual,Pix,45,79.9,1.1,6,1,0,8.0,78.2,0
+CLI0752,28,Centro-Sul,Básico,Mensal,Pix,65,79.9,,1,1,0,10.0,21.4,0
+CLI0753,47,Norte,Básico,Mensal,Pix,15,79.9,1.5,1,2,0,7.0,30.5,1
+CLI0754,41,Leste,Intermediário,Anual,Cartão,4,109.9,4.1,12,0,0,9.0,508.9,0
+CLI0755,21,Centro-Sul,Intermediário,Mensal,Boleto,38,119.9,6.1,5,1,0,8.0,129.7,0
+CLI0756,40,Leste,Básico,Anual,Boleto,72,69.9,1.8,2,0,1,9.0,46.6,0
+CLI0757,43,Norte,Intermediário,Anual,Boleto,8,119.9,2.9,3,1,2,6.0,39.6,0
+CLI0758,39,Oeste,Premium,Mensal,Cartão,1,199.9,9.2,4,0,0,7.0,225.7,1
+CLI0759,37,Sul,Básico,Mensal,Boleto,17,89.9,1.4,2,0,2,9.0,53.9,1
+CLI0760,45,Norte,Intermediário,Mensal,Cartão,12,119.9,2.7,8,2,1,8.0,101.7,1
+CLI0761,21,Centro-Sul,Intermediário,Mensal,Pix,23,119.9,5.4,4,0,0,10.0,182.8,0
+CLI0762,42,Oeste,Básico,Anual,Boleto,10,79.9,0.3,1,2,1,7.0,20.7,0
+CLI0763,47,Norte,Básico,Anual,Débito automático,16,79.9,2.6,5,0,0,6.0,69.1,0
+CLI0764,44,Centro-Sul,Básico,Mensal,Boleto,7,69.9,1.7,1,1,0,8.0,51.8,0
+CLI0765,35,Oeste,Intermediário,Mensal,Pix,2,119.9,8.9,3,0,0,8.0,138.3,0
+CLI0766,58,Norte,Intermediário,Mensal,Boleto,18,119.9,0.6,1,2,0,9.0,55.8,0
+CLI0767,38,Leste,Básico,Mensal,Pix,32,79.9,2.4,4,0,1,9.0,65.2,0
+CLI0768,49,Norte,Básico,Mensal,Boleto,6,89.9,1.7,2,1,1,8.0,39.3,1
+CLI0769,45,Oeste,Básico,Anual,Cartão,72,69.9,1.6,1,0,0,5.0,43.0,0
+CLI0770,27,Leste,Premium,Mensal,Débito automático,28,189.9,6.7,2,1,1,6.0,178.1,0
+CLI0771,41,Leste,Básico,Anual,Boleto,13,69.9,2.2,1,2,3,5.0,39.0,0
+CLI0772,35,Leste,Intermediário,Mensal,Pix,50,129.9,3.4,4,0,0,8.0,91.9,0
+CLI0773,50,Norte,Premium,Anual,Pix,39,199.9,3.6,12,1,0,8.0,400.5,1
+CLI0774,23,Centro-Sul,Básico,Anual,Cartão,31,69.9,6.1,2,1,1,9.0,53.5,0
+CLI0775,47,Oeste,Básico,Anual,Boleto,22,79.9,1.4,1,0,2,8.0,47.7,0
+CLI0776,30,Sul,Intermediário,Mensal,Pix,13,119.9,8.4,4,0,2,,332.9,1
+CLI0777,18,Oeste,Premium,Mensal,Débito automático,26,199.9,6.6,3,0,1,6.0,204.2,1
+CLI0778,53,Oeste,Básico,Mensal,,22,79.9,2.8,1,0,1,6.0,21.4,1
+CLI0779,24,Norte,Básico,Mensal,Pix,48,79.9,4.8,4,4,1,5.0,83.8,0
+CLI0780,30,Leste,Premium,Mensal,Pix,29,199.9,99.0,3,1,1,8.0,172.2,0
+CLI0781,49,Oeste,Básico,Anual,Pix,15,89.9,2.2,3,2,0,8.0,43.9,0
+CLI0782,44,Centro-Sul,Premium,Mensal,Pix,15,189.9,8.9,3,1,0,7.0,161.6,0
+CLI0783,47,Norte,Premium,Mensal,Boleto,10,199.9,4.5,10,4,0,,571.2,1
+CLI0784,18,Norte,Intermediário,Mensal,Cartão,23,119.9,5.4,3,1,1,9.0,136.1,0
+CLI0785,38,Norte,Intermediário,Anual,Débito automático,13,119.9,10.9,6,4,0,4.0,607.9,1
+CLI0786,43,Oeste,Intermediário,Mensal,Pix,6,119.9,5.0,3,0,0,9.0,87.5,0
+CLI0787,23,Norte,Premium,Mensal,Boleto,36,209.9,6.3,3,1,2,7.0,192.3,0
+CLI0788,54,Oeste,Básico,Mensal,Pix,12,69.9,1.7,1,0,1,7.0,39.4,1
+CLI0789,24,Sul,Premium,Anual,Boleto,16,199.9,5.3,7,1,1,,485.2,0
+CLI0790,20,Sul,Premium,Mensal,Boleto,55,199.9,6.5,1,1,1,8.0,88.6,0
+CLI0791,54,Oeste,Básico,Anual,Boleto,40,79.9,1.8,1,0,0,8.0,35.9,0
+CLI0792,37,Oeste,Premium,Mensal,Boleto,29,209.9,2.7,5,0,4,6.0,163.7,1
+CLI0793,59,Norte,Básico,Anual,Cartão,23,69.9,1.5,3,4,0,5.0,48.3,1
+CLI0794,42,Oeste,Básico,Anual,,64,79.9,1.0,1,0,0,10.0,32.3,0
+CLI0795,50,Leste,Básico,Anual,Pix,16,79.9,3.0,1,1,0,7.0,63.8,0
+CLI0796,47,Sul,Básico,Mensal,Débito automático,10,79.9,2.9,2,1,0,,36.0,0
+CLI0797,53,Leste,Básico,Mensal,Cartão,48,79.9,2.4,2,0,0,,31.9,0
+CLI0798,47,Norte,Básico,Mensal,Boleto,29,79.9,1.5,1,4,0,6.0,25.6,1
+CLI0799,23,Oeste,Intermediário,Mensal,Débito automático,8,109.9,7.2,5,0,0,8.0,204.7,0
+CLI0800,22,Oeste,Premium,Mensal,Boleto,29,189.9,6.0,5,0,2,8.0,286.5,0
+CLI0801,18,Centro-Sul,Premium,Anual,Cartão,4,199.9,7.5,1,2,0,6.0,128.1,0
+CLI0802,56,Leste,Intermediário,Mensal,Boleto,41,119.9,1.4,2,1,0,5.0,63.2,0
+CLI0803,43,Leste,Premium,Anual,Débito automático,24,199.9,9.5,2,0,1,7.0,186.6,0
+CLI0804,38,Leste,Básico,Anual,Cartão,26,79.9,4.5,6,0,0,10.0,132.6,0
+CLI0805,49,Sul,Básico,Anual,Débito automático,28,69.9,3.0,1,0,0,,25.9,0
+CLI0806,58,Leste,Básico,Anual,Débito automático,29,89.9,0.8,1,2,1,7.0,47.5,0
+CLI0807,19,Oeste,Básico,Mensal,,19,69.9,5.4,6,0,0,6.0,173.5,0
+CLI0808,50,Norte,Básico,Mensal,Pix,20,79.9,3.2,3,1,1,9.0,95.7,0
+CLI0809,48,Centro-Sul,Premium,Mensal,Pix,13,199.9,3.8,7,1,0,7.0,203.1,0
+CLI0810,39,Norte,Premium,Anual,Débito automático,23,199.9,9.0,4,1,0,7.0,346.7,0
+CLI0811,41,Leste,Básico,Mensal,Boleto,19,69.9,1.0,2,1,0,7.0,33.2,0
+CLI0812,58,Oeste,Intermediário,Mensal,Pix,21,119.9,2.6,1,0,1,10.0,75.1,0
+CLI0813,38,Leste,Premium,Anual,Boleto,6,199.9,9.7,2,0,3,8.0,278.3,0
+CLI0814,43,Norte,Intermediário,Mensal,Cartão,11,109.9,3.5,6,3,0,6.0,192.9,1
+CLI0815,65,Norte,Básico,Anual,Cartão,17,79.9,0.9,2,1,1,3.0,25.9,0
+CLI0816,41,Sul,Premium,Anual,Débito automático,7,189.9,8.4,6,0,1,10.0,654.4,0
+CLI0817,38,Centro-Sul,Premium,Mensal,Cartão,3,209.9,8.2,2,0,0,7.0,307.0,1
+CLI0818,33,Centro-Sul,Intermediário,Mensal,Pix,23,119.9,4.2,14,1,2,6.0,774.8,1
+CLI0819,25,Leste,Intermediário,Mensal,Pix,8,119.9,7.0,3,2,1,5.0,151.9,1
+CLI0820,50,Oeste,Básico,Mensal,Pix,11,89.9,2.9,1,1,0,10.0,49.6,0
+CLI0821,46,Norte,Básico,Anual,Boleto,26,69.9,1.5,3,4,0,6.0,27.3,0
+CLI0822,34,Centro-Sul,Intermediário,Mensal,Pix,35,119.9,4.1,10,1,3,4.0,542.3,1
+CLI0823,54,Leste,Intermediário,Anual,Pix,14,119.9,,1,1,1,7.0,48.1,0
+CLI0824,26,Centro-Sul,Intermediário,Anual,Débito automático,41,119.9,5.7,3,0,0,7.0,103.3,0
+CLI0825,19,Centro-Sul,Premium,Anual,Débito automático,49,189.9,6.0,3,0,1,,93.6,0
+CLI0826,41,Norte,Premium,Mensal,Boleto,18,199.9,1.4,1,1,0,7.0,64.4,0
+CLI0827,33,Centro-Sul,Premium,Mensal,Boleto,18,199.9,4.1,9,0,2,5.0,304.7,1
+CLI0828,56,Norte,Básico,Mensal,Pix,11,69.9,1.5,3,2,0,7.0,28.2,1
+CLI0829,41,Oeste,Premium,Mensal,Cartão,22,199.9,9.9,6,2,1,,496.0,1
+CLI0830,60,Centro-Sul,Intermediário,Mensal,Pix,35,129.9,1.3,1,1,1,5.0,54.6,0
+CLI0831,21,Norte,Premium,Mensal,,46,199.9,4.7,3,2,0,4.0,142.8,1
+CLI0832,48,Norte,Básico,Anual,Boleto,8,79.9,3.6,5,0,0,8.0,132.0,0
+CLI0833,34,Centro-Sul,Básico,Mensal,Débito automático,19,79.9,5.6,9,2,0,7.0,358.9,0
+CLI0834,23,Oeste,Intermediário,Mensal,Boleto,31,119.9,7.5,3,1,2,6.0,103.1,1
+CLI0835,21,Centro-Sul,Básico,Anual,Débito automático,3,79.9,7.9,1,4,0,7.0,73.5,1
+CLI0836,39,Sul,Premium,Mensal,Cartão,1,209.9,4.2,9,2,1,4.0,570.0,1
+CLI0837,24,Leste,Intermediário,Mensal,Débito automático,18,119.9,6.4,1,1,0,8.0,76.6,0
+CLI0838,43,Norte,Premium,Mensal,Boleto,9,199.9,8.6,3,0,1,9.0,262.3,0
+CLI0839,40,Sul,Intermediário,Mensal,Cartão,7,119.9,5.0,5,0,1,7.0,132.1,1
+CLI0840,49,Norte,Intermediário,Mensal,Boleto,9,119.9,3.6,3,1,0,,98.6,1
+CLI0841,41,Norte,Básico,Mensal,Pix,9,69.9,2.3,2,4,0,,52.1,1
+CLI0842,28,Norte,Intermediário,Mensal,Débito automático,26,109.9,6.0,4,0,1,7.0,140.9,0
+CLI0843,45,Leste,Básico,Mensal,Pix,2,79.9,4.1,9,2,0,5.0,275.2,1
+CLI0844,44,Oeste,Premium,Mensal,Pix,24,189.9,3.4,11,0,1,8.0,279.7,0
+CLI0845,62,Leste,Básico,Anual,Boleto,14,79.9,2.3,1,1,1,7.0,23.1,0
+CLI0846,38,Sul,Intermediário,Anual,Débito automático,5,109.9,9.7,1,0,0,7.0,105.2,0
+CLI0847,42,Sul,Básico,Mensal,Cartão,29,89.9,4.3,11,2,0,8.0,500.0,0
+CLI0848,24,Centro-Sul,Premium,Anual,Pix,25,209.9,5.7,3,2,1,6.0,108.3,0
+CLI0849,57,Sul,Básico,Anual,Boleto,10,79.9,1.8,1,2,3,8.0,31.0,1
+CLI0850,43,Centro-Sul,Premium,Mensal,Pix,28,199.9,10.5,4,1,1,7.0,342.3,1
+CLI0851,65,Sul,Básico,Mensal,Cartão,44,79.9,2.0,1,0,1,6.0,32.2,1
+CLI0852,53,Norte,Básico,Mensal,Cartão,2,79.9,1.8,1,1,0,6.0,31.4,1
+CLI0853,35,Norte,Premium,Mensal,Boleto,8,199.9,8.1,5,1,1,7.0,254.4,0
+CLI0854,35,Norte,Premium,Mensal,Pix,33,189.9,9.2,2,0,0,7.0,178.5,0
+CLI0855,57,Centro-Sul,Básico,Anual,Boleto,16,79.9,1.9,1,0,1,8.0,42.3,0
+CLI0856,48,Oeste,Premium,Anual,Débito automático,13,199.9,3.4,6,1,0,7.0,155.3,0
+CLI0857,27,Centro-Sul,Intermediário,Mensal,Pix,31,119.9,5.9,5,0,0,7.0,96.6,0
+CLI0858,37,Norte,Premium,Anual,Débito automático,12,199.9,9.0,3,3,0,6.0,258.0,0
+CLI0859,32,Sul,Premium,Anual,Cartão,32,199.9,4.6,7,0,1,9.0,480.3,0
+CLI0860,31,Leste,Intermediário,Anual,Pix,6,119.9,3.6,11,1,0,7.0,330.1,0
+CLI0861,21,Leste,Básico,Anual,Cartão,18,79.9,6.0,5,1,0,8.0,230.8,0
+CLI0862,26,Sul,Intermediário,Mensal,Débito automático,36,109.9,5.6,1,2,0,8.0,94.5,0
+CLI0863,25,Centro-Sul,Básico,Mensal,Cartão,4,79.9,5.2,6,0,0,,116.8,0
+CLI0864,42,Norte,Intermediário,Anual,Cartão,9,119.9,4.7,11,0,1,8.0,384.0,0
+CLI0865,54,Centro-Sul,Intermediário,Mensal,Cartão,13,129.9,1.5,1,0,0,9.0,31.7,0
+CLI0866,46,Centro-Sul,Premium,Anual,Cartão,60,209.9,10.5,1,1,0,9.0,175.4,0
+CLI0867,26,Centro-Sul,Premium,Anual,Débito automático,23,189.9,10.3,7,1,2,5.0,606.6,0
+CLI0868,19,Leste,Premium,Anual,Boleto,5,209.9,6.3,3,0,0,,261.2,0
+CLI0869,57,Norte,Básico,Mensal,Pix,66,79.9,2.4,1,3,0,6.0,43.5,0
+CLI0870,49,Leste,Básico,Anual,Cartão,56,79.9,1.0,1,0,0,8.0,19.0,0
+CLI0871,30,Oeste,Intermediário,Mensal,Boleto,22,129.9,6.6,4,3,0,6.0,104.9,1
+CLI0872,58,Norte,Básico,Anual,Débito automático,72,69.9,1.8,2,0,0,8.0,45.5,0
+CLI0873,38,Leste,Premium,Mensal,Pix,11,189.9,8.9,1,1,0,8.0,125.7,1
+CLI0874,46,Centro-Sul,Básico,Anual,Débito automático,15,69.9,2.9,7,0,1,4.0,122.3,0
+CLI0875,20,Oeste,Premium,Anual,Cartão,8,209.9,6.1,2,3,2,7.0,174.5,1
+CLI0876,39,Norte,Intermediário,Mensal,Pix,32,119.9,9.1,2,0,0,10.0,176.1,0
+CLI0877,49,Oeste,Premium,Mensal,Pix,71,199.9,3.6,9,0,1,7.0,245.3,0
+CLI0878,57,Leste,Básico,Mensal,Pix,40,79.9,1.2,3,1,0,8.0,22.4,0
+CLI0879,24,Oeste,Intermediário,Mensal,Boleto,8,119.9,4.7,6,1,0,10.0,194.0,0
+CLI0880,44,Norte,Intermediário,Anual,Boleto,11,129.9,2.3,9,1,1,7.0,181.8,1
+CLI0881,45,Norte,Intermediário,Anual,Boleto,36,129.9,3.6,8,1,0,8.0,225.8,0
+CLI0882,21,Norte,Básico,Mensal,Pix,8,79.9,,5,4,0,8.0,145.9,1
+CLI0883,28,Leste,Premium,Mensal,Pix,18,209.9,9.3,2,1,0,10.0,153.5,0
+CLI0884,34,Leste,Intermediário,Mensal,Pix,4,119.9,3.2,8,2,1,5.0,432.8,1
+CLI0885,53,Oeste,Básico,Mensal,Boleto,15,89.9,0.3,2,1,2,6.0,33.0,1
+CLI0886,43,Centro-Sul,Intermediário,Anual,Pix,22,109.9,4.8,11,0,0,9.0,399.5,0
+CLI0887,49,Sul,Básico,Mensal,Boleto,23,79.9,4.3,7,0,0,9.0,153.6,0
+CLI0888,42,Sul,Básico,Mensal,Débito automático,29,79.9,3.1,1,1,1,8.0,48.3,0
+CLI0889,61,Norte,Intermediário,Anual,Cartão,53,109.9,1.8,1,3,0,3.0,32.0,0
+CLI0890,25,Centro-Sul,Intermediário,Mensal,Pix,41,119.9,6.7,3,0,1,5.0,280.0,0
+CLI0891,55,Leste,Básico,Anual,Boleto,39,79.9,1.5,2,1,2,9.0,23.7,0
+CLI0892,35,Centro-Sul,Premium,Mensal,Cartão,35,199.9,9.1,2,0,1,9.0,122.1,0
+CLI0893,48,Norte,Intermediário,Mensal,Cartão,23,119.9,1.1,2,1,0,8.0,29.9,0
+CLI0894,38,Leste,Básico,Mensal,Cartão,19,79.9,3.0,2,0,1,6.0,51.0,0
+CLI0895,22,Leste,Intermediário,Mensal,Boleto,43,109.9,4.9,5,1,1,7.0,197.4,0
+CLI0896,37,Centro-Sul,Premium,Anual,Cartão,36,199.9,10.6,1,0,0,9.0,164.5,0
+CLI0897,40,Sul,Básico,Mensal,Boleto,10,79.9,,3,1,1,,61.3,1
+CLI0898,66,Centro-Sul,Básico,Mensal,Débito automático,31,79.9,0.9,3,2,0,6.0,44.5,1
+CLI0899,54,Centro-Sul,Intermediário,Mensal,Cartão,23,129.9,2.9,1,0,0,9.0,41.9,0
+CLI0900,52,Centro-Sul,Intermediário,Mensal,Cartão,27,129.9,4.4,9,2,1,7.0,322.0,0
+CLI0901,39,Sul,Básico,Anual,Pix,47,79.9,4.3,11,0,1,7.0,337.2,0
+CLI0902,51,Oeste,Básico,Mensal,Pix,11,69.9,2.1,2,1,1,8.0,36.8,0
+CLI0903,60,Centro-Sul,Básico,Anual,Boleto,10,79.9,1.4,2,1,1,8.0,30.5,0
+CLI0904,42,Oeste,Básico,Anual,Pix,25,79.9,3.1,11,0,1,5.0,326.9,0
+CLI0905,33,Centro-Sul,Premium,Anual,Débito automático,12,209.9,9.4,2,1,1,9.0,287.7,0
+CLI0906,22,Centro-Sul,Intermediário,Mensal,Cartão,4,109.9,6.2,2,0,1,9.0,76.2,0
+CLI0907,48,Centro-Sul,Intermediário,Mensal,Boleto,7,119.9,5.3,10,0,2,,343.3,1
+CLI0908,41,Oeste,Básico,Mensal,Boleto,72,79.9,2.6,3,1,1,7.0,61.2,0
+CLI0909,36,Norte,Básico,Anual,Débito automático,22,89.9,1.7,2,2,0,8.0,75.1,0
+CLI0910,50,Leste,Básico,Mensal,Boleto,31,79.9,1.7,1,0,0,9.0,37.1,0
+CLI0911,22,Centro-Sul,Premium,Mensal,Boleto,17,199.9,5.9,2,0,2,7.0,112.6,0
+CLI0912,33,Sul,Premium,Mensal,Débito automático,44,189.9,9.2,5,0,1,10.0,269.7,0
+CLI0913,28,Sul,Intermediário,Mensal,Débito automático,2,119.9,8.4,3,4,0,3.0,224.6,1
+CLI0914,38,Norte,Intermediário,Mensal,Cartão,59,129.9,10.8,4,4,1,5.0,228.5,1
+CLI0915,37,Leste,Premium,Mensal,Boleto,21,199.9,9.1,4,1,0,8.0,191.1,0
+CLI0916,40,Leste,Intermediário,Mensal,Pix,12,109.9,10.3,1,1,0,7.0,171.9,0
+CLI0917,55,Sul,Básico,Anual,Pix,53,79.9,0.6,3,1,0,8.0,44.9,0
+CLI0918,55,Norte,Básico,Mensal,Boleto,30,79.9,1.6,1,0,5,4.0,21.7,1
+CLI0919,43,Norte,Básico,Anual,Boleto,19,79.9,2.4,1,3,2,5.0,24.9,1
+CLI0920,50,Norte,Premium,Mensal,Débito automático,5,189.9,3.0,3,0,2,9.0,51.7,0
+CLI0921,60,Leste,Básico,Anual,Pix,19,89.9,1.6,1,1,0,5.0,24.8,0
+CLI0922,22,Norte,Premium,Anual,Cartão,23,199.9,6.3,2,3,0,6.0,164.8,0
+CLI0923,29,Centro-Sul,Intermediário,Mensal,Débito automático,26,109.9,6.2,1,1,2,6.0,112.8,1
+CLI0924,48,Oeste,Premium,Mensal,Pix,10,199.9,4.5,11,3,0,7.0,673.5,1
+CLI0925,47,Oeste,Básico,Anual,Débito automático,11,79.9,1.8,1,0,0,9.0,22.8,0
+CLI0926,56,Norte,Intermediário,Mensal,Boleto,7,119.9,2.5,3,2,0,7.0,60.1,1
+CLI0927,54,Leste,Intermediário,Mensal,Cartão,11,119.9,1.1,1,1,0,7.0,57.7,1
+CLI0928,34,Norte,Premium,Anual,Pix,34,189.9,9.5,7,1,1,7.0,468.1,0
+CLI0929,39,Leste,Intermediário,Mensal,Cartão,68,119.9,4.6,5,1,1,7.0,180.4,0
+CLI0930,21,Centro-Sul,Intermediário,Mensal,Cartão,17,119.9,4.9,5,3,1,6.0,209.1,1
+CLI0931,53,Norte,Básico,Anual,Pix,26,69.9,1.7,2,4,0,8.0,49.0,0
+CLI0932,46,Norte,Básico,Anual,Pix,6,79.9,3.5,9,1,0,6.0,235.1,0
+CLI0933,45,Sul,Premium,Mensal,Boleto,7,199.9,3.8,7,0,0,8.0,316.2,0
+CLI0934,18,Centro-Sul,Intermediário,Mensal,Cartão,42,109.9,,2,1,0,6.0,80.3,0
+CLI0935,25,Norte,Intermediário,Mensal,Pix,1,129.9,5.5,4,2,0,,230.5,0
+CLI0936,64,Norte,Básico,Anual,Pix,30,89.9,0.8,1,4,1,,15.2,0
+CLI0937,35,Oeste,Premium,Anual,Cartão,31,199.9,9.9,2,0,0,6.0,228.5,0
+CLI0938,38,Norte,Básico,Anual,Boleto,43,79.9,2.8,2,2,1,6.0,49.0,0
+CLI0939,39,Norte,Premium,Mensal,Boleto,28,199.9,9.0,2,3,0,4.0,149.7,1
+CLI0940,58,Leste,Básico,Mensal,Pix,5,79.9,2.1,1,0,0,7.0,24.0,0
+CLI0941,50,Norte,Básico,Mensal,Pix,50,89.9,1.2,1,3,0,7.0,36.3,0
+CLI0942,29,Leste,Intermediário,Mensal,Pix,13,129.9,6.2,2,1,0,9.0,132.5,1
+CLI0943,63,Oeste,Básico,Mensal,Pix,48,79.9,1.1,3,0,0,10.0,39.4,0
+CLI0944,46,Leste,Intermediário,Mensal,Boleto,40,109.9,4.8,7,0,0,8.0,191.3,0
+CLI0945,36,Leste,Intermediário,Anual,Cartão,27,109.9,2.1,2,2,0,8.0,87.7,0
+CLI0946,54,Centro-Sul,Premium,Anual,Cartão,41,209.9,3.4,2,1,0,,72.5,0
+CLI0947,23,Leste,Intermediário,Anual,Cartão,55,119.9,6.3,3,0,1,10.0,132.2,0
+CLI0948,20,Sul,Premium,Mensal,,30,199.9,9.9,3,1,1,6.0,269.5,0
+CLI0949,38,Norte,Premium,Anual,Boleto,37,209.9,9.9,3,5,0,7.0,520.7,0
+CLI0950,54,Oeste,Intermediário,Mensal,Débito automático,9,119.9,3.3,1,1,0,6.0,38.2,0
+CLI0951,49,Leste,Intermediário,Mensal,Pix,35,129.9,4.6,8,1,0,,310.2,0
+CLI0952,50,Oeste,Básico,Mensal,Débito automático,9,79.9,1.2,1,0,1,7.0,18.5,0
+CLI0953,53,Norte,Básico,Anual,Pix,25,79.9,1.6,4,1,1,6.0,43.2,0
+CLI0954,53,Sul,Básico,Mensal,Pix,12,69.9,1.5,3,2,1,6.0,42.3,1
+CLI0955,41,Centro-Sul,Premium,Anual,Boleto,14,189.9,8.6,5,3,1,5.0,295.7,1
+CLI0956,38,Centro-Sul,Intermediário,Mensal,Boleto,60,129.9,10.3,4,1,0,8.0,217.9,0
+CLI0957,21,Centro-Sul,Intermediário,Anual,Pix,21,119.9,6.8,3,1,0,9.0,141.6,0
+CLI0958,40,Leste,Intermediário,Anual,Cartão,25,109.9,4.7,7,2,0,4.0,176.2,0
+CLI0959,43,Leste,Premium,Anual,Boleto,37,189.9,3.6,6,0,0,8.0,299.2,0
+CLI0960,47,Leste,Básico,Mensal,Pix,23,79.9,3.4,8,0,1,6.0,122.4,0
+CLI0961,47,Centro-Sul,Premium,Mensal,Boleto,35,199.9,5.1,4,1,1,8.0,197.9,0
+CLI0962,44,Leste,Intermediário,Mensal,Boleto,37,119.9,2.8,6,0,1,10.0,166.5,0
+CLI0963,70,Centro-Sul,Premium,Anual,Débito automático,13,209.9,0.9,1,0,0,8.0,32.7,0
+CLI0964,48,Oeste,Básico,Anual,Pix,8,89.9,1.6,1,1,0,6.0,29.4,0
+CLI0965,42,Norte,Intermediário,Anual,Cartão,23,119.9,9.6,1,0,0,6.0,114.8,1
+CLI0966,40,Norte,Intermediário,Anual,Boleto,14,129.9,3.4,2,2,1,9.0,112.9,0
+CLI0967,25,Norte,Intermediário,Anual,Débito automático,40,119.9,10.4,3,1,0,9.0,193.8,0
+CLI0968,71,Norte,Básico,Anual,Débito automático,15,79.9,2.4,1,1,0,5.0,88.5,0
+CLI0969,31,Oeste,Intermediário,Mensal,Boleto,55,119.9,3.0,8,0,0,9.0,289.5,0
+CLI0970,55,Sul,Básico,Mensal,Cartão,56,89.9,1.9,2,2,0,5.0,43.6,0
+CLI0971,46,Leste,Intermediário,Mensal,Pix,51,119.9,2.8,2,2,0,6.0,78.6,0
+CLI0972,49,Norte,Básico,Mensal,Boleto,33,79.9,1.5,2,3,0,5.0,23.4,1
+CLI0973,54,Norte,Básico,Mensal,Cartão,12,69.9,1.3,1,4,1,3.0,42.7,1
+CLI0974,39,Leste,Premium,Anual,Boleto,16,209.9,9.4,1,0,2,7.0,104.2,1
+CLI0975,55,Norte,Básico,Anual,Boleto,32,79.9,1.7,2,0,0,10.0,49.4,0
+CLI0976,26,Oeste,Intermediário,Anual,Pix,19,129.9,6.4,2,1,0,6.0,91.6,0
+CLI0977,40,Leste,Intermediário,Anual,Cartão,18,119.9,4.5,9,0,2,9.0,245.9,0
+CLI0978,47,Norte,Intermediário,Anual,Pix,53,119.9,4.8,8,3,0,8.0,431.5,0
+CLI0979,52,Sul,Intermediário,Anual,Boleto,6,119.9,4.4,3,0,0,9.0,82.3,0
+CLI0980,55,Centro-Sul,Básico,Mensal,Cartão,34,89.9,2.1,2,2,0,10.0,25.2,0
+CLI0981,999,Oeste,Premium,Anual,Débito automático,31,209.9,9.3,3,0,1,9.0,307.9,0
+CLI0982,24,Norte,Intermediário,Mensal,Cartão,24,119.9,6.1,4,0,0,10.0,110.1,0
+CLI0983,18,Centro-Sul,Intermediário,Anual,Cartão,9,109.9,5.6,2,1,0,6.0,158.3,0
+CLI0984,43,Centro-Sul,Básico,Mensal,Cartão,17,79.9,3.8,7,0,2,8.0,146.6,0
+CLI0985,49,Leste,Intermediário,Mensal,Débito automático,24,119.9,2.8,2,1,1,9.0,40.0,0
+CLI0986,35,Centro-Sul,Intermediário,Mensal,Pix,8,109.9,8.5,3,0,1,7.0,202.8,1
+CLI0987,51,Oeste,Básico,Anual,Boleto,46,79.9,3.0,1,2,2,1.0,44.2,0
+CLI0988,58,Norte,Básico,Anual,Boleto,22,69.9,3.1,2,1,1,5.0,23.3,0
+CLI0989,45,Norte,Básico,Mensal,Pix,21,79.9,2.5,1,5,1,4.0,36.5,1
+CLI0990,25,Leste,Intermediário,Mensal,Pix,35,119.9,6.3,3,1,0,8.0,145.1,0
+CLI0991,29,Norte,Intermediário,Anual,,61,119.9,5.4,3,5,2,4.0,123.4,0
+CLI0992,29,Centro-Sul,Intermediário,Mensal,Cartão,16,129.9,5.9,1,1,0,,77.1,1
+CLI0993,25,Norte,Básico,Anual,Pix,7,79.9,5.9,1,2,0,6.0,82.8,0
+CLI0994,46,Leste,Básico,Anual,Cartão,66,79.9,2.2,1,1,0,7.0,42.6,0
+CLI0995,38,Norte,Premium,Anual,Pix,26,199.9,9.6,2,1,0,7.0,199.0,0
+CLI0996,43,Norte,Intermediário,Mensal,Cartão,72,109.9,3.8,6,1,1,6.0,144.9,0
+CLI0997,26,Leste,Premium,Anual,Pix,55,199.9,5.9,6,3,0,7.0,322.6,0
+CLI0998,44,Oeste,Básico,Anual,Pix,11,79.9,3.0,1,2,0,9.0,33.4,0
+CLI0999,33,Norte,Premium,Mensal,Débito automático,19,199.9,8.9,2,0,0,6.0,138.4,0
+CLI1000,57,Oeste,Básico,Anual,Pix,1,79.9,2.1,2,1,1,7.0,28.3,0
+CLI1001,57,Centro-Sul,Básico,Mensal,Cartão,12,89.9,2.8,1,0,1,6.0,34.2,0
+CLI1002,34,Norte,Básico,Anual,Pix,6,79.9,4.9,3,3,1,4.0,62.4,1
+CLI1003,75,Norte,Básico,Mensal,Pix,13,79.9,2.8,2,1,1,9.0,35.5,0
+CLI1004,38,Norte,Intermediário,Mensal,Cartão,4,109.9,0.9,1,1,1,10.0,62.6,0
+CLI1005,26,Centro-Sul,Intermediário,Mensal,Cartão,10,109.9,5.7,5,4,0,5.0,170.4,1
+CLI1006,43,Centro-Sul,Básico,Anual,Boleto,13,69.9,3.7,4,2,0,9.0,82.9,0
+CLI1007,42,Norte,Básico,Mensal,Pix,21,69.9,10.3,1,1,1,6.0,91.5,0
+CLI1008,43,Norte,Básico,Mensal,Cartão,5,79.9,2.8,1,4,0,,58.2,1
+CLI1009,25,Norte,Intermediário,Mensal,Boleto,48,119.9,6.0,3,2,0,9.0,209.8,0
+CLI1010,38,Norte,Premium,Anual,Pix,12,199.9,3.9,5,3,0,5.0,156.9,0
+CLI1011,27,Norte,Premium,Mensal,Débito automático,27,209.9,6.9,1,2,0,8.0,157.7,0
+CLI1012,38,Leste,Premium,Anual,Boleto,12,199.9,3.0,4,0,1,7.0,248.3,0
+CLI1013,46,Norte,Intermediário,Mensal,Cartão,22,119.9,3.5,10,0,1,7.0,227.8,1
+CLI1014,37,Centro-Sul,Premium,Anual,Débito automático,20,199.9,9.9,2,1,0,7.0,275.4,0
+CLI1015,57,Norte,Básico,Anual,Débito automático,49,79.9,3.2,1,2,0,4.0,21.8,0
+CLI1016,49,Leste,Básico,Anual,Cartão,17,79.9,0.7,3,2,0,9.0,43.8,0
+CLI1017,23,Leste,Intermediário,Mensal,Boleto,18,129.9,6.9,3,1,1,7.0,138.6,0
+CLI1018,26,Oeste,Intermediário,Mensal,Cartão,8,109.9,6.6,3,0,1,,81.9,0
+CLI1019,37,Norte,Básico,Mensal,Cartão,4,69.9,1.5,2,2,0,6.0,59.7,1
+CLI1020,38,Leste,Premium,Mensal,Cartão,26,199.9,4.4,6,2,0,7.0,245.3,0
+CLI1021,36,Norte,Premium,Mensal,Pix,26,199.9,10.6,3,0,0,9.0,206.5,0
+CLI1022,25,Oeste,Premium,Mensal,Pix,24,199.9,6.8,5,2,0,7.0,311.6,1
+CLI1023,39,Oeste,Premium,Anual,Pix,41,209.9,8.8,5,0,0,9.0,423.4,0
+CLI1024,39,Centro-Sul,Premium,Anual,Débito automático,20,189.9,3.1,7,0,0,8.0,143.3,0
+CLI1025,19,Sul,Intermediário,Mensal,Pix,15,119.9,6.5,5,1,0,7.0,82.6,0
+CLI1026,56,Norte,Básico,Anual,Cartão,24,79.9,1.0,3,1,0,9.0,41.8,0
+CLI1027,42,Sul,Premium,Anual,Boleto,18,199.9,8.1,2,1,2,6.0,125.7,0
+CLI1028,32,Norte,Intermediário,Anual,Pix,6,119.9,5.4,9,1,2,5.0,555.2,1
+CLI1029,25,Norte,Intermediário,Mensal,Pix,44,119.9,5.0,3,0,0,8.0,101.0,0
+CLI1030,36,Leste,Premium,Mensal,Cartão,12,189.9,3.6,8,0,0,8.0,351.1,1
+CLI1031,46,Centro-Sul,Intermediário,Mensal,Boleto,19,119.9,4.9,8,2,3,,242.8,0
+CLI1032,27,Oeste,Premium,Mensal,Pix,13,189.9,6.3,4,0,1,9.0,135.2,0
+CLI1033,37,Centro-Sul,Básico,Mensal,Boleto,49,79.9,4.1,6,1,1,8.0,132.8,0
+CLI1034,37,Centro-Sul,Premium,Mensal,Pix,13,199.9,,5,1,1,7.0,235.4,1
+CLI1035,31,Norte,Premium,Mensal,Boleto,54,199.9,3.2,14,4,0,6.0,699.4,0
+CLI1036,30,Sul,Intermediário,Anual,Pix,11,119.9,6.2,1,0,0,8.0,60.5,0
+CLI1037,48,Sul,Intermediário,Mensal,Cartão,34,129.9,0.8,4,0,0,9.0,48.6,0
+CLI1038,47,Norte,Intermediário,Mensal,Cartão,18,129.9,2.6,10,0,0,8.0,272.4,0
+CLI1039,38,Leste,Básico,Mensal,Pix,5,89.9,4.4,8,2,0,,178.8,1
+CLI1040,57,Centro-Sul,Básico,Anual,Boleto,53,79.9,1.7,2,1,0,6.0,40.8,0
+CLI1041,61,Norte,Básico,Anual,Boleto,10,79.9,1.3,1,0,2,,17.7,0
+CLI1042,25,Sul,Básico,Anual,Boleto,15,79.9,4.8,5,0,1,8.0,118.5,0
+CLI1043,21,Oeste,Intermediário,Mensal,Boleto,25,109.9,6.0,3,0,1,8.0,114.4,0
+CLI1044,28,Oeste,Básico,Mensal,Cartão,7,79.9,4.9,1,0,0,6.0,60.9,0
+CLI1045,57,Norte,Básico,Mensal,Boleto,12,79.9,1.6,4,2,1,6.0,59.5,0
+CLI1046,49,Oeste,Premium,Mensal,Cartão,17,189.9,1.7,1,0,1,6.0,59.5,1
+CLI1047,58,Sul,Intermediário,Mensal,Pix,4,119.9,0.8,2,1,0,9.0,31.9,0
+CLI1048,30,Sul,Premium,Anual,Débito automático,24,199.9,,1,0,1,,119.2,0
+CLI1049,39,Leste,Premium,Mensal,Boleto,6,199.9,10.6,2,2,0,8.0,187.3,1
+CLI1050,66,Centro-Sul,Básico,Mensal,Débito automático,33,79.9,1.5,2,1,0,7.0,50.9,0
+CLI1051,22,Sul,Básico,Anual,Débito automático,44,79.9,7.8,3,1,0,7.0,131.2,0
+CLI1052,52,Leste,Básico,Anual,Pix,35,89.9,1.3,2,2,1,6.0,38.4,0
+CLI1053,52,Centro-Sul,Básico,Anual,Pix,38,89.9,2.8,1,1,1,8.0,25.0,0
+CLI1054,51,Centro-Sul,Básico,Mensal,Cartão,16,79.9,2.1,2,1,0,7.0,34.9,0
+CLI1055,47,Leste,Básico,Mensal,Boleto,6,79.9,,2,1,1,8.0,41.7,1
+CLI1056,26,Oeste,Básico,Mensal,Débito automático,43,89.9,6.6,6,0,0,8.0,188.1,0
+CLI1057,34,Sul,Premium,Mensal,Débito automático,12,189.9,9.0,5,0,0,8.0,335.4,0
+CLI1058,46,Sul,Básico,Mensal,Cartão,20,69.9,2.7,3,2,0,7.0,33.2,0
+CLI1059,48,Leste,Intermediário,Anual,Boleto,9,109.9,3.3,4,1,2,,73.3,0
+CLI1060,27,Sul,Intermediário,Mensal,Boleto,8,129.9,6.8,6,2,1,6.0,232.2,1
+CLI1061,27,Centro-Sul,Premium,Mensal,Cartão,25,199.9,8.3,1,1,0,9.0,215.7,0
+CLI1062,25,Centro-Sul,Intermediário,Mensal,Débito automático,21,119.9,7.8,6,0,0,10.0,164.1,0
+CLI1063,53,Centro-Sul,Básico,Anual,Boleto,4,89.9,2.7,2,1,1,8.0,32.0,0
+CLI1064,26,Oeste,Intermediário,Mensal,Pix,12,109.9,6.2,4,1,0,4.0,89.6,0
+CLI1065,69,Sul,Básico,Mensal,Pix,67,79.9,1.6,3,3,0,,45.6,0
+CLI1066,33,Oeste,Premium,Anual,Cartão,31,199.9,10.3,2,1,0,,318.3,0
+CLI1067,32,Sul,Premium,Mensal,Pix,11,209.9,4.4,4,1,1,6.0,182.3,1
+CLI1068,19,Leste,Premium,Anual,Cartão,15,199.9,5.4,5,0,0,6.0,299.5,0
+CLI1069,42,Oeste,Básico,Mensal,Boleto,21,89.9,1.9,3,2,0,6.0,38.7,0
+CLI1070,43,Norte,Premium,Anual,Cartão,15,199.9,4.1,6,3,1,6.0,240.9,1
+CLI1071,35,Oeste,Premium,Mensal,Boleto,51,199.9,9.5,2,0,0,9.0,157.6,0
+CLI1072,20,Oeste,Intermediário,Mensal,Pix,29,129.9,5.6,1,0,0,7.0,86.2,0
+CLI1073,38,Norte,Básico,Mensal,Cartão,35,69.9,3.7,6,3,0,,143.4,0
+CLI1074,32,Centro-Sul,Premium,Anual,Pix,38,199.9,10.9,2,2,1,5.0,220.6,0
+CLI1075,36,Norte,Premium,Mensal,Pix,29,209.9,10.2,6,2,0,8.0,607.5,1
+CLI1076,50,Sul,Básico,Anual,Débito automático,32,79.9,0.9,1,1,2,7.0,28.2,0
+CLI1077,54,Leste,Intermediário,Mensal,Pix,49,129.9,3.1,7,0,0,9.0,171.9,0
+CLI1078,42,Norte,Premium,Anual,Pix,33,199.9,3.2,6,1,1,,345.6,0
+CLI1079,27,Sul,Premium,Mensal,Cartão,7,209.9,5.3,2,1,0,6.0,148.0,1
+CLI1080,60,Norte,Básico,Mensal,Cartão,61,79.9,3.2,1,0,0,8.0,28.8,0
+CLI1081,56,Norte,Intermediário,Anual,Pix,3,119.9,1.5,3,2,1,,50.3,1
+CLI1082,40,Oeste,Premium,Mensal,Pix,28,209.9,10.6,4,0,0,6.0,421.8,0
+CLI1083,41,Norte,Premium,Anual,Pix,23,199.9,9.8,2,1,1,7.0,266.5,0
+CLI1084,22,Norte,Intermediário,Anual,Boleto,14,119.9,5.7,4,2,0,7.0,153.4,0
+CLI1085,39,Oeste,Intermediário,Mensal,,38,119.9,9.6,2,0,0,10.0,90.6,0
+CLI1086,23,Norte,Intermediário,Anual,Boleto,18,119.9,5.5,4,1,1,6.0,112.2,1
+CLI1087,21,Norte,Premium,Mensal,Boleto,30,199.9,6.6,4,5,1,5.0,245.8,1
+CLI1088,27,Centro-Sul,Premium,Anual,Pix,6,199.9,6.0,4,0,1,,245.8,0
+CLI1089,54,Oeste,Básico,Anual,Cartão,43,69.9,3.6,6,3,0,6.0,145.3,0
+CLI1090,46,Leste,Básico,Mensal,Cartão,40,69.9,5.0,11,0,0,10.0,202.0,0
+CLI1091,60,Oeste,Básico,Mensal,Boleto,21,79.9,2.4,1,4,0,6.0,42.7,1
+CLI1092,24,Leste,Intermediário,Anual,Pix,9,119.9,6.7,4,1,0,7.0,263.6,0
+CLI1093,55,Centro-Sul,Básico,Mensal,Boleto,45,89.9,3.6,3,1,2,7.0,28.7,1
+CLI1094,54,Norte,Básico,Mensal,Boleto,4,79.9,1.4,1,2,1,6.0,30.4,1
+CLI1095,41,Norte,Intermediário,Anual,Pix,21,119.9,4.2,8,0,0,10.0,307.3,0
+CLI1096,47,Oeste,Básico,Mensal,Pix,16,79.9,4.2,10,1,0,5.0,178.9,0
+CLI1097,33,Leste,Básico,Mensal,Boleto,28,89.9,2.5,1,1,1,7.0,35.6,0
+CLI1098,23,Leste,Intermediário,Anual,Boleto,16,109.9,6.4,4,0,2,7.0,197.0,0
+CLI1099,31,Oeste,Premium,Anual,Cartão,39,209.9,10.3,5,1,0,7.0,349.7,0
+CLI1100,50,Norte,Básico,Anual,Pix,7,89.9,1.6,2,2,0,8.0,35.4,0
+CLI1101,56,Sul,Básico,Mensal,Boleto,45,89.9,2.9,3,0,0,7.0,57.2,0
+CLI1102,58,Norte,Básico,Anual,Pix,19,79.9,2.1,1,1,0,8.0,22.6,0
+CLI1103,28,Leste,Intermediário,Mensal,,13,129.9,6.1,7,2,0,7.0,202.8,1
+CLI1104,26,Centro-Sul,Básico,Mensal,Pix,27,79.9,5.1,5,1,0,9.0,151.6,0
+CLI1105,37,Norte,Básico,Mensal,Pix,37,79.9,1.7,4,1,1,7.0,88.0,1
+CLI1106,22,Oeste,Premium,Anual,Pix,17,199.9,4.9,3,2,0,7.0,174.0,1
+CLI1107,55,Norte,Básico,Mensal,Boleto,19,89.9,2.0,4,8,0,3.0,88.5,1
+CLI1108,40,Oeste,Premium,Mensal,Boleto,10,199.9,4.4,6,0,0,7.0,259.8,0
+CLI1109,37,Leste,Premium,Mensal,Boleto,3,189.9,8.5,3,1,1,9.0,367.1,1
+CLI1110,59,Leste,Básico,Anual,Boleto,13,89.9,1.8,1,2,1,,31.4,0
+CLI1111,53,Norte,Básico,Mensal,Cartão,21,79.9,2.6,1,2,0,6.0,38.4,1
+CLI1112,46,Sul,Intermediário,Anual,Boleto,15,119.9,3.8,6,0,0,7.0,169.6,0
+CLI1113,25,Sul,Intermediário,Mensal,Pix,15,119.9,5.2,2,1,0,8.0,78.3,0
+CLI1114,33,Norte,Premium,Mensal,Pix,7,199.9,9.9,1,2,0,6.0,136.4,1
+CLI1115,42,Leste,Premium,Mensal,Pix,8,199.9,10.3,3,2,0,9.0,191.8,0
+CLI1116,36,Sul,Básico,Anual,Cartão,7,89.9,2.0,1,1,0,8.0,32.1,0
+CLI1117,62,Centro-Sul,Básico,Anual,,21,89.9,2.7,2,1,0,,75.5,0
+CLI1118,24,Norte,Intermediário,Mensal,Pix,28,119.9,5.7,3,0,0,7.0,214.8,0
+CLI1119,61,Sul,Básico,Mensal,Pix,22,69.9,1.7,1,0,0,8.0,27.1,0
+CLI1120,36,Norte,Premium,Mensal,Boleto,29,199.9,10.1,4,4,0,7.0,277.2,1
+CLI1121,22,Sul,Premium,Mensal,Débito automático,8,189.9,5.9,3,1,3,6.0,91.3,1
+CLI1122,55,Norte,Básico,Anual,Cartão,20,79.9,,1,1,1,7.0,23.3,0
+CLI1123,20,Leste,Intermediário,Mensal,,14,129.9,,4,1,1,6.0,119.1,0
+CLI1124,70,Norte,Básico,Anual,Cartão,18,69.9,,2,2,0,10.0,28.5,0
+CLI1125,43,Norte,Premium,Mensal,Boleto,5,199.9,,13,2,0,7.0,687.2,0
+CLI1126,41,Sul,Intermediário,Mensal,Débito automático,7,109.9,4.4,6,1,0,6.0,179.7,1
+CLI1127,35,Oeste,Intermediário,Mensal,Pix,21,109.9,3.8,3,0,1,6.0,114.9,1
+CLI1128,25,Sul,Premium,Mensal,Débito automático,10,209.9,6.2,2,0,0,8.0,116.1,0
+CLI1129,25,Norte,Premium,Anual,Débito automático,11,199.9,4.7,2,0,0,10.0,186.7,0
+CLI1130,42,Sul,Intermediário,Mensal,Pix,16,109.9,10.7,5,1,0,7.0,324.8,0
+CLI1131,36,Oeste,Premium,Anual,Pix,28,199.9,9.5,2,1,1,7.0,256.2,0
+CLI1132,42,Centro-Sul,Intermediário,Mensal,Débito automático,36,119.9,3.3,12,0,0,9.0,427.6,0
+CLI1133,73,Norte,Básico,Mensal,Boleto,4,89.9,0.9,1,2,1,8.0,29.0,1
+CLI1134,24,Norte,Intermediário,Mensal,Boleto,13,119.9,7.7,2,5,4,5.0,147.8,1
+CLI1135,38,Norte,Premium,Mensal,Cartão,23,199.9,10.1,1,1,0,8.0,264.6,0
+CLI1136,50,Sul,Intermediário,Mensal,Pix,28,119.9,2.1,5,1,0,6.0,118.4,0
+CLI1137,41,Sul,Intermediário,Mensal,Pix,34,129.9,4.9,6,1,1,6.0,231.6,1
+CLI1138,50,Centro-Sul,Intermediário,Anual,Cartão,26,119.9,3.5,5,0,0,6.0,98.9,0
+CLI1139,30,Centro-Sul,Básico,Anual,Pix,11,89.9,2.2,4,1,1,7.0,105.9,0
+CLI1140,25,Norte,Básico,Mensal,Pix,22,69.9,7.7,2,0,0,7.0,67.8,0
+CLI1141,43,Oeste,Premium,Anual,Cartão,20,199.9,2.9,7,0,0,7.0,192.5,0
+CLI1142,26,Leste,Premium,Mensal,Pix,7,199.9,6.9,7,1,2,7.0,464.1,1
+CLI1143,25,Leste,Intermediário,Anual,Débito automático,10,109.9,6.0,2,0,1,7.0,73.8,0
+CLI1144,23,Leste,Intermediário,Anual,Cartão,24,119.9,6.1,2,2,0,6.0,81.1,0
+CLI1145,45,Sul,Básico,Mensal,Cartão,34,79.9,3.6,11,1,0,7.0,238.5,0
+CLI1146,54,Norte,Intermediário,Anual,Pix,12,119.9,2.2,2,1,0,7.0,58.8,0
+CLI1147,25,Centro-Sul,Básico,Mensal,Cartão,67,79.9,6.4,4,1,1,8.0,122.3,0
+CLI1148,22,Leste,Intermediário,Mensal,Boleto,1,109.9,5.4,5,1,1,5.0,241.2,1
+CLI1149,38,Sul,Intermediário,Anual,Débito automático,19,109.9,4.7,5,1,1,8.0,259.6,0
+CLI1150,35,Oeste,Premium,Anual,Boleto,21,189.9,9.8,4,0,0,8.0,331.6,0
+CLI1151,56,Sul,Básico,Mensal,Boleto,39,79.9,0.8,1,0,0,9.0,23.8,0
+CLI1152,38,Sul,Premium,Mensal,Débito automático,11,209.9,9.6,1,0,0,8.0,179.8,0
+CLI1153,50,Centro-Sul,Básico,Mensal,Pix,13,79.9,1.9,5,3,1,7.0,57.0,1
+CLI1154,55,Oeste,Básico,Mensal,Cartão,13,79.9,1.0,3,1,0,7.0,42.1,0
+CLI1155,42,Oeste,Básico,Mensal,Cartão,38,79.9,5.6,8,1,0,8.0,471.6,0
+CLI1156,50,Centro-Sul,Intermediário,Mensal,Boleto,42,109.9,0.8,2,2,0,9.0,43.2,0
+CLI1157,55,Leste,Básico,Anual,Boleto,15,79.9,2.2,2,0,1,7.0,44.6,0
+CLI1158,62,Norte,Intermediário,Anual,Débito automático,9,109.9,1.9,1,1,0,,37.2,0
+CLI1159,40,Oeste,Intermediário,Anual,Boleto,9,109.9,2.5,9,1,0,,219.0,0
+CLI1160,23,Norte,Premium,Mensal,Boleto,6,209.9,6.7,1,0,1,7.0,147.8,0
+CLI1161,33,Norte,Básico,Mensal,Pix,46,79.9,,1,0,0,7.0,25.7,0
+CLI1162,27,Leste,Intermediário,Mensal,Débito automático,19,129.9,7.0,4,0,1,,163.9,0
+CLI1163,23,Leste,Básico,Mensal,Pix,36,79.9,6.1,5,1,0,7.0,102.0,0
+CLI1164,64,Centro-Sul,Intermediário,Anual,Boleto,16,119.9,1.2,2,0,0,10.0,68.7,0
+CLI1165,53,Norte,Básico,Mensal,Boleto,72,79.9,1.3,2,0,0,7.0,49.6,0
+CLI1166,37,Sul,Premium,Anual,Débito automático,32,209.9,8.6,1,0,0,7.0,113.9,0
+CLI1167,24,Sul,Premium,Mensal,Pix,25,199.9,6.4,8,1,0,7.0,283.6,1
+CLI1168,41,Oeste,Premium,Mensal,Pix,28,189.9,5.8,7,0,0,9.0,381.7,0
+CLI1169,31,Centro-Sul,Intermediário,Mensal,Cartão,8,129.9,5.4,1,0,1,8.0,74.8,0
+CLI1170,52,Oeste,Básico,Mensal,Pix,13,79.9,1.5,1,1,1,8.0,61.4,0
+CLI1171,45,Leste,Intermediário,Mensal,Débito automático,36,129.9,5.0,11,2,0,6.0,729.9,0
+CLI1172,24,Norte,Premium,Anual,Cartão,20,199.9,7.5,4,2,0,8.0,307.1,0
+CLI1173,74,Norte,Básico,Mensal,Cartão,30,79.9,1.3,1,0,0,6.0,21.8,0
+CLI1174,27,Centro-Sul,Premium,Mensal,Boleto,15,199.9,6.7,1,3,0,5.0,114.6,1
+CLI1175,47,Centro-Sul,Premium,Mensal,Pix,18,209.9,2.8,10,2,0,,435.1,0
+CLI1176,24,Leste,Intermediário,Mensal,Boleto,43,109.9,6.5,5,3,0,5.0,227.5,0
+CLI1177,43,Norte,Básico,Anual,Boleto,22,69.9,4.9,6,3,0,6.0,111.3,0
+CLI1178,44,Leste,Intermediário,Anual,Pix,23,119.9,4.0,5,1,0,6.0,85.3,0
+CLI1179,36,Leste,Intermediário,Mensal,Pix,18,119.9,1.2,1,0,0,8.0,78.3,0
+CLI1180,50,Leste,Intermediário,Anual,Cartão,14,109.9,2.4,5,0,0,9.0,102.8,0
+CLI1181,23,Leste,Intermediário,Mensal,Débito automático,16,119.9,5.8,4,0,0,7.0,174.8,0
+CLI1182,44,Leste,Intermediário,Anual,Boleto,20,129.9,1.5,1,0,1,6.0,33.1,0
+CLI1183,51,Centro-Sul,Básico,Mensal,Cartão,45,79.9,2.9,2,0,0,7.0,68.9,0
+CLI1184,46,Centro-Sul,Intermediário,Anual,Pix,20,119.9,2.2,3,2,1,8.0,93.5,0
+CLI1185,64,Leste,Intermediário,Anual,Pix,39,119.9,2.5,1,1,0,9.0,41.8,0
+CLI1186,19,Norte,Intermediário,Mensal,Pix,9,119.9,5.8,7,1,0,7.0,311.2,1
+CLI1187,38,Norte,Premium,Mensal,Pix,27,199.9,4.2,5,4,0,7.0,203.2,1
+CLI1188,39,Norte,Premium,Mensal,Pix,3,199.9,8.0,1,4,0,6.0,135.3,1
+CLI1189,52,Centro-Sul,Básico,Mensal,Pix,11,79.9,2.6,1,1,0,9.0,42.5,0
+CLI1190,20,Centro-Sul,Premium,Mensal,Débito automático,11,199.9,5.8,6,2,0,7.0,358.6,1
+CLI1191,48,Leste,Básico,Mensal,Débito automático,13,89.9,3.4,9,1,0,7.0,190.7,0
+CLI1192,40,Leste,Intermediário,Mensal,Cartão,39,119.9,2.1,7,1,2,9.0,111.1,0
+CLI1193,31,Leste,Intermediário,Mensal,Pix,3,119.9,10.0,2,1,1,6.0,160.7,1
+CLI1194,40,Centro-Sul,Premium,Anual,Cartão,43,199.9,10.4,3,0,1,,323.6,0
+CLI1195,29,Oeste,Premium,Mensal,Pix,3,189.9,8.7,3,0,0,10.0,283.7,0
+CLI1196,65,Norte,Intermediário,Mensal,Boleto,15,119.9,0.9,3,2,0,8.0,74.8,0
+CLI1197,65,Leste,Intermediário,Mensal,Cartão,15,129.9,1.7,3,0,0,7.0,85.1,0
+CLI1198,33,Norte,Premium,Anual,Débito automático,52,199.9,6.1,3,0,0,7.0,200.9,0
+CLI1199,49,Norte,Básico,Mensal,Pix,31,79.9,1.5,2,3,0,4.0,41.5,1
+CLI1200,29,Oeste,Premium,Mensal,Boleto,64,189.9,6.2,4,0,1,10.0,231.7,0
+CLI1179,36,Leste,Intermediário,Mensal,Pix,18,119.9,1.2,1,0,0,8.0,78.3,0
+CLI0866,46,Centro-Sul,Premium,Anual,Cartão,60,209.9,10.5,1,1,0,9.0,175.4,0
+CLI0102,19,Sul,Intermediário,Mensal,Pix,27,119.9,6.7,4,0,0,9.0,145.5,0
+CLI0440,31,Norte,Intermediário,Anual,Cartão,9,109.9,5.9,1,2,0,8.0,52.6,0
+CLI0059,55,Sul,Básico,Mensal,Pix,12,69.9,1.7,3,0,0,7.0,47.1,1
+CLI1121,22,Sul,Premium,Mensal,Débito automático,8,189.9,5.9,3,1,3,6.0,91.3,1
+CLI0324,41,Centro-Sul,Premium,Mensal,Pix,38,209.9,4.8,10,1,0,6.0,799.5,0
+CLI0975,55,Norte,Básico,Anual,Boleto,32,79.9,1.7,2,0,0,10.0,49.4,0
+CLI0412,25,Sul,Intermediário,Mensal,Cartão,15,129.9,4.8,4,1,0,7.0,164.1,0
+CLI0856,48,Oeste,Premium,Anual,Débito automático,13,199.9,3.4,6,1,0,7.0,155.3,0
+CLI0821,46,Norte,Básico,Anual,Boleto,26,69.9,1.5,3,4,0,6.0,27.3,0
+CLI0045,26,Centro-Sul,Intermediário,Anual,Pix,46,119.9,7.0,2,0,0,7.0,139.5,0

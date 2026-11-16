@@ -1,0 +1,81 @@
+questao,aula,tema,item,pontos
+1,1,Programação tradicional × aprendizado de máquina,a,3
+1,1,Programação tradicional × aprendizado de máquina,b,3
+1,1,Programação tradicional × aprendizado de máquina,c,2
+1,1,Programação tradicional × aprendizado de máquina,d,2
+2,2,"Canvas de projeto, vazamento de dados e critérios de sucesso",a,3
+2,2,"Canvas de projeto, vazamento de dados e critérios de sucesso",b,2
+2,2,"Canvas de projeto, vazamento de dados e critérios de sucesso",c,3
+2,2,"Canvas de projeto, vazamento de dados e critérios de sucesso",d,2
+3,3,Dicionário de dados e exploração (EDA),a,3
+3,3,Dicionário de dados e exploração (EDA),b,3
+3,3,Dicionário de dados e exploração (EDA),c,2
+3,3,Dicionário de dados e exploração (EDA),d,2
+4,4,"Qualidade dos dados: faltantes, duplicadas e outliers",a,3
+4,4,"Qualidade dos dados: faltantes, duplicadas e outliers",b,3
+4,4,"Qualidade dos dados: faltantes, duplicadas e outliers",c,3
+4,4,"Qualidade dos dados: faltantes, duplicadas e outliers",d,1
+5,5,"Escala, codificação, divisão e pipeline (modelo da AV1)",a,2
+5,5,"Escala, codificação, divisão e pipeline (modelo da AV1)",b,3
+5,5,"Escala, codificação, divisão e pipeline (modelo da AV1)",c,3
+5,5,"Escala, codificação, divisão e pipeline (modelo da AV1)",d,2
+6,6,Regressão linear: comprimento da pétala,a,3
+6,6,Regressão linear: comprimento da pétala,b,3
+6,6,Regressão linear: comprimento da pétala,c,2
+6,6,Regressão linear: comprimento da pétala,d,2
+7,7,"Regressão logística: probabilidade, odds e limiar",a,2
+7,7,"Regressão logística: probabilidade, odds e limiar",b,2
+7,7,"Regressão logística: probabilidade, odds e limiar",c,3
+7,7,"Regressão logística: probabilidade, odds e limiar",d,3
+8,8,k-NN e árvore de decisão,a,3
+8,8,k-NN e árvore de decisão,b,3
+8,8,k-NN e árvore de decisão,c,2
+8,8,k-NN e árvore de decisão,d,2
+9,9,Random Forest,a,3
+9,9,Random Forest,b,3
+9,9,Random Forest,c,2
+9,9,Random Forest,d,2
+10,10,"SVM, kernels, parâmetro C e prova prática",a,2
+10,10,"SVM, kernels, parâmetro C e prova prática",b,2
+10,10,"SVM, kernels, parâmetro C e prova prática",c,3
+10,10,"SVM, kernels, parâmetro C e prova prática",d,3
+11,11,"Métricas de classificação: matriz de confusão, AUC e custo",a,3
+11,11,"Métricas de classificação: matriz de confusão, AUC e custo",b,2
+11,11,"Métricas de classificação: matriz de confusão, AUC e custo",c,2
+11,11,"Métricas de classificação: matriz de confusão, AUC e custo",d,3
+12,12,Métricas de regressão e validação cruzada,a,3
+12,12,Métricas de regressão e validação cruzada,b,2
+12,12,Métricas de regressão e validação cruzada,c,2
+12,12,Métricas de regressão e validação cruzada,d,3
+13,13,"Overfitting, regularização e avaliação final (modelo da AV2)",a,2
+13,13,"Overfitting, regularização e avaliação final (modelo da AV2)",b,3
+13,13,"Overfitting, regularização e avaliação final (modelo da AV2)",c,3
+13,13,"Overfitting, regularização e avaliação final (modelo da AV2)",d,2
+14,14,K-Means por dentro,a,3
+14,14,K-Means por dentro,b,2
+14,14,K-Means por dentro,c,3
+14,14,K-Means por dentro,d,2
+15,15,Escolha de k e interpretação dos clusters,a,3
+15,15,Escolha de k e interpretação dos clusters,b,2
+15,15,Escolha de k e interpretação dos clusters,c,2
+15,15,Escolha de k e interpretação dos clusters,d,3
+16,16,"Hierárquico, DBSCAN e comparação de métodos",a,2
+16,16,"Hierárquico, DBSCAN e comparação de métodos",b,3
+16,16,"Hierárquico, DBSCAN e comparação de métodos",c,3
+16,16,"Hierárquico, DBSCAN e comparação de métodos",d,2
+17,17,Redução de dimensionalidade: PCA e t-SNE,a,2
+17,17,Redução de dimensionalidade: PCA e t-SNE,b,3
+17,17,Redução de dimensionalidade: PCA e t-SNE,c,2
+17,17,Redução de dimensionalidade: PCA e t-SNE,d,3
+18,18,"Reprodutibilidade, interpretabilidade e análise de erros",a,2
+18,18,"Reprodutibilidade, interpretabilidade e análise de erros",b,3
+18,18,"Reprodutibilidade, interpretabilidade e análise de erros",c,2
+18,18,"Reprodutibilidade, interpretabilidade e análise de erros",d,3
+19,19,"Comunicação de resultados: confiança, resumo e AV3",a,2
+19,19,"Comunicação de resultados: confiança, resumo e AV3",b,3
+19,19,"Comunicação de resultados: confiança, resumo e AV3",c,3
+19,19,"Comunicação de resultados: confiança, resumo e AV3",d,2
+20,20,Apresentação final e Canvas previsto × realizado,a,2
+20,20,Apresentação final e Canvas previsto × realizado,b,2
+20,20,Apresentação final e Canvas previsto × realizado,c,3
+20,20,Apresentação final e Canvas previsto × realizado,d,3
