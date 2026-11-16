@@ -7,6 +7,7 @@ Se o destino já existir e não estiver vazio, o script para (nada é sobrescrit
 """
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -74,6 +75,8 @@ def aluno(destino):
     # scripts que só fazem sentido no repositório completo
     (destino / "scripts" / "exportar.py").unlink(missing_ok=True)
     (destino / "tests" / "test_gabarito.py").unlink(missing_ok=True)
+    # a árvore comentada da cópia não pode citar pastas que foram removidas
+    subprocess.run([sys.executable, str(destino / "scripts" / "gerar_arvore.py")], check=True, capture_output=True)
     print(f"Versão do estudante criada em {destino}")
     relatar(destino)
 

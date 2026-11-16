@@ -22,6 +22,10 @@ Enunciados e critérios das atividades avaliativas do componente, uma por aula (
 > **Nota (Aula 12):** o enunciado desta pasta segue o deck da Aula 12 (PCA e t-SNE). O cronograma da primeira versão do plano previa, nessa data, métricas de regressão e validação cruzada. Veja [`slides/README.md`](../slides/README.md).
 <!-- PROFESSOR:FIM -->
 
+## Questões do notebook Iris (Aulas 1 a 20)
+
+Além das atividades acima, há **uma questão por aula**, de 1 a 20, baseada no [notebook Iris](../notebooks/iris/README.md) (10 pontos cada): [`notebook_iris/`](notebook_iris/README.md). Com elas, **todas as aulas, inclusive as de 13 a 20**, têm um enunciado individual além das entregas do projeto integrador.
+
 ## Como entregar
 
 - **Individuais:** notebook (`.ipynb`) executado do início ao fim, ou texto, conforme o enunciado.
@@ -31,5 +35,5 @@ Enunciados e critérios das atividades avaliativas do componente, uma por aula (
 <!-- PROFESSOR:INICIO -->
 ## Gabarito (professor)
 
-Cada atividade tem um arquivo de mesmo nome em [`../gabarito/atividades_avaliativas/`](../gabarito/atividades_avaliativas/) com respostas, justificativas, exemplos preenchidos e rubrica. Os mesmos gabaritos estão nos slides ([`../slides/`](../slides/README.md)). Índice: [`../gabarito/README.md`](../gabarito/README.md).
+Cada atividade tem um arquivo de mesmo nome em [`../gabarito/atividades_avaliativas/`](../gabarito/atividades_avaliativas/) com respostas, justificativas, exemplos preenchidos e rubrica. Os mesmos gabaritos estão nos slides ([`../slides/`](../slides/README.md)). O gabarito das questões do notebook Iris está em [`../gabarito/atividades_avaliativas/notebook_iris/`](../gabarito/atividades_avaliativas/notebook_iris/README.md). Índice: [`../gabarito/README.md`](../gabarito/README.md).
 <!-- PROFESSOR:FIM -->

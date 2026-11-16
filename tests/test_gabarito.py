@@ -85,3 +85,44 @@ def test_versao_do_estudante_nao_vaza_gabarito(tmp_path):
     assert (destino / "atividades_avaliativas").exists() and (destino / "avaliacao_pratica" / "dados").exists()
     for md in destino.rglob("*.md"):
         assert "PROFESSOR:INICIO" not in md.read_text(encoding="utf8"), md
+
+
+def test_banco2_objetivas_balanceadas_e_diferentes_do_banco1():
+    b1 = list(csv.DictReader(open(GAB / "objetivas_gabarito.csv", encoding="utf8")))
+    b2 = list(csv.DictReader(open(GAB / "objetivas_gabarito_banco2.csv", encoding="utf8")))
+    assert len(b2) == 30 and Counter(l["resposta"] for l in b2) == {k: 6 for k in "ABCDE"}
+    assert [l["resposta"] for l in b1] != [l["resposta"] for l in b2]
+
+
+def test_rubrica_banco2_soma_10_por_questao():
+    soma = Counter()
+    for l in csv.DictReader(open(GAB / "rubrica_projeto_final_banco2.csv", encoding="utf8")):
+        soma[l["questao"]] += float(l["pontos"])
+    assert len(soma) == 10 and all(v == 10 for v in soma.values())
+
+
+def test_pontuacao_notebook_iris_20_questoes_de_10_pontos():
+    soma = Counter()
+    for l in csv.DictReader(open(GAB / "notebook_iris_pontuacao.csv", encoding="utf8")):
+        soma[int(l["questao"])] += float(l["pontos"])
+    assert sorted(soma) == list(range(1, 21)) and all(v == 10 for v in soma.values())
+
+
+def test_cada_questao_iris_tem_gabarito():
+    q = sorted(p.name for p in (RAIZ / "atividades_avaliativas" / "notebook_iris").glob("questao*.md"))
+    g = sorted(p.name for p in (GAB / "atividades_avaliativas" / "notebook_iris").glob("questao*.md"))
+    assert len(q) == 20 and q == g
+    for nome in g:
+        assert "Resposta esperada" in (GAB / "atividades_avaliativas" / "notebook_iris" / nome).read_text(encoding="utf8"), nome
+
+
+def test_estudante_nao_recebe_documentos_do_professor(tmp_path):
+    destino = tmp_path / "aluno"
+    subprocess.run([sys.executable, str(RAIZ / "scripts" / "exportar.py"), "aluno", str(destino)],
+                   check=True, capture_output=True, timeout=300)
+    nomes = {p.name for p in destino.rglob("*") if p.is_file()}
+    assert not any("Professor" in n or "gabarito" in n.lower() for n in nomes), nomes
+    assert "ML_Aplicado_Iris_20_Questoes_Caderno_do_Estudante.docx" in nomes
+    assert "Avaliacoes_Banco2_Machine_Learning_Aplicado_Aluno.docx" in nomes
+    arvore = (destino / "docs" / "estrutura-do-repositorio.md").read_text(encoding="utf8")
+    assert "gabarito/" not in arvore and "slides/" not in arvore

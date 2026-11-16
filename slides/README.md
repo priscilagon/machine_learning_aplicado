@@ -1,4 +1,4 @@
-# Slides das aulas (Aulas 1 a 12)
+# Slides das aulas (Aulas 1 a 20)
 
 > 🔒 **Uso do professor.** Os decks têm **gabarito das atividades e notas do professor em todos os slides**; por isso a pasta `slides/` **não** vai para a versão do estudante (`scripts/exportar.py aluno`). Para compartilhar com a turma, exporte em PDF só os slides de conteúdo.
 
@@ -18,6 +18,14 @@ Cada deck tem 40 slides no modelo visual do CETAM, com notas do professor, ativi
 | 10 | [`Aula10_SVM_e_Prova_Pratica.pptx`](Aula10_SVM_e_Prova_Pratica.pptx) | [`avaliacao_pratica/`](../avaliacao_pratica/README.md) | 37 a 39 |
 | 11 | [`Aula11_Metricas_e_Matriz_de_Confusao.pptx`](Aula11_Metricas_e_Matriz_de_Confusao.pptx) | [`aula11_…`](../atividades_avaliativas/aula11_qual_metrica.md) | 21, 22, 36, 38 e 39 |
 | 12 | [`Aula12_PCA_e_tSNE.pptx`](Aula12_PCA_e_tSNE.pptx) | [`aula12_…`](../atividades_avaliativas/aula12_pca_ficha_e_quiz.md) | 36 a 39 |
+| 13 | [`Aula13_Overfitting_e_Regularizacao.pptx`](Aula13_Overfitting_e_Regularizacao.pptx) | Diagnostique 6 casos (slide 37); AV2 prática (slides 35 e 36, rubrica proposta) | 31, 32, 38 |
+| 14 | [`Aula14_Agrupamento_com_K-Means.pptx`](Aula14_Agrupamento_com_K-Means.pptx) | Proposta de uma página (slides 35 a 37, rubrica proposta); V ou F (slide 38) | 23 a 25, 36, 39 |
+| 15 | [`Aula15_Escolha_de_k_e_Interpretacao_de_Clusters.pptx`](Aula15_Escolha_de_k_e_Interpretacao_de_Clusters.pptx) | Quadro de clusters (slides 33 a 37, rubrica proposta); V ou F (slide 38) | 35, 39 |
+| 16 | [`Aula16_Agrupamento_Hierarquico_e_DBSCAN.pptx`](Aula16_Agrupamento_Hierarquico_e_DBSCAN.pptx) | Ficha de previsão (slide 21); registro no diário (slides 34 e 35, rubrica proposta); quiz de 6 questões (slides 36 a 38) | 29, 39 |
+| 17 | [`Aula17_PCA_e_tSNE_nos_Clusters.pptx`](Aula17_PCA_e_tSNE_nos_Clusters.pptx) | PCA e t-SNE nos clusters; notebook final e resumo de 1 a 2 páginas (slides 35 a 37); revisão entre equipes (slide 38); rubrica proposta (slide 39) | 29, 39 |
+| 18 | [`Aula18_Reprodutibilidade_Git_e_Interpretabilidade.pptx`](Aula18_Reprodutibilidade_Git_e_Interpretabilidade.pptx) | Checklist de reprodutibilidade (slides 34 a 36); rubrica proposta (slide 37); revisão V/F com gabarito (slides 38 e 39) | 29, 39 |
+| 19 | [`Aula19_Comunicacao_de_Resultados_e_Ensaio.pptx`](Aula19_Comunicacao_de_Resultados_e_Ensaio.pptx) | Quadro de ajustes (slide 9); checklist do relatório (slide 35); rubrica do ensaio (slide 38); rubrica proposta da AV3 (slide 39) | 28, 39 |
+| 20 | [`Aula20_Apresentacoes_Finais_e_Encerramento.pptx`](Aula20_Apresentacoes_Finais_e_Encerramento.pptx) | Rubrica da apresentação (slide 10, proposta); fichas do público, da docente, de autoavaliação, de pares e do componente (slides 15, 24, 30, 31 e 33) | 9, 10 |
 
 ## Atenção: Aula 12
 
