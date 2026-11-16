@@ -1,2 +1,0 @@
-equipe,integrantes,e1_canvas,e2_dados_lgpd,e3_eda,e4_preproc,e5_modelos,e6_validacao,e7_overfitting,e8_interpretacao,e9_agrupamento,e10_reproducao,media_projeto,observacoes
-Exemplo,Fulano; Beltrana; Ciclano,9,8,10,9,8,9,8,7,9,8,=AVERAGE(C2:L2),Pipeline sem vazamento; faltou análise de erros
