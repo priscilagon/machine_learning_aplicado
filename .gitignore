@@ -5,7 +5,12 @@ __pycache__/
 venv/
 .pytest_cache/
 .ipynb_checkpoints/
-# Dados brutos dos projetos (podem ser pessoais ou grandes). A base de exemplo das aulas é versionada de propósito.
+# Saídas geradas ao executar notebooks e scripts
+saida/
+saida_*/
+!gabarito_oficial/projeto_integrador/exemplo_resolvido/saida/
+*.log
+# Dados brutos dos projetos (podem ser pessoais ou grandes). As bases do curso são versionadas de propósito.
 projeto_integrador/data/raw/*
 !projeto_integrador/data/raw/.gitkeep
 # Segredos e arquivos do sistema
@@ -13,3 +18,5 @@ projeto_integrador/data/raw/*
 *.key
 .DS_Store
 Thumbs.db
+.idea/
+.vscode/

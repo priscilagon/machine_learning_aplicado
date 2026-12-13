@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se você usar este material, cite-o como abaixo."
+title: "Machine Learning Aplicado: material do componente (60 h)"
+type: software
+authors:
+  - family-names: "Gonçalves"
+    given-names: "Priscila"
+repository-code: "https://github.com/priscilagon/machine_learning_aplicado"
+abstract: "Código-fonte, notebooks, anotações, atividades avaliativas, avaliações e projeto integrador do componente Machine Learning Aplicado do Curso Técnico em Inteligência Artificial (CETAM, Manaus/AM)."
+keywords:
+  - machine learning
+  - educação
+  - scikit-learn
+  - técnico em inteligência artificial
+license: MIT
+date-released: 2026-11-30
+version: 2.0.0
