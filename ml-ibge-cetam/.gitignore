@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-.venv/
-.DS_Store
-*.joblib
-experimentos_log.csv
-# se a professora preferir NÃO publicar os gabaritos, remova o comentário da linha abaixo
-# professor/

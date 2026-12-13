@@ -1,8 +1,0 @@
-problema,tratamento,justificativa
-Linhas duplicadas,Removidas 12 linhas repetidas (mesmo id_cliente),Duplicata infla o peso de um mesmo cliente
-Idade impossível,4 valores fora de 16-100 viraram ausentes,Erro de digitação; o imputador resolve depois
-Ausentes,Numéricas: mediana; categóricas: moda (aprendidas só no treino),Evitar descartar linhas e evitar vazamento
-Extremos de consumo,"Limitados por regra do boxplot (1,5 x IQR), limites aprendidos só no treino",Poucos valores absurdos distorcem a escala
-Escala,Padronização (média 0 e desvio 1) das numéricas,Necessária para regressão logística; inofensiva para árvores
-Categorias,One-hot encoding (categoria nova no futuro é ignorada),Modelos precisam de números
-Identificador,id_cliente fica de fora das variáveis do modelo,Não tem valor preditivo; evita memorização

@@ -1,6 +1,6 @@
 # Atividades avaliativas
 
-Enunciados e critérios das atividades avaliativas do componente, uma por aula (conforme [`docs/cronograma.md`](../docs/cronograma.md)). Cada arquivo traz o enunciado, os materiais e a **rubrica** que será usada.
+Enunciados e critérios das atividades avaliativas do componente, uma por aula (conforme [`docs/anotacoes/cronograma.md`](../docs/anotacoes/cronograma.md)). Cada arquivo traz o enunciado, os materiais e a **rubrica** que será usada.
 
 | Aula | Tipo | Atividade | Enunciado |
 |:-:|---|---|---|
@@ -26,6 +26,14 @@ Enunciados e critérios das atividades avaliativas do componente, uma por aula (
 
 Além das atividades acima, há **uma questão por aula**, de 1 a 20, baseada no [notebook Iris](../notebooks/iris/README.md) (10 pontos cada): [`notebook_iris/`](notebook_iris/README.md). Com elas, **todas as aulas, inclusive as de 13 a 20**, têm um enunciado individual além das entregas do projeto integrador.
 
+## Atividades do projeto IBGE e atividade em duplas
+
+| Atividade | Formato | Onde |
+|---|---|---|
+| Projeto IBGE, parte 1 (Aulas 1 a 10) e parte 2 (Aulas 11 a 20) | individual, notebook executado | [`ibge/`](ibge/README.md) |
+| Atividade prática em duplas com a base Iris | dupla, notebook e resumo | [`duplas_iris/`](duplas_iris/README.md) |
+| Exercícios "SUA VEZ" do ciclo de ML 1 a 6 | individual, no Colab | [`../notebooks/ciclo_1_a_6/iris/`](../notebooks/ciclo_1_a_6/iris/README.md) |
+
 ## Como entregar
 
 - **Individuais:** notebook (`.ipynb`) executado do início ao fim, ou texto, conforme o enunciado.
@@ -35,5 +43,5 @@ Além das atividades acima, há **uma questão por aula**, de 1 a 20, baseada no
 <!-- PROFESSOR:INICIO -->
 ## Gabarito (professor)
 
-Cada atividade tem um arquivo de mesmo nome em [`../gabarito/atividades_avaliativas/`](../gabarito/atividades_avaliativas/) com respostas, justificativas, exemplos preenchidos e rubrica. Os mesmos gabaritos estão nos slides ([`../slides/`](../slides/README.md)). O gabarito das questões do notebook Iris está em [`../gabarito/atividades_avaliativas/notebook_iris/`](../gabarito/atividades_avaliativas/notebook_iris/README.md). Índice: [`../gabarito/README.md`](../gabarito/README.md).
+Cada atividade tem um arquivo de mesmo nome em [`../gabarito_oficial/atividades_avaliativas/`](../gabarito_oficial/atividades_avaliativas) com respostas, justificativas, exemplos preenchidos e rubrica. Os mesmos gabaritos estão nos slides ([`../slides/`](../slides/README.md)). O gabarito das questões do notebook Iris está em [`../gabarito_oficial/atividades_avaliativas/notebook_iris/`](../gabarito_oficial/atividades_avaliativas/notebook_iris/README.md). Índice: [`../gabarito_oficial/README.md`](../gabarito_oficial/README.md).
 <!-- PROFESSOR:FIM -->

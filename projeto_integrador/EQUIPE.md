@@ -14,5 +14,5 @@
 
 - Reuniões: dias e horários.
 - Como dividimos as tarefas (use as *issues* do repositório).
-- Regra de *commit* e de *pull request*: veja [`docs/fluxo-git.md`](../docs/fluxo-git.md) do repositório do curso.
+- Regra de *commit* e de *pull request*: veja [`docs/guias/fluxo-git.md`](../docs/guias/fluxo-git.md) do repositório do curso.
 - O que fazemos quando alguém não entrega no prazo.

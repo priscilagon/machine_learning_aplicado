@@ -1,6 +1,6 @@
 # Notebook do provedor de internet (caso fictício), Aulas 1 a 20
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU-USUARIO-OU-ORG/ml-aplicado-cetam/blob/main/notebooks/provedor_ficticio/ML_Aplicado_Projeto_Completo_Aulas_1_a_20.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/priscilagon/machine_learning_aplicado/blob/main/notebooks/provedor_ficticio/ML_Aplicado_Projeto_Completo_Aulas_1_a_20.ipynb)
 
 Notebook para o Google Colab que percorre as 20 aulas com um **caso de negócio fictício**: um provedor de internet de Manaus quer entender e prever o comportamento dos seus assinantes. Todos os dados são **sintéticos** (gerados por código com semente fixa); não existem clientes, pessoas ou empresa reais.
 

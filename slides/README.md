@@ -29,7 +29,7 @@ Cada deck tem 40 slides no modelo visual do CETAM, com notas do professor, ativi
 
 ## Atenção: Aula 12
 
-O deck da Aula 12 cobre **PCA e t-SNE** (conforme os procedimentos fornecidos para essa data), enquanto [`docs/cronograma.md`](../docs/cronograma.md) e o código em `src/aulas/` (primeira versão do plano) colocam métricas de regressão e validação cruzada na Aula 12 e PCA na Aula 17. **Confirme a ordem** e ajuste o cronograma se o calendário real for o dos slides.
+O deck da Aula 12 cobre **PCA e t-SNE** (conforme os procedimentos fornecidos para essa data), enquanto [`docs/anotacoes/cronograma.md`](../docs/anotacoes/cronograma.md) e o código em `src/aulas/` (primeira versão do plano) colocam métricas de regressão e validação cruzada na Aula 12 e PCA na Aula 17. **Confirme a ordem** e ajuste o cronograma se o calendário real for o dos slides.
 
 ## Dados dos slides
 

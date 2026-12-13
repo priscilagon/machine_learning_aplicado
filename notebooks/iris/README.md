@@ -1,6 +1,6 @@
 # Notebook Iris: projeto completo, Aulas 1 a 20
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU-USUARIO-OU-ORG/ml-aplicado-cetam/blob/main/notebooks/iris/ML_Aplicado_Iris_Completo_Aulas_1_a_20.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/priscilagon/machine_learning_aplicado/blob/main/notebooks/iris/ML_Aplicado_Iris_Completo_Aulas_1_a_20.ipynb)
 
 Um único notebook para o Google Colab que percorre **todo o conteúdo do componente** usando a base **Iris** (Fisher, 1936; cópia do repositório UCI, 150 flores) como caso único. É o **modelo de implementação** do curso.
 
@@ -27,5 +27,5 @@ A base é **real**, mas o cenário de campo é **didático** (a íris não é um
 <!-- PROFESSOR:INICIO -->
 ## Para o professor
 
-O **Guia do professor** descreve os procedimentos de cada célula, os resultados-chave e traz o gabarito comentado das 20 questões: [`../../gabarito/material/ML_Aplicado_Iris_Guia_do_Professor_Procedimentos_e_Gabarito.docx`](../../gabarito/material/ML_Aplicado_Iris_Guia_do_Professor_Procedimentos_e_Gabarito.docx).
+O **Guia do professor** descreve os procedimentos de cada célula, os resultados-chave e traz o gabarito comentado das 20 questões: [`../../gabarito_oficial/documentos/ML_Aplicado_Iris_Guia_do_Professor_Procedimentos_e_Gabarito.docx`](../../gabarito_oficial/documentos/ML_Aplicado_Iris_Guia_do_Professor_Procedimentos_e_Gabarito.docx).
 <!-- PROFESSOR:FIM -->

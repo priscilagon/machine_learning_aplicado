@@ -30,5 +30,5 @@ Esta série cobre **todas as aulas**, inclusive as Aulas 13 a 20, cujas atividad
 As Questões 5 (AV1) e 13 (AV2) são os modelos das avaliações dessas aulas; as Questões 19 e 20 preparam a AV3 (em equipe). Os dados artificiais e os custos hipotéticos citados nos enunciados estão rotulados como tais.
 
 <!-- PROFESSOR:INICIO -->
-Gabarito comentado: [`../../gabarito/atividades_avaliativas/notebook_iris/README.md`](../../gabarito/atividades_avaliativas/notebook_iris/README.md).
+Gabarito comentado: [`../../gabarito_oficial/atividades_avaliativas/notebook_iris/README.md`](../../gabarito_oficial/atividades_avaliativas/notebook_iris/README.md).
 <!-- PROFESSOR:FIM -->

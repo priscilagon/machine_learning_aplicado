@@ -3,11 +3,11 @@
   python scripts/definir_repositorio.py DONO/REPOSITORIO [pasta]
 
 Exemplos:
-  python scripts/definir_repositorio.py minha-escola/ml-aplicado-cetam
-  python scripts/definir_repositorio.py minha-escola/ml-aplicado-cetam-aluno ../ml-aplicado-cetam-aluno
+  python scripts/definir_repositorio.py minha-escola/machine_learning_aplicado
+  python scripts/definir_repositorio.py minha-escola/machine_learning_aplicado-aluno ../machine_learning_aplicado-aluno
 
-Troca o trecho  colab.research.google.com/github/<dono>/<repo>/blob/<ramo>/  em todos os .md
-(também aceita o texto SEU-USUARIO-OU-ORG/ml-aplicado-cetam usado como marcador). Pode ser repetido.
+Troca o trecho  colab.research.google.com/github/<dono>/<repo>/blob/<ramo>/  em todos os .md e .ipynb
+(também aceita o texto priscilagon/machine_learning_aplicado usado como marcador). Pode ser repetido.
 Sem o argumento "pasta", usa a raiz deste repositório.
 """
 import re
@@ -23,14 +23,15 @@ REPO_VALIDO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 def definir(repositorio, pasta=RAIZ):
     pasta = Path(pasta)
     alterados = []
-    for md in pasta.rglob("*.md"):
-        if any(p in IGNORAR for p in md.parts):
+    # os botões "Abrir no Colab" aparecem nos .md e também dentro das células dos notebooks (.ipynb)
+    for arq in sorted([*pasta.rglob("*.md"), *pasta.rglob("*.ipynb")]):
+        if any(p in IGNORAR for p in arq.parts):
             continue
-        texto = md.read_text(encoding="utf8")
+        texto = arq.read_text(encoding="utf8")
         novo = COLAB.sub(rf"\g<1>{repositorio}\g<2>", texto)
         if novo != texto:
-            md.write_text(novo, encoding="utf8")
-            alterados.append(md.relative_to(pasta))
+            arq.write_text(novo, encoding="utf8")
+            alterados.append(arq.relative_to(pasta))
     return alterados
 
 

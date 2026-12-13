@@ -1,0 +1,9 @@
+meu-projeto/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/ibge/conjunto-dados.csv
+├── notebooks/projeto.ipynb
+├── reports/relatorio.md
+├── reports/apresentacao.pdf
+└── experimentos_log.csv
